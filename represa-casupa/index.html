@@ -43,6 +43,10 @@ details{border-top:1px solid var(--line)}
 details:last-of-type{border-bottom:1px solid var(--line)}
 summary{cursor:pointer;list-style:none;padding:18px 0;display:flex;justify-content:space-between;gap:16px;align-items:baseline}
 summary::-webkit-details-marker{display:none}
+details{counter-increment:sec}
+details.nonum{counter-increment:none}
+summary h2::before{content:counter(sec) ". "}
+details.nonum summary h2::before{content:none}
 summary h2{font-size:clamp(20px,2.4vw,26px);margin:0;letter-spacing:-.01em;line-height:1.2}
 summary small{display:block;font-size:15px;color:var(--mut);font-weight:400;margin-top:4px}
 summary::after{content:"+";font-size:28px;font-weight:600;color:var(--blue);line-height:1}
@@ -83,6 +87,8 @@ td.d{white-space:nowrap;font-weight:600}
 @keyframes sello{from{transform:translate(-50%,-50%) rotate(-6deg) scale(2.2);opacity:0}to{transform:translate(-50%,-50%) rotate(-6deg) scale(1);opacity:1}}
 @media(prefers-reduced-motion:reduce){#intro img,#intro .cartel{animation:none}}
 .tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;background:var(--panel);border:1px solid var(--line);margin-right:4px}
+main{counter-reset:sec}
+h3{font-size:18px;margin:22px 0 8px;letter-spacing:-.01em}
 .ctrl{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 4px}
 button{font:600 15px Figtree,system-ui,sans-serif;padding:10px 14px;min-height:44px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 button:hover{border-color:var(--blue)}
@@ -96,7 +102,7 @@ button:hover{border-color:var(--blue)}
  <div class="wrap">
   <div class="hero">
    <div>
-  <p class="date">Situación al 11 de diciembre de 2026</p>
+  <p class="date">Situación al 12 de diciembre de 2026</p>
   <h1>Represa de Casupá: la obra avanza, pero sin permiso ambiental ni acuerdo con los vecinos</h1>
   <p class="lead">OSE ya tiene el préstamo de CAF y abrió las ofertas de cuatro consorcios. La adjudicación depende de la Autorización Ambiental Previa, que todavía no está. Productores, gremiales rurales y partidos de oposición piden frenarla y hay una demanda judicial en curso.</p>
    </div>
@@ -141,7 +147,7 @@ button:hover{border-color:var(--blue)}
   <div class="ctrl"><button id="openAll" type="button">Abrir todo</button><button id="closeAll" type="button">Cerrar todo</button></div>
 
   <details open>
-   <summary><div><h2>1. Qué es la propuesta</h2><small>Una presa de hormigón sobre el arroyo Casupá, entre Florida y Lavalleja</small></div></summary>
+   <summary><div><h2>Qué es la propuesta</h2><small>Una presa de hormigón sobre el arroyo Casupá, entre Florida y Lavalleja</small></div></summary>
    <div class="body">
     <p>OSE quiere construir una presa de hormigón compactado con rodillo, de unos 30 metros de alto, sobre el arroyo Casupá, afluente del río Santa Lucía. El muro iría unos 2 km aguas arriba del Paso de los Troncos, en el límite entre Florida y Lavalleja, a unos 10 km del pueblo de Casupá. El embalse sirve de reserva: en sequía se larga agua al Santa Lucía para que llegue a la toma de Aguas Corrientes.</p>
     <div class="scroll"><table class="stack"><thead><tr><th>Dato</th><th>Valor</th></tr></thead><tbody>
@@ -166,12 +172,14 @@ button:hover{border-color:var(--blue)}
   </details>
 
   <details>
-   <summary><div><h2>2. Cronología y resoluciones</h2><small>De la reserva de agua de 2013 a las ofertas de noviembre de 2026</small></div></summary>
+   <summary><div><h2>Cronología y resoluciones</h2><small>De la reserva de agua de 2013 a las ofertas de noviembre de 2026</small></div></summary>
    <div class="body"><div class="scroll"><table>
     <thead><tr><th>Fecha</th><th>Qué pasó</th></tr></thead><tbody>
      <tr><td class="d">24/09/2013</td><td>Resolución 103/013: reserva de agua del arroyo Casupá a favor de OSE.</td></tr>
      <tr><td class="d">2019</td><td>Gobierno de Vázquez deja proyecto ejecutivo y préstamo; no se ejecuta.</td></tr>
+     <tr><td class="d">2020</td><td>El consorcio Aguas de Montevideo (Saceem, Berkes, Ciemsa y Fast) presenta Arazatí/Neptuno como iniciativa privada.</td></tr>
      <tr><td class="d">2023</td><td>Crisis hídrica en Montevideo y área metropolitana (agua salada en la canilla). Casupá vuelve al debate.</td></tr>
+     <tr><td class="d">07/2025</td><td>El gobierno de Orsi deja sin efecto Arazatí y acuerda con el mismo consorcio una planta en Aguas Corrientes.</td></tr>
      <tr><td class="d">08/09/2025</td><td>OSE y CAF firman acuerdo de cooperación por US$ 130 M (110 obra + 20 expropiaciones).</td></tr>
      <tr><td class="d">30/09/2025</td><td>CAF llama a consultoría para continuar el trámite de Autorización Ambiental Previa (AAP).</td></tr>
      <tr><td class="d">10/2025</td><td>Directorio de CAF aprueba el préstamo. Ortuño se reúne con vecinos de Gaetán.</td></tr>
@@ -198,7 +206,7 @@ button:hover{border-color:var(--blue)}
   </details>
 
   <details>
-   <summary><div><h2>3. El préstamo: cuánto, a quién y qué se aprobó</h2><small>Sí, está aprobado y ya hubo un primer desembolso</small></div></summary>
+   <summary><div><h2>El préstamo: cuánto, a quién y qué se aprobó</h2><small>Sí, está aprobado y ya hubo un primer desembolso</small></div></summary>
    <div class="body">
     <p>El préstamo es de CAF (Banco de Desarrollo de América Latina y el Caribe), no de un banco comercial. Lo toma OSE. Está aprobado por el directorio de CAF desde octubre de 2025, el contrato se firmó el 22 de mayo de 2026 y a fines de agosto de 2026 CAF pagó el primer tramo.</p>
     <div class="cols">
@@ -215,27 +223,163 @@ button:hover{border-color:var(--blue)}
   </details>
 
   <details>
-   <summary><div><h2>4. La licitación</h2><small>Cuatro consorcios, adjudicación atada al permiso ambiental</small></div></summary>
+   <summary><div><h2>La licitación: planteo, ofertas y costos</h2><small>Ocho interesados, cuatro precalificados, montos todavía reservados</small></div></summary>
    <div class="body">
-    <p>De ocho interesados en la precalificación quedaron cuatro, que presentaron ofertas el 23/11/2026. Los montos ofertados no se hicieron públicos en las notas consultadas.</p>
-    <ul>
-     <li><b>CCCC–YREC–Impacto</b> (China y Uruguay)</li>
-     <li><b>Consorcio Casupá</b>: Sinohydro 10 y Grinor</li>
-     <li><b>Rovella–CVC</b> (Argentina)</li>
-     <li><b>Consorcio Constructor de Presas Uruguay</b>: Traxpalco, Berkes y Toniolo Busnello</li>
-    </ul>
-    <p>OSE dice que adjudicará recién cuando tenga la Autorización Ambiental Previa. Eso implica que la audiencia pública obligatoria se hará con OSE como promotor de una obra ya licitada, algo que critican los opositores. El gobierno responde que el gobierno anterior hizo lo mismo con Arazatí: licitó en 2023 y tuvo el permiso ambiental en diciembre de 2024.</p>
+    <p>Es la Licitación Pública Internacional N.º 27.250 de OSE. Como la paga CAF, también se rige por las normas de compras de ese banco. Hubo dos etapas: una precalificación, en la que se presentaron ocho grupos, y la oferta técnica y económica, a la que llegaron cuatro.</p>
+    <h3>Qué se licita</h3>
+    <div class="scroll"><table class="stack"><thead><tr><th>Componente</th><th>Detalle</th></tr></thead><tbody>
+     <tr><td data-l="Componente">Presa</td><td data-l="Detalle">Hormigón compactado con rodillo, de unos 30 m de alto</td></tr>
+     <tr><td data-l="Componente">Obras hidráulicas</td><td data-l="Detalle">Vertedero de labio fijo, toma de agua, desagüe de fondo y canal de desvío durante la obra</td></tr>
+     <tr><td data-l="Componente">Caminería</td><td data-l="Detalle">Mejora de caminos y nuevos accesos para los campos que quedan aislados por el lago</td></tr>
+     <tr><td data-l="Componente">Control</td><td data-l="Detalle">Sistema de monitoreo de la presa y Plan de Gestión Ambiental y Social para la obra y el llenado</td></tr>
+     <tr><td data-l="Componente">Hidrología de diseño</td><td data-l="Detalle">Aporte medio del arroyo de 380 hm³ por año frente a una demanda de abastecimiento de unos 21 hm³ por año</td></tr>
+     <tr><td data-l="Componente">Plazos</td><td data-l="Detalle">Obra de 2027 a 2029; llenado del lago de 6 a 12 meses según las lluvias; agua asegurada hasta 2045</td></tr>
+    </tbody></table></div>
+    <h3>Cómo se votó el pliego</h3>
+    <p>El directorio de OSE aprobó el pliego en junio de 2026 por mayoría. Votaron a favor el presidente Pablo Ferreri y el director Guillermo Caraballo, y votó en contra José Amy, el director por la oposición.</p>
+    <h3>Ofertas</h3>
+    <p>Las cuatro ofertas se abrieron el 23/11/2026. El 24 de noviembre las empresas pudieron ver las propuestas de las demás y tuvieron 48 horas para hacer observaciones. Después evalúa OSE, y la adjudicación necesita la Autorización Ambiental Previa y el visto del Tribunal de Cuentas. <b>Los precios ofertados no se publicaron.</b> Los US$ 130 M que aparecen en la prensa son el monto del préstamo, no el de una oferta.</p>
+    <h3>Costos conocidos y estimados</h3>
+    <div class="scroll"><table class="stack"><thead><tr><th>Concepto</th><th>Monto</th><th>Fuente</th></tr></thead><tbody>
+     <tr><td data-l="Concepto">Obra (previsto en el préstamo)</td><td data-l="Monto">US$ 110 M</td><td data-l="Fuente">Presidencia / CAF</td></tr>
+     <tr><td data-l="Concepto">Expropiaciones (previsto)</td><td data-l="Monto">US$ 20 M</td><td data-l="Fuente">Presidencia / CAF</td></tr>
+     <tr><td data-l="Concepto">Compensaciones sociales (estudio)</td><td data-l="Monto">US$ 22,2 M</td><td data-l="Fuente">Estudio del proyecto, citado por La Mañana</td></tr>
+     <tr><td data-l="Concepto">Expropiaciones ya pagadas a nov. 2026</td><td data-l="Monto">≈ US$ 3,5 M</td><td data-l="Fuente">Ámbito</td></tr>
+     <tr><td data-l="Concepto">Fondo para productores</td><td data-l="Monto">$ 7 M (pesos uruguayos de 2026)</td><td data-l="Fuente">Ministerio de Ambiente</td></tr>
+     <tr><td data-l="Concepto">Pérdida productiva anual (vecinos)</td><td data-l="Monto">US$ 6 a 8 M por año</td><td data-l="Fuente">Vecinos de Casupá; OSE no la reconoce</td></tr>
+     <tr><td data-l="Concepto">Operación y mantenimiento</td><td data-l="Monto">No publicado</td><td data-l="Fuente">La presa la opera OSE</td></tr>
+    </tbody></table></div>
+    <p class="note">Dólares estadounidenses corrientes, sin ajustar por inflación.</p>
     <div class="docs"><h4>Documentos oficiales</h4><ul>
      <li><a href="https://www.ose.com.uy/noticias/ose-abrio-las-ofertas-para-la-construccion-de-la-represa-de-casupa" target="_blank" rel="noopener">OSE: apertura de ofertas, Licitación Pública Internacional 27.250</a> <small>(23/11/2026)</small></li>
+     <li><a href="https://www.gub.uy/presidencia/comunicacion/noticias/represa-casupa-ocho-consorcios-se-presentaron-para-participar-etapa" target="_blank" rel="noopener">Presidencia: los ocho consorcios de la precalificación</a> <small>(12/2025)</small></li>
      <li><a href="https://www.gub.uy/presidencia/comunicacion/noticias/ose-represa-casupa-licitacion-internacional-ferreri" target="_blank" rel="noopener">Presidencia: lanzamiento de la licitación internacional</a> <small>(2026)</small></li>
      <li><a href="https://www.comprasestatales.gub.uy/" target="_blank" rel="noopener">Compras Estatales: buscador de llamados</a> <small>(buscar “Casupá” u “OSE 27250” para ver pliego, aclaraciones y actas)</small></li>
-     <li><a href="https://www.impo.com.uy/bases/leyes/16466-1994" target="_blank" rel="noopener">Ley 16.466 de Evaluación de Impacto Ambiental</a> y <a href="https://www.impo.com.uy/bases/decretos/349-2005" target="_blank" rel="noopener">Decreto 349/005</a> <small>(reglas de la Autorización Ambiental Previa y la audiencia pública)</small></li>
     </ul></div>
    </div>
   </details>
 
   <details>
-   <summary><div><h2>5. Área protegida de la cuenca alta</h2><small>De 67.000 a ≈ 45.000 ha, con límites a forestación y minería</small></div></summary>
+   <summary><div><h2>Quién está detrás de cada empresa</h2><small>Origen, dueños, antecedentes y vínculos conocidos</small></div></summary>
+   <div class="body">
+    <p>Esto es lo que se pudo verificar en fuentes públicas, empresa por empresa. Donde no hay información sobre dueños o directivos, se dice. Que una empresa tenga antecedentes no significa que haya hecho algo irregular en esta licitación.</p>
+
+    <h3>1. CCCC–YREC–Impacto <span class="tag">China</span><span class="tag">Uruguay</span></h3>
+    <ul>
+     <li><b>CCCC Water Resources and Hydropower Construction:</b> filial del grupo China Communications Construction Company (CCCC). Es una empresa del Estado chino: la comisión estatal de activos (SASAC) tenía el 63,8% de las acciones en 2016. El grupo se formó en 2005.</li>
+     <li><b>Antecedentes de CCCC:</b> el Banco Mundial la inhabilitó de 2009 a 2017 por acordar precios con otras empresas en una licitación de rutas en Filipinas. En 2020 Estados Unidos sumó al grupo a su lista de entidades sancionadas, por construir islas artificiales militarizadas en el mar de China Meridional, y prohibió a sus ciudadanos invertir en sus acciones.</li>
+     <li><b>Yellow River Engineering Consulting (YREC):</b> consultora estatal de ingeniería hidráulica, vinculada a la Comisión del Río Amarillo del Ministerio de Recursos Hídricos de China.</li>
+     <li><b>Impacto Construcciones SA:</b> constructora uruguaya. No hay información pública sobre sus accionistas.</li>
+    </ul>
+
+    <h3>2. Consorcio Casupá: Sinohydro 10 y Grinor <span class="tag">China</span><span class="tag">Uruguay</span></h3>
+    <ul>
+     <li><b>Sinohydro Bureau 10:</b> filial de Sinohydro, que pertenece a PowerChina, otro grupo del Estado chino. Sinohydro construyó buena parte de las grandes hidroeléctricas de China y tiene obras en unos 80 países.</li>
+     <li><b>Antecedentes:</b> en Ecuador construyó la central Coca Codo Sinclair, financiada con crédito chino. La Contraloría ecuatoriana contó más de 17.000 fisuras y en 2023 Ecuador le reclamó al menos US$ 580 M en un arbitraje. En abril de 2026 un laudo de la Cámara de Comercio Internacional cerró la disputa: Ecuador recibió la central y PowerChina se comprometió a pagar US$ 400 M (la mitad en efectivo y la mitad como crédito) y a hacerse cargo de la operación y de los defectos. El Banco Mundial también la amonestó por no declarar un agente al que pagó US$ 6,9 M en una represa en África.</li>
+     <li><b>Grinor SA:</b> constructora uruguaya con contratos de vialidad con el MTOP. No hay información pública sobre sus accionistas.</li>
+    </ul>
+
+    <h3>3. Rovella–CVC <span class="tag">Argentina</span></h3>
+    <ul>
+     <li><b>Rovella Carranza:</b> una de las mayores constructoras de Argentina, con sucursales en Paraguay y Perú. Su dueño es Mario Rovella. En 2018, en la causa de los Cuadernos (coimas en la obra pública kirchnerista), Rovella confirmó que conocía al financista arrepentido Ernesto Clarens y al exjefe de Vialidad Sandro Férgola, a quienes se señalaba como sus interlocutores en el gobierno, pero negó haber cometido delitos. No encontré si está entre los acusados del juicio oral. Rovella también se asoció con la brasileña Queiroz Galvão, investigada en el Lava Jato.</li>
+     <li><b>CVC:</b> no se pudo identificar con certeza qué empresa es ni quiénes son sus dueños.</li>
+    </ul>
+
+    <h3>4. Consorcio Constructor de Presas Uruguay <span class="tag">Uruguay</span><span class="tag">Brasil</span></h3>
+    <ul>
+     <li><b>Traxpalco:</b> constructora vial uruguaya que se fusionó con Conimex en 2014. Juntas hacen y mantienen gran parte de las rutas nacionales; por ejemplo, la doble vía de la ruta 9.</li>
+     <li><b>Berkes:</b> grupo uruguayo fundado en 1939, con divisiones de energía, construcción e industria y más de 1.100 trabajadores. <b>Dato clave:</b> Berkes integra, con Saceem, Ciemsa y Fast, el consorcio Aguas de Montevideo. Ese consorcio presentó en 2020 el proyecto Arazatí y ahora construye la nueva planta de Aguas Corrientes. O sea, una misma empresa participa en los dos planes de agua.</li>
+     <li><b>Toniolo, Busnello:</b> constructora de Rio Grande do Sul (Brasil), fundada en 1945 y manejada por la tercera generación de la familia. Se especializa en túneles y obras subterráneas. Está en recuperación judicial desde 2019, con deudas por R$ 153,5 M (reales), y prevé salir entre fines de 2026 y 2027.</li>
+    </ul>
+
+    <h3>Los que quedaron afuera en la precalificación</h3>
+    <ul>
+     <li>CWE China International Water &amp; Electric (China), que se presentó sola</li>
+     <li>Espina con Consultora de Riegos</li>
+     <li>Teyma con Conconcreto (Uruguay y Colombia)</li>
+     <li>CMC con Pietroboni</li>
+    </ul>
+
+    <h3>Aportes a partidos políticos</h3>
+    <p>La ley de partidos prohíbe que las empresas <b>adjudicatarias de obras públicas</b> donen a partidos o candidatos (Ley 18.485, art. 45). Revisé las listas de donaciones de la campaña de 2024 que el Frente Amplio, el Partido Nacional y el Partido Colorado declararon ante la Corte Electoral. Ninguna de las empresas de los cuatro consorcios precalificados aparece. La única del proceso que figura es Teyma Uruguay SA, con $ 400.000 (pesos uruguayos de 2024) al Frente Amplio en un evento del 13/09/2024. Teyma quedó afuera en la precalificación.</p>
+    <p class="note">Solo se revisaron las listas iniciales de donaciones de esos tres partidos, no las rendiciones finales ni los aportes de personas vinculadas a las empresas. No hay información pública sobre exdirectivos o inversores de las empresas uruguayas: sus accionistas se informan al Banco Central, pero ese registro no es público.</p>
+    <div class="docs"><h4>Documentos y registros oficiales</h4><ul>
+     <li><a href="https://www.worldbank.org/en/news/press-release/2011/07/29/world-bank-applies-2009-debarment-to-china-communications-construction-company-limited-for-fraud-in-philippines-roads-project" target="_blank" rel="noopener">Banco Mundial: inhabilitación de CCCC por fraude en Filipinas</a> <small>(en inglés)</small></li>
+     <li><a href="https://www.impo.com.uy/bases/leyes/18485-2009" target="_blank" rel="noopener">Ley 18.485 de partidos políticos (art. 45: donaciones prohibidas)</a></li>
+     <li><a href="https://www.gub.uy/corte-electoral/sites/corte-electoral/files/2024-10/Partido%20Frente%20Amplio_Donaciones%20y%20contribuciones.pdf" target="_blank" rel="noopener">Corte Electoral: donaciones declaradas por el Frente Amplio, 2024</a> <small>(PDF)</small></li>
+     <li><a href="https://www.gub.uy/corte-electoral/sites/corte-electoral/files/2024-10/Partido%20Nacional_Donaciones%20y%20contribuciones.pdf" target="_blank" rel="noopener">Corte Electoral: donaciones declaradas por el Partido Nacional, 2024</a> <small>(PDF)</small></li>
+     <li><a href="https://www.gub.uy/corte-electoral/sites/corte-electoral/files/2024-10/Partido%20Colorado_Donaciones%20y%20contribuciones.pdf" target="_blank" rel="noopener">Corte Electoral: donaciones declaradas por el Partido Colorado, 2024</a> <small>(PDF)</small></li>
+    </ul></div>
+   </div>
+  </details>
+
+  <details>
+   <summary><div><h2>Qué dicen los estudios científicos</h2><small>Hay agua suficiente; el riesgo principal es la calidad</small></div></summary>
+   <div class="body">
+    <div class="cols">
+     <div class="box"><h4>Facultad de Ingeniería (IMFIA), 2026</h4>Hizo los modelos para el Ministerio de Ambiente. Concluye que el lago estaría cerca de su nivel máximo (101 m) tres cuartas partes del tiempo y que hubiera aguantado la sequía de 2023. Pero califica la <b>calidad del agua como el aspecto más crítico</b>: hay riesgo de floraciones de cianobacterias en los brazos poco profundos (Casupá y Millán) y de falta de oxígeno en el fondo en primavera y verano. Si se reducen a la mitad los nutrientes que llegan de la cuenca, la clorofila baja entre 38% y 46%. Los informes los obtuvo un productor por un pedido de acceso a la información.</div>
+     <div class="box"><h4>Informe de biodiversidad de OSE, dic. 2026</h4>Tiene 462 páginas y lista 12 impactos. Se pierden en forma definitiva unas 400 ha de monte ribereño y se registraron 26 especies prioritarias para el SNAP sobre 308. Dice que los impactos son “intrínsecos a la naturaleza de la obra y no plenamente evitables”. Propone excluir el ganado de las orillas, crear cinco núcleos de regeneración, rescatar fauna (sapito de San Martín, ratón hocicudo) y retirar la madera antes del llenado. Reconoce que no hay estudios sobre cuántos animales rescatados sobreviven.</div>
+     <div class="box"><h4>Estudio del BID, 2025</h4>Lo encargó el gobierno anterior para comparar opciones. Según OSE, concluye que Arazatí no alcanzaba en una sequía como la de 2023 y que Casupá era la mejor alternativa.</div>
+     <div class="box"><h4>Carta de 25 científicos, dic. 2024</h4>La firmaron 17 investigadores de la Facultad de Ciencias y otros del CURE, Ingeniería, el Instituto Clemente Estable y Wageningen (Países Bajos). Es <b>contra Arazatí</b>: advierte por el frente salino del Río de la Plata, las floraciones de cianobacterias, los contaminantes de una cuenca enorme y los subproductos del cloro.</div>
+    </div>
+    <div class="docs"><h4>Documentos</h4><ul>
+     <li><a href="https://www.elobservador.com.uy/nacional/informe-facultad-ingenieria-calidad-del-agua-la-represa-casupa-destaca-que-no-habra-problema-caudal-pero-advierte-cianobacterias-n6056292" target="_blank" rel="noopener">Informe del IMFIA sobre calidad de agua de Casupá</a> <small>(resumen en El Observador, 05/09/2026)</small></li>
+     <li><a href="https://elobservador.com.uy/tala-monte-nativo-exclusion-del-ganado-rescate-fauna-y-riesgo-algas-los-impactos-casupa-y-las-medidas-mitigacion-propuestas-ose-n6066841" target="_blank" rel="noopener">Informe de biodiversidad de OSE: impactos y mitigación</a> <small>(resumen en El Observador, 11/12/2026)</small></li>
+     <li><a href="http://www.ose.com.uy/descargas/rrpp/Resumen_Ejecutivo_BID.pdf" target="_blank" rel="noopener">Resumen ejecutivo del estudio del BID</a> <small>(OSE, PDF)</small></li>
+     <li><a href="https://www.elobservador.com.uy/nacional/academicos-enviaron-una-carta-al-gobierno-electo-proyecto-neptuno-es-una-estrategia-inapropiada-generar-una-fuente-alternativa-agua-potable-n5974550" target="_blank" rel="noopener">Carta de académicos contra Arazatí</a> <small>(11/12/2024)</small></li>
+    </ul></div>
+   </div>
+  </details>
+
+  <details>
+   <summary><div><h2>Normas que se aplican</h2><small>Ambiente, monte nativo, presas, expropiaciones y patrimonio</small></div></summary>
+   <div class="body">
+    <div class="scroll"><table class="stack"><thead><tr><th>Tema</th><th>Norma</th><th>Qué exige</th></tr></thead><tbody>
+     <tr><td data-l="Tema">Agua</td><td data-l="Norma"><a href="https://www.impo.com.uy/bases/constitucion/1967-1967/47" target="_blank" rel="noopener">Constitución, art. 47</a> y <a href="https://www.impo.com.uy/bases/leyes/18610-2009" target="_blank" rel="noopener">Ley 18.610</a></td><td data-l="Qué exige">El agua potable es un derecho humano y el servicio lo presta solo el Estado. En este artículo se basó el fallo que frenó Arazatí.</td></tr>
+     <tr><td data-l="Tema">Impacto ambiental</td><td data-l="Norma"><a href="https://www.impo.com.uy/bases/leyes/16466-1994" target="_blank" rel="noopener">Ley 16.466</a> y <a href="https://www.impo.com.uy/bases/decretos/349-2005" target="_blank" rel="noopener">Decreto 349/005</a></td><td data-l="Qué exige">Autorización Ambiental Previa, con estudio de impacto, manifiesto público y audiencia pública.</td></tr>
+     <tr><td data-l="Tema">Monte nativo</td><td data-l="Norma"><a href="https://www.impo.com.uy/bases/leyes/15939-1987" target="_blank" rel="noopener">Ley Forestal 15.939</a></td><td data-l="Qué exige">Prohíbe talar monte indígena salvo autorización de la Dirección Forestal del MGAP. Casupá prevé talar unas 400 ha.</td></tr>
+     <tr><td data-l="Tema">Áreas protegidas</td><td data-l="Norma"><a href="https://www.impo.com.uy/bases/leyes/17234-2000" target="_blank" rel="noopener">Ley 17.234</a> y <a href="https://www.impo.com.uy/bases/decretos/52-2005" target="_blank" rel="noopener">Decreto 52/005</a></td><td data-l="Qué exige">Proceso de ingreso al SNAP con propuesta, consulta pública y plan de manejo.</td></tr>
+     <tr><td data-l="Tema">Cuenca Santa Lucía</td><td data-l="Norma"><a href="https://www.impo.com.uy/bases/decretos/371-2019" target="_blank" rel="noopener">Decreto 371/019</a></td><td data-l="Qué exige">Zonas de amortiguación en arroyos y control de nutrientes en la cuenca.</td></tr>
+     <tr><td data-l="Tema">Seguridad de presas</td><td data-l="Norma"><a href="https://www.impo.com.uy/bases/decretos/209-2019" target="_blank" rel="noopener">Decreto 209/019</a></td><td data-l="Qué exige">Crea el Comité Nacional de Seguridad de Represas. Los vecinos de Bolívar reclaman un plan de emergencia.</td></tr>
+     <tr><td data-l="Tema">Emergencias</td><td data-l="Norma"><a href="https://impo.com.uy/bases/decretos-originales/65-2020" target="_blank" rel="noopener">Decreto 65/020</a> (reglamenta la Ley 18.621 del SINAE)</td><td data-l="Qué exige">Planes de gestión de riesgo y respuesta ante emergencias.</td></tr>
+     <tr><td data-l="Tema">Expropiaciones</td><td data-l="Norma"><a href="https://www.impo.com.uy/bases/leyes/3958-1912" target="_blank" rel="noopener">Ley 3.958</a></td><td data-l="Qué exige">Expropiación por utilidad pública, con justa y previa compensación.</td></tr>
+     <tr><td data-l="Tema">Patrimonio</td><td data-l="Norma"><a href="https://www.impo.com.uy/bases/leyes/14040-1971" target="_blank" rel="noopener">Ley 14.040</a></td><td data-l="Qué exige">Protege bienes históricos y arqueológicos. No encontré un estudio arqueológico publicado de la zona que se inundaría.</td></tr>
+     <tr><td data-l="Tema">Transparencia</td><td data-l="Norma"><a href="https://www.impo.com.uy/bases/leyes/18381-2008" target="_blank" rel="noopener">Ley 18.381</a></td><td data-l="Qué exige">Cualquiera puede pedir los estudios. Así se conocieron el informe del IMFIA y la “categoría A” de la presa.</td></tr>
+    </tbody></table></div>
+   </div>
+  </details>
+
+  <details>
+   <summary><div><h2>Casupá o Arazatí: la controversia</h2><small>Dos formas de asegurar el agua de Montevideo</small></div></summary>
+   <div class="body">
+    <p>Arazatí (también llamado Proyecto Neptuno) era el plan del gobierno de Lacalle Pou: tomar agua del Río de la Plata, en San José, con una planta y 80 km de caños. Lo propuso en 2020, como iniciativa privada, el consorcio Aguas de Montevideo (Saceem, Berkes, Ciemsa y Fast). En julio de 2025 el gobierno de Orsi lo dejó sin efecto y renegoció con el mismo consorcio una nueva planta en Aguas Corrientes. Casupá, en cambio, guarda agua dulce del mismo río Santa Lucía.</p>
+    <div class="scroll"><table class="stack"><thead><tr><th></th><th>Casupá</th><th>Arazatí (original)</th></tr></thead><tbody>
+     <tr><td data-l="">Fuente</td><td data-l="Casupá">Arroyo Casupá, cuenca del Santa Lucía</td><td data-l="Arazatí">Río de la Plata (estuario)</td></tr>
+     <tr><td data-l="">Qué resuelve</td><td data-l="Casupá">Reserva de 118 hm³ para sequías</td><td data-l="Arazatí">Fuente nueva: 200.000 m³ por día</td></tr>
+     <tr><td data-l="">Costo</td><td data-l="Casupá">≈ US$ 130 M (préstamo CAF)</td><td data-l="Arazatí">≈ US$ 295–300 M; más de US$ 480 M en 20 años según estimaciones</td></tr>
+     <tr><td data-l="">Quién opera</td><td data-l="Casupá">OSE</td><td data-l="Arazatí">Mantenimiento privado; un juez lo vio como privatización parcial</td></tr>
+     <tr><td data-l="">Riesgo de calidad</td><td data-l="Casupá">Cianobacterias en el lago (IMFIA)</td><td data-l="Arazatí">Sal, cianobacterias y subproductos del cloro (25 científicos)</td></tr>
+     <tr><td data-l="">Costo territorial</td><td data-l="Casupá">2.126 ha inundadas, ≈ 70 explotaciones, 400 ha de monte</td><td data-l="Arazatí">US$ 60–70 M extra en expropiaciones, pólder y planta de energía, según OSE</td></tr>
+     <tr><td data-l="">En la sequía de 2023</td><td data-l="Casupá">Hubiera aguantado (IMFIA y BID)</td><td data-l="Arazatí">No alcanzaba (estudio BID, según OSE)</td></tr>
+     <tr><td data-l="">Situación</td><td data-l="Casupá">Licitada, sin permiso ambiental</td><td data-l="Arazatí">Cancelado en julio de 2025</td></tr>
+    </tbody></table></div>
+    <h3>Los argumentos de cada lado</h3>
+    <div class="cols">
+     <div class="box"><h4>A favor de Casupá</h4>Agua dulce y de mejor calidad, costo menor, operación estatal y una idea con estudios desde 2000, 2013 y 2017. Ferreri (OSE) recuerda que el Santa Lucía aporta 4.266 hm³ por año, casi 18 veces la demanda de 2035; lo que falta es guardar agua para los meses secos.</div>
+     <div class="box"><h4>A favor de Arazatí</h4>No depende de la misma cuenca que se secó en 2023, suma una fuente distinta y no inunda campos. Sus defensores sostienen que tras una sequía larga Casupá tardaría de 8 a 16 meses en volver a llenarse.</div>
+    </div>
+    <p>Algo que complica el debate: los dos grandes partidos defendieron Casupá en distintos momentos. El Frente Amplio la impulsó en 2019 y la retomó en 2025. El Partido Nacional la incluyó en su programa 2025–2030 y Lacalle Pou dijo en Casupá, en febrero de 2024, que “Uruguay no puede descartar” la represa.</p>
+    <div class="docs"><h4>Documentos oficiales</h4><ul>
+     <li><a href="https://www.gub.uy/presidencia/comunicacion/noticias/proyecto-neptuno-ose-orsi-sanchez-acuerdo" target="_blank" rel="noopener">Presidencia: acuerdo que reemplaza Arazatí</a> <small>(07/2025)</small></li>
+     <li><a href="https://www.gub.uy/presidencia/comunicacion/noticias/gobierno-presento-proyecto-estrategico-para-abastecimiento-agua-potable" target="_blank" rel="noopener">Presidencia: proyecto estratégico de abastecimiento de agua</a></li>
+     <li><a href="https://www.gub.uy/ministerio-ambiente/comunicacion/noticias/ministro-ambiente-presidente-ose-anunciaron-cierre-renegociacion-del-proyecto" target="_blank" rel="noopener">Ministerio de Ambiente: cierre de la renegociación</a></li>
+     <li><a href="https://www.gub.uy/ministerio-ambiente/comunicacion/noticias/ministerio-ambiente-aprueba-autorizacion-ambiental-previa-proyecto-arazati" target="_blank" rel="noopener">Ministerio de Ambiente: autorización ambiental de Arazatí</a> <small>(12/2024)</small></li>
+    </ul></div>
+   </div>
+  </details>
+
+  <details>
+   <summary><div><h2>Área protegida de la cuenca alta</h2><small>De 67.000 a ≈ 45.000 ha, con límites a forestación y minería</small></div></summary>
    <div class="body">
     <p>Para cuidar la calidad del agua, el gobierno propone que la cuenca alta del Casupá entre al Sistema Nacional de Áreas Protegidas como “Área Protegida con Recursos Manejados”. Sería la primera área protegida creada para proteger una fuente de agua potable.</p>
     <div class="row"><span>Propuesta inicial</span><div class="bar"><i class="a" style="width:100%"></i></div><em>67.000 ha</em></div>
@@ -258,7 +402,7 @@ button:hover{border-color:var(--blue)}
   </details>
 
   <details>
-   <summary><div><h2>6. Reclamos de vecinos y productores</h2><small>Tierra, arraigo, costos ocultos y seguridad</small></div></summary>
+   <summary><div><h2>Reclamos de vecinos y productores</h2><small>Tierra, arraigo, costos ocultos y seguridad</small></div></summary>
    <div class="body">
     <div class="cols">
      <div class="box"><h4>Vecinos de Casupá</h4>Grupo de productores (vocero Álvaro Rivadavia, sexta generación en la zona). Dicen que serían expulsados de sus tierras y que en la sequía de 2023 el arroyo tampoco tenía agua. Calculan un costo extra de US$ 6 a 8 M por año (caminos inundados, campos aislados, pérdida de productividad) que OSE no informa. Le llevaron cartas al presidente Orsi en enero y marzo de 2026 y marcharon a la Torre Ejecutiva en agosto.</div>
@@ -274,7 +418,7 @@ button:hover{border-color:var(--blue)}
   </details>
 
   <details>
-   <summary><div><h2>7. Lo que contestó el gobierno</h2><small>“Se mantiene el proyecto”</small></div></summary>
+   <summary><div><h2>Lo que contestó el gobierno</h2><small>“Se mantiene el proyecto”</small></div></summary>
    <div class="body">
     <ul>
      <li><b>Ortuño (Ambiente):</b> reconoce “impactos negativos” y promete compensación, mitigación e indemnizaciones según la ley. Dice que no habrá obra sin autorización ambiental. Denunció que el debate se politizó.</li>
@@ -292,7 +436,7 @@ button:hover{border-color:var(--blue)}
   </details>
 
   <details>
-   <summary><div><h2>8. Oposición y vía judicial</h2><small>Demanda con pedido de cautelar, sin fallo conocido</small></div></summary>
+   <summary><div><h2>Oposición y vía judicial</h2><small>Demanda con pedido de cautelar, sin fallo conocido</small></div></summary>
    <div class="body">
     <p>En julio de 2026 el Partido Independiente presentó una demanda contra OSE y luego se sumaron dirigentes del Partido Nacional, el Colorado, el Constitucional Ambientalista y el PERI, junto con la Federación Rural, la Asociación Rural de Florida, vecinos y productores. Piden la “suspensión inmediata de toda actuación administrativa, contractual, financiera, presupuestal, licitatoria, expropiatoria o material” mientras no haya sentencia. Argumentan que se avanzó con préstamo, licitación y expropiaciones sin permiso ambiental.</p>
     <p>En las fuentes consultadas no aparece una resolución judicial sobre la cautelar; la licitación siguió adelante.</p>
@@ -305,7 +449,35 @@ button:hover{border-color:var(--blue)}
   </details>
 
   <details>
-   <summary><div><h2>9. Análisis económico: ¿hay emisión? ¿de dónde sale la plata?</h2><small>Lectura propia a partir de cifras oficiales; no es asesoramiento</small></div></summary>
+   <summary><div><h2>Intereses en juego y contexto internacional</h2><small>Partidos, gremiales, empresas y la puja entre China y EE.UU.</small></div></summary>
+   <div class="body">
+    <h3>Quién gana y quién pierde</h3>
+    <div class="scroll"><table class="stack"><thead><tr><th>Actor</th><th>Posición</th><th>Qué está en juego</th></tr></thead><tbody>
+     <tr><td data-l="Actor">Gobierno (Frente Amplio)</td><td data-l="Posición">A favor</td><td data-l="Qué está en juego">Fue su alternativa a Arazatí en la campaña de 2024 y es una obra emblemática del período.</td></tr>
+     <tr><td data-l="Actor">Oposición (PN, PC, PI y otros)</td><td data-l="Posición">En contra o pide frenarla</td><td data-l="Qué está en juego">Defender la decisión de Arazatí y representar al electorado rural. El PN tenía Casupá en su propio programa.</td></tr>
+     <tr><td data-l="Actor">Gremiales rurales</td><td data-l="Posición">En contra</td><td data-l="Qué está en juego">Expropiaciones, valor de la tierra y límites productivos del área protegida.</td></tr>
+     <tr><td data-l="Actor">Vecinos de Casupá y Bolívar</td><td data-l="Posición">En contra</td><td data-l="Qué está en juego">Sus campos, el arraigo y la seguridad aguas abajo.</td></tr>
+     <tr><td data-l="Actor">Florida (intendencia y alcaldía)</td><td data-l="Posición">Negocian beneficios</td><td data-l="Qué está en juego">Saneamiento, viviendas, ruta 7 y empleo. El intendente Carlos Enciso recibió a la delegación del gobierno; no encontré una postura pública suya.</td></tr>
+     <tr><td data-l="Actor">Área metropolitana</td><td data-l="Posición">Beneficiaria</td><td data-l="Qué está en juego">Agua segura para entre 1,6 y 2 millones de personas.</td></tr>
+     <tr><td data-l="Actor">Constructoras</td><td data-l="Posición">Compiten</td><td data-l="Qué está en juego">Un contrato de unos US$ 110 M. Berkes está a la vez en Casupá y en la planta de Aguas Corrientes.</td></tr>
+    </tbody></table></div>
+    <h3>Contexto internacional</h3>
+    <ul>
+     <li><b>China y Estados Unidos:</b> dos de los cuatro consorcios incluyen empresas estatales chinas, una de ellas (CCCC) sancionada por Estados Unidos. Orsi viajó a Beijing a principios de 2026 y firmó más de una docena de acuerdos. En marzo de 2026 el ministro Oddone dijo que la presión de Estados Unidos para cortar lazos con China era “impensable” e “insostenible”. Ese clima ya pesó en otras compras, como los patrulleros oceánicos y la red de Antel.</li>
+     <li><b>Antecedentes regionales:</b> Ecuador tuvo problemas graves con la central que construyó Sinohydro. Argentina también contrató a empresas chinas para represas, como Portezuelo del Viento.</li>
+     <li><b>CAF:</b> el préstamo es de un banco regional del que Uruguay es socio. Por eso la licitación sigue sus normas y las ocho salvaguardas ambientales y sociales.</li>
+     <li><b>Clima:</b> en la sequía de 2023 Montevideo tomó agua salobre durante meses. Es el argumento de fondo para tener más reserva de agua dulce.</li>
+    </ul>
+    <div class="docs"><h4>Fuentes</h4><ul>
+     <li><a href="https://www.intellinews.com/uruguay-faces-us-pressure-to-cut-china-ties-economy-minister-warns-434823/" target="_blank" rel="noopener">Oddone y la presión de EE.UU. sobre los vínculos con China</a> <small>(31/03/2026, en inglés)</small></li>
+     <li><a href="https://www.csis.org/analysis/whats-behind-chinas-problematic-advance-uruguay" target="_blank" rel="noopener">CSIS: el avance de China en Uruguay</a> <small>(2026, en inglés; visión crítica desde EE.UU.)</small></li>
+     <li><a href="https://www.gub.uy/presidencia/comunicacion/noticias/represa-casupa-sanchez-agenda-acciones-florida" target="_blank" rel="noopener">Presidencia: agenda de acciones para Florida</a> <small>(18/09/2026)</small></li>
+    </ul></div>
+   </div>
+  </details>
+
+  <details>
+   <summary><div><h2>Análisis económico: ¿hay emisión? ¿de dónde sale la plata?</h2><small>Lectura propia a partir de cifras oficiales; no es asesoramiento</small></div></summary>
    <div class="body">
     <p><b>No hay emisión de dinero.</b> La obra se paga con un préstamo en dólares de un banco de desarrollo. Uruguay no financia su déficit imprimiendo pesos: el Banco Central trabaja con metas de inflación y el Estado cubre sus faltantes con deuda (bonos y organismos como CAF, BID o Banco Mundial). Lo que se genera es <b>deuda pública</b>, no pesos nuevos.</p>
     <div class="cols">
@@ -331,11 +503,13 @@ button:hover{border-color:var(--blue)}
   </details>
 
   <details>
-   <summary><div><h2>10. Preguntas abiertas</h2><small>Lo que todavía no se sabe</small></div></summary>
+   <summary><div><h2>Preguntas abiertas</h2><small>Lo que todavía no se sabe</small></div></summary>
    <div class="body"><ul>
     <li>¿Cuándo sale la Autorización Ambiental Previa y con qué condiciones?</li>
     <li>¿Cuándo es la audiencia pública obligatoria?</li>
-    <li>¿Cuánto ofertó cada consorcio?</li>
+    <li>¿Cuánto ofertó cada consorcio y quiénes son los dueños de las empresas uruguayas y de CVC?</li>
+    <li>¿Cuánto costará por año operar y mantener la presa?</li>
+    <li>¿Hay un relevamiento arqueológico de la zona que se va a inundar?</li>
     <li>¿Resolvió la Justicia la medida cautelar?</li>
     <li>¿Habrá plan de emergencia para Bolívar, Fray Marcos y San Ramón?</li>
     <li>¿Alcanzan US$ 20 M para expropiar unas 3.500 ha?</li>
@@ -344,8 +518,8 @@ button:hover{border-color:var(--blue)}
    </ul></div>
   </details>
 
-  <details>
-   <summary><div><h2>Fuentes</h2><small>Todas consultadas el 11/12/2026</small></div></summary>
+  <details class="nonum">
+   <summary><div><h2>Fuentes</h2><small>Consultadas el 11 y 12/12/2026</small></div></summary>
    <div class="body src"><ul id="srcs"></ul></div>
   </details>
  </div>
@@ -384,6 +558,34 @@ const S=[
 ["Dialogue Earth – Impactos ambientales","https://dialogue.earth/es/?p=60116042"],
 ["Prensa Mercosur / La Mañana – Entrevista a Álvaro Rivadavia","https://prensamercosur.org/2025/11/26/en-sequia-de-2023-en-casupa-no-habia-agua-y-no-resolveria-el-suministro-en-zona-metropolitana/"],
 ["Prensa Mercosur – US$ 22 M en compensaciones","https://prensamercosur.org/2025/09/03/casupa-dudas-de-los-vecinos-y-us-22-millones-que-no-se-sabe-si-daran-para-las-expropiaciones/"],
+["Subrayado – OSE recibió cuatro propuestas","https://www.subrayado.com.uy/ose-recibio-cuatro-propuestas-la-construccion-la-represa-casupa-130-millones-dolares-n1024234"],
+["Subrayado – OSE aprobó el pliego; cuatro precalificados","https://www.subrayado.com.uy/ose-aprobo-pliego-la-licitacion-la-construccion-la-represa-casupa-hay-cuatro-consorcios-precalificados-n1011271"],
+["Montevideo Portal – Los ocho consorcios de la precalificación","https://www.montevideo.com.uy/Noticias/Casupa-ocho-consorcios-presentaron-propuestas-para-precalificacion-de-la-represa-uc945852"],
+["Banco Mundial – Inhabilitación de CCCC (Filipinas)","https://www.worldbank.org/en/news/press-release/2011/07/29/world-bank-applies-2009-debarment-to-china-communications-construction-company-limited-for-fraud-in-philippines-roads-project"],
+["Wikipedia – China Communications Construction Company","https://en.wikipedia.org/wiki/China_Communications_Construction_Company"],
+["Primicias – Reclamo de Ecuador a Sinohydro por Coca Codo Sinclair","https://primicias.ec/noticias/economia/coca-codo-sinclair-sinohydro-fallas-fisuras-arbitraje"],
+["El Comercio (Ecuador) – Acuerdo por Coca Codo Sinclair","https://www.elcomercio.com/actualidad/negocios/ecuador-recibira-400-millones-de-dolares-por-recibir-coca-codo-sinclair-y-las-fusiras/"],
+["MLex – El Banco Mundial amonesta a Sinohydro","https://www.mlex.com/mlex/amp/articles/2085048"],
+["EconoJournal – Quién es Sinohydro","https://econojournal.com.ar/actualidad-mineria-energia/quien-es-sinohydro-el-gigante-chino-que-construiria-portezuelo-del-viento/"],
+["La Nación (vía vLex) – Mario Rovella y la causa Cuadernos","https://ar.vlex.com/vid/mario-rovella-conoci-senor-738250829"],
+["BNamericas – UT Queiroz Galvão–Rovella Carranza","https://bnamericas.com/en/company-profile/ut-queiroz-galvao---rovella-carranza"],
+["Ferrere – Fusión de Conimex y Traxpalco","https://www.ferrere.com/en/news/ferrere-asesora-a-dos-grandes-constructoras-viales-en-su-fusion/"],
+["Uruguay XXI – Ficha de Berkes","https://www.uruguayxxi.gub.uy/en/buyer-catalog/berkes/"],
+["Jornal do Comércio – Toniolo, Busnello y su recuperación judicial","https://www.jornaldocomercio.com/economia/2026/12/1273461-toniolo-busnello-projeta-sair-da-recuperacao-judicial-ate-2027.html"],
+["El Observador – Las empresas detrás de Neptuno","https://www.elobservador.com.uy/nota/las-empresas-detras-de-la-inversion-millonaria-que-anuncio-lacalle-pou--20213311440/amp"],
+["Corte Electoral – Donaciones Frente Amplio 2024","https://www.gub.uy/corte-electoral/sites/corte-electoral/files/2024-10/Partido%20Frente%20Amplio_Donaciones%20y%20contribuciones.pdf"],
+["IMPO – Ley 18.485, art. 45","https://impo.com.uy/bases/leyes/18485-2009/45"],
+["El Observador – Informe del IMFIA sobre calidad del agua","https://www.elobservador.com.uy/nacional/informe-facultad-ingenieria-calidad-del-agua-la-represa-casupa-destaca-que-no-habra-problema-caudal-pero-advierte-cianobacterias-n6056292"],
+["El Observador – Impactos y mitigación según OSE","https://elobservador.com.uy/tala-monte-nativo-exclusion-del-ganado-rescate-fauna-y-riesgo-algas-los-impactos-casupa-y-las-medidas-mitigacion-propuestas-ose-n6066841"],
+["El Observador – Carta de académicos sobre Neptuno","https://www.elobservador.com.uy/nacional/academicos-enviaron-una-carta-al-gobierno-electo-proyecto-neptuno-es-una-estrategia-inapropiada-generar-una-fuente-alternativa-agua-potable-n5974550"],
+["El Observador – Ferreri: por qué no Arazatí","https://www.elobservador.com.uy/nacional/presidente-ose-no-hacer-arazati-tiene-fundamento-tecnico-construir-la-nueva-planta-aguas-corrientes-y-casupa-es-lo-prioritario-n6009409"],
+["Ámbito – Aguas Corrientes costará un tercio menos que Arazatí","https://www.ambito.com/uruguay/la-planta-potabilizadora-aguas-corrientes-costara-un-tercio-menos-que-el-proyecto-arazati-n6168861"],
+["Montevideo Portal – Cambios al contrato con Aguas de Montevideo","https://www.montevideo.com.uy/Noticias/OSE-firmo-cambios-al-contrato-de-Proyecto-Neptuno-que-cambia-y-cuanto-costara-uc954976"],
+["BNamericas – Fallo contra el proyecto de US$ 295 M","https://bnamericas.com/en/news/ruling-against-us295mn-project-reignites-uruguay-water-debate"],
+["Wikipedia – Project Neptuno","https://en.wikipedia.org/wiki/Project_Neptuno"],
+["Intellinews – Oddone y la presión de EE.UU.","https://www.intellinews.com/uruguay-faces-us-pressure-to-cut-china-ties-economy-minister-warns-434823/"],
+["CSIS – El avance de China en Uruguay","https://www.csis.org/analysis/whats-behind-chinas-problematic-advance-uruguay"],
+["Presidencia – Agenda de acciones para Florida","https://www.gub.uy/presidencia/comunicacion/noticias/represa-casupa-sanchez-agenda-acciones-florida"],
 ["LaRed21 – Casupá en los planes de Lacalle Pou y Delgado","https://www.lr21.com.uy/politica/1501304-represa-casupa-lacalle-pou-partido-nacional-coalicion"]
 ];
 const ul=document.getElementById('srcs');

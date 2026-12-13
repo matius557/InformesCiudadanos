@@ -2,7 +2,7 @@
 
 Informes de divulgación sobre temas públicos de Uruguay, con datos y fuentes oficiales. Se leen desde el celular.
 
-https://matius557.github.io/InformesCiudadanos/
+https://informesciudadanos.netlify.app/
 
 - **Recortes de horas en UTU**: `recortes-biologia-utu/`
 - **Represa de Casupá**: `represa-casupa/`

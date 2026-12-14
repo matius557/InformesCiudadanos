@@ -146,6 +146,22 @@ button:hover{border-color:var(--blue)}
 .subt{font-size:14px;color:var(--mut);columns:2;column-gap:28px;padding-left:1.1em;margin:6px 0 14px}
 @media(max-width:700px){.subt{columns:1}}
 .subt li{font-size:14px;break-inside:avoid;margin:2px 0}
+.caja{margin:12px 0;padding:14px 16px;border-radius:10px}
+.caja h4{margin:0 0 8px;font-size:16px}
+.caja.gasto{background:light-dark(#fbeaf0,#3a1524);border:1px solid light-dark(#f0b9cc,#7a3350)}
+.caja.venta{background:light-dark(#e3f6ea,#11301f);border:1px solid light-dark(#9fd9b4,#2c6b45)}
+.caja .bar{background:light-dark(#f3d3de,#55233a)}
+.caja .tot{font-size:16px;margin:10px 0 0}
+.caja .tot small{color:var(--mut);font-weight:400}
+.caja.gasto .tot{font-weight:700}
+.rep{border:0;height:26px;gap:2px}
+.rep .am{background:var(--amber)}.rep .bl{background:var(--blue)}.rep .zf{background:#8a5cf6}
+.cols{display:flex;align-items:flex-end;gap:10px;height:300px;padding-top:6px}
+.cols>div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:2px;text-align:center}
+.cols i{display:block;width:min(64px,70%)}
+.cols i.bl{background:var(--blue)}.cols i.zf{background:#8a5cf6}.cols i.out{background:var(--mut)}
+.cols em{font-style:normal;font-weight:700;font-size:15px}
+.cols span{font-size:13px;color:var(--mut);min-height:2.6em;margin-top:4px}
 </style>
 </head>
 <body>
@@ -249,6 +265,7 @@ button:hover{border-color:var(--blue)}
     <ul>
      <li><b>Los ingresos vienen casi todos de datos de la empresa.</b> Los US$ 280 M incluyen aportes a la seguridad social, que después se pagan como jubilaciones, e impuestos de contratistas y proveedores, no solo de UPM.</li>
      <li><b>No hay un dato oficial de la DGI</b> sobre cuánto recauda de la cadena forestal que le vende a UPM. Los impuestos de todo el sector forestal promediaban US$ 280 M por año en 2017, pero esa cifra se superpone con la anterior.</li>
+     <li><b>Hay un dato con base en la DGI que da menos.</b> Una presentación publicada por Presidencia en 2024 calcula US$ 172 M por año para toda la forestación para celulosa del país. Se explica en la sección «Análisis financiero».</li>
      <li><b>El impuesto que no se cobra no aparece como gasto.</b> Con la ganancia operativa de 2025 (unos US$ 360 M al año), un IRAE de 25% serían unos US$ 90 M por año. Con el mínimo global de 15% serían unos US$ 54 M.</li>
      <li><b>Tampoco se cuenta</b> el costo de los funcionarios que controlan, ni los daños ambientales, ni el desgaste de rutas.</li>
      <li><b>Del otro lado,</b> los salarios netos de la cadena de UPM 2 suman unos US$ 290 M por año y las exportaciones de UPM unos US$ 1.900 M por año.</li>
@@ -383,6 +400,101 @@ button:hover{border-color:var(--blue)}
 <div class="simple"><h4>Explicado en simple</h4><p>La planta de Paso de los Toros costó unos 3.470 millones de dólares. Con lo que gana hoy, UPM la recupera en unos diez años, hacia 2033. No son mil millones por año: son entre 250 y 380.</p></div><div class="docs"><h4>Documentos</h4><ul>
 <li><a href="https://www.upm.com/siteassets/investors/reports-and-presentations/2025/upm-ceo-presentation-q4-2025-final.pdf" target="_blank" rel="noopener">UPM: presentación de resultados del 4.º trimestre de 2025</a> <small>(PDF en inglés)</small></li>
 <li><a href="https://www.pulpapernews.com/en/node/17422" target="_blank" rel="noopener">Pulp &amp; Paper News: resultados de UPM en 2025</a> <small>(en inglés)</small></li>
+</ul></div>
+   </div>
+  </details>
+  <details>
+   <summary><div><h2>Análisis financiero</h2><small>Cuánto se gasta, a cuánto se vende y qué le queda a cada uno en cada etapa</small></div></summary>
+   <div class="body">
+
+    <p>Las cifras de esta sección están en <b>millones de dólares corrientes por año</b> y corresponden a la cadena de UPM en 2025: 3,06 millones de toneladas de celulosa y unos 11,3 millones de metros cúbicos de madera.</p>
+    <p>Hay tres tipos de número. Las ventas, la ganancia y el desgaste de la planta salen de los resultados que publica UPM. La venta de madera se calculó con el precio puesto en planta. El desglose de gastos por rubro es una <b>estimación</b>: no hay balances públicos de los contratistas ni de la planta por rubro, así que vale como orden de magnitud.</p>
+
+    <h3>1. Monte y transporte</h3>
+    <p>Unos US$ 60 por metro cúbico de troncos puestos en la planta.</p>
+<div class="caja gasto"><h4>Siembra, mantenimiento, cosecha y transporte</h4><div class="row"><span>Máquinas y camiones</span><div class="bar"><i class="a" style="width:31.4%"></i></div><em>135</em></div><div class="row"><span>Sueldos</span><div class="bar"><i class="a" style="width:26.7%"></i></div><em>115</em></div><div class="row"><span>Combustible</span><div class="bar"><i class="a" style="width:25.6%"></i></div><em>110</em></div><div class="row"><span>Siembra y cuidado</span><div class="bar"><i class="a" style="width:10.5%"></i></div><em>45</em></div><div class="row"><span>Caminos y carga</span><div class="bar"><i class="a" style="width:5.8%"></i></div><em>25</em></div><p class="tot">Total de gastos: US$ 430 M <small>(estimado)</small></p></div><div class="caja venta"><h4>Venta de la madera: US$ 673 M</h4><div class="sbar rep"><span class="am" style="flex:430"></span><span class="bl" style="flex:118"></span><span class="zf" style="flex:125"></span></div><p class="tot">A los privados les quedan <b>US$ 118 M</b> (18%). En impuestos y aportes, el Estado recibe <b>US$ 125 M</b> (19%).</p><p class="note">De los US$ 118 M, unos 65 son renta de la tierra y unos 53 ganancia de forestales y contratistas. UPM tiene campos propios y arrendados, así que una parte de esa ganancia es suya; no hay dato público para separarla.</p></div>
+    <h3>2. Planta de celulosa</h3>
+    <p>Unos US$ 581 por tonelada de celulosa vendida. La planta está en zona franca.</p>
+<div class="caja gasto"><h4>Troncos, químicos, mantenimiento y demás gastos</h4><div class="row"><span>Troncos (etapa 1)</span><div class="bar"><i class="a" style="width:100%"></i></div><em>673</em></div><div class="row"><span>Desgaste de la planta</span><div class="bar"><i class="a" style="width:26.9%"></i></div><em>181</em></div><div class="row"><span>Mantenimiento y otros</span><div class="bar"><i class="a" style="width:26.2%"></i></div><em>176</em></div><div class="row"><span>Flete y puerto</span><div class="bar"><i class="a" style="width:23%"></i></div><em>155</em></div><div class="row"><span>Químicos e insumos</span><div class="bar"><i class="a" style="width:22.3%"></i></div><em>150</em></div><div class="row"><span>Sueldos</span><div class="bar"><i class="a" style="width:10.4%"></i></div><em>70</em></div><p class="tot">Total de gastos: US$ 1.405 M</p></div><div class="caja venta"><h4>Venta de la celulosa: US$ 1.777 M</h4><div class="sbar rep"><span class="am" style="flex:1405"></span><span class="bl" style="flex:338"></span><span class="zf" style="flex:34"></span></div><p class="tot">A UPM le quedan <b>US$ 338 M</b> (19%). En impuestos y aportes, el Estado recibe <b>US$ 34 M</b> (2%).</p></div><div class="leg"><span><i class="am"></i>Gastos</span><span><i class="bl"></i>Ganancia privada</span><span><i class="zf"></i>Estado</span></div>
+    <p>El total de gastos de la planta sale de restar a las ventas la ganancia operativa y lo que recibe el Estado. Es un dato firme; lo estimado es cómo se reparte entre rubros.</p>
+
+    <h3>3. Toda la cadena, hasta el papel</h3>
+    <p>En Uruguay se produce la materia prima. La celulosa se convierte en papel en fábricas de los compradores, sobre todo en China y Europa.</p>
+<div class="esq"><b>Esquema</b><div class="cols">
+      <div><em>673</em><i class="zf" style="height:7px"></i><i class="bl" style="height:29px"></i><span>Madera en planta</span></div>
+      <div><em>1.777</em><i class="zf" style="height:9px"></i><i class="bl" style="height:86px"></i><span>Celulosa vendida</span></div>
+      <div><em>4.100</em><i class="out" style="height:125px"></i><i class="zf" style="height:9px"></i><i class="bl" style="height:86px"></i><span>Papel tisú, en el exterior</span></div>
+     </div>
+     <div class="leg"><span><i class="bl"></i>Privados en Uruguay: 1.618</span><span><i class="zf"></i>Estado uruguayo: 159</span><span><i class="out"></i>Fuera del país: 2.323</span></div><p class="note">Valor acumulado en cada paso, en millones de dólares corrientes por año. El valor del papel supone que toda la celulosa termina en tisú a US$ 1.340 por tonelada.</p></div><div class="scroll"><table class="stack"><thead><tr>
+<th>Dónde se agrega el valor</th>
+<th>US$ M por año</th>
+<th>Parte del valor final</th>
+</tr></thead><tbody>
+<tr><td data-l="Dónde se agrega el valor">En Uruguay, sector privado</td><td data-l="US$ M por año">1.618</td><td data-l="Parte del valor final">39%</td></tr>
+<tr><td data-l="Dónde se agrega el valor">En Uruguay, Estado</td><td data-l="US$ M por año">159</td><td data-l="Parte del valor final">4%</td></tr>
+<tr><td data-l="Dónde se agrega el valor">Fuera del país</td><td data-l="US$ M por año">2.323</td><td data-l="Parte del valor final">57%</td></tr>
+</tbody></table></div>
+    <p>La venta de celulosa incluye el flete hasta el comprador, que en parte se paga a navieras de afuera. Con el precio en puerto uruguayo, la parte de Uruguay baja a 37%, que es la cifra de la sección anterior.</p>
+
+    <h3>Cuánto recibe el Estado: dos cifras que no coinciden</h3>
+    <p>UPM informa US$ 280 M por año en impuestos y aportes de UPM 2 y su cadena, y un estudio que encargó calculó US$ 90 M para la cadena de Fray Bentos. Suman US$ 370 M.</p>
+    <p>Una presentación publicada por Presidencia en diciembre de 2024, con recaudación de la DGI por rama de actividad, da para toda la forestación para celulosa del país <b>US$ 172 M por año</b> (promedio 2022-2023). Incluye a las dos empresas de celulosa.</p>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Concepto</th>
+<th>US$ M por año</th>
+</tr></thead><tbody>
+<tr><td data-l="Concepto">IRPF de los trabajadores</td><td data-l="US$ M por año">35,8</td></tr>
+<tr><td data-l="Concepto">Aportes personales a la seguridad social</td><td data-l="US$ M por año">38,8</td></tr>
+<tr><td data-l="Concepto">Aportes patronales</td><td data-l="US$ M por año">10,3</td></tr>
+<tr><td data-l="Concepto">IRAE</td><td data-l="US$ M por año">21,3</td></tr>
+<tr><td data-l="Concepto">IVA</td><td data-l="US$ M por año">9,9</td></tr>
+<tr><td data-l="Concepto">Fideicomiso del gasoil</td><td data-l="US$ M por año">12,9</td></tr>
+<tr><td data-l="Concepto">Otras tasas e impuestos</td><td data-l="US$ M por año">42,8</td></tr>
+<tr><td data-l="Concepto"><b>Total</b></td><td data-l="US$ M por año"><b>172</b></td></tr>
+</tbody></table></div>
+    <p>Con 3,3 millones de toneladas por año en ese período, son unos US$ 52 por tonelada. Aplicado a la cadena de UPM en 2025 da unos US$ 159 M, que es la cifra usada en esta sección. El reparto entre monte y planta se hizo según los trabajadores de cada fase: 7.600 en la fase primaria, 2.100 en transporte y 2.700 en la industria.</p>
+    <p>Los dos datos son de años distintos y no miden exactamente lo mismo, pero la diferencia es grande. Si vale la cifra menor, el Estado recibe menos de los US$ 193 M por año que gasta en el tren y las obras.</p>
+
+    <h3>Comparación con otros países</h3>
+    <h4>Plantar eucalipto</h4>
+    <p>Los estudios internacionales miden la ganancia anual sobre lo invertido, sin contar el precio de la tierra, y toman 8% real como referencia.</p>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>País y especie</th>
+<th>Ganancia anual</th>
+</tr></thead><tbody>
+<tr><td data-l="País y especie">Uruguay, eucalipto globulus</td><td data-l="Ganancia anual">13,2%</td></tr>
+<tr><td data-l="País y especie">Uruguay, eucalipto para celulosa</td><td data-l="Ganancia anual">10,4%</td></tr>
+<tr><td data-l="País y especie">España, eucalipto globulus</td><td data-l="Ganancia anual">9,6%</td></tr>
+<tr><td data-l="País y especie">Brasil, eucalipto para celulosa</td><td data-l="Ganancia anual">8,1%</td></tr>
+<tr><td data-l="País y especie">Argentina, eucalipto en Corrientes</td><td data-l="Ganancia anual">7,5%</td></tr>
+</tbody></table></div>
+    <h4>La planta de celulosa, 2025</h4>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Indicador</th>
+<th>UPM en Uruguay</th>
+<th>Suzano (Brasil)</th>
+</tr></thead><tbody>
+<tr><td data-l="Indicador">De cada US$ 100 vendidos, quedan antes del desgaste</td><td data-l="UPM en Uruguay">US$ 29</td><td data-l="Suzano (Brasil)">US$ 43</td></tr>
+<tr><td data-l="Indicador">Ganancia anual sobre el capital</td><td data-l="UPM en Uruguay">5,1%</td><td data-l="Suzano (Brasil)">11,5%</td></tr>
+<tr><td data-l="Indicador">Impuesto a la renta</td><td data-l="UPM en Uruguay">0% (zona franca)</td><td data-l="Suzano (Brasil)">Paga en Brasil</td></tr>
+</tbody></table></div>
+    <p>Suzano es la mayor productora de celulosa de eucalipto del mundo y también vende papel y cartón, así que su margen no es solo de celulosa. UPM anunció para Paso de los Toros un costo en efectivo de unos US$ 280 por tonelada entregada; con los resultados de 2025 el costo da cerca de US$ 410. La meta que UPM se fijó para Uruguay es una ganancia sobre el capital de más de 14%.</p>
+    <p>2025 fue un año de precios bajos: las utilidades de la chilena Arauco cayeron más de 90%. Si la planta uruguaya llega a su meta, la ganancia casi se triplica y lo que recibe el Estado cambia muy poco, porque no cobra sobre esa ganancia.</p>
+<div class="simple"><h4>Explicado en simple</h4>
+    <ul>
+     <li>El monte y el transporte venden unos 673 millones de dólares por año. De ahí sale casi todo lo que recibe el Estado.</li>
+     <li>La planta vende 1.777 millones y se queda con 338 de ganancia. Al Estado le deja unos 34.</li>
+     <li>De cada 100 dólares que vale el papel final, 57 se generan fuera de Uruguay y al Estado uruguayo le llegan 4.</li>
+     <li>Plantar eucalipto en Uruguay rinde algo más que en los países vecinos. La planta, en 2025, ganó menos de lo que la propia empresa considera normal.</li>
+    </ul></div><div class="docs"><h4>Documentos</h4><ul>
+<li><a href="https://medios.presidencia.gub.uy/tav_portal/2024/noticias/AN_111/presentacion.pdf" target="_blank" rel="noopener">Presidencia: aporte de impuestos por cadena agroindustrial, con datos de DGI</a> <small>(12/12/2024, PDF)</small></li>
+<li><a href="https://www.upm.com/siteassets/investors/reports-and-presentations/2025/upm-ceo-presentation-q4-2025-final.pdf" target="_blank" rel="noopener">UPM: presentación de resultados del 4.º trimestre de 2025</a> <small>(PDF en inglés)</small></li>
+<li><a href="https://fastmarkets.com/insights/pulp-capacity-increase-upm-paso-de-los-toros-mill" target="_blank" rel="noopener">Fastmarkets: costo en efectivo previsto para Paso de los Toros</a> <small>(2023, en inglés)</small></li>
+<li><a href="https://www.upm.com/siteassets/investors/reports-and-presentations/2024/upmcmd2024_renewable_fibres_presentation_20240905.pdf.pdf" target="_blank" rel="noopener">UPM: metas para el negocio de fibras, día del inversor 2024</a> <small>(PDF en inglés)</small></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7399712/table/t0005" target="_blank" rel="noopener">Cubbage y otros: rentabilidad de plantaciones forestales en el mundo</a> <small>(estudios de 2015 a 2020, en inglés)</small></li>
+<li><a href="https://www.suzano.com.br/en/news-post/suzano-reports-record-sales-and-continued-improvements-in-operational-efficiency-in-2025" target="_blank" rel="noopener">Suzano: resultados de 2025</a> <small>(11/02/2026, en inglés)</small></li>
+<li><a href="https://www.df.cl/empresas/industria/utilidades-de-arauco-se-desploman-mas-de-un-90-en-2025-y-caen-ventas-en" target="_blank" rel="noopener">Diario Financiero: utilidades de Arauco en 2025</a> <small>(2026)</small></li>
+<li><a href="https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/politicas-y-gestion/boletines-estadisticos-del-sector-forestal" target="_blank" rel="noopener">MGAP: boletín estadístico del sector forestal</a> <small>(2026)</small></li>
 </ul></div>
    </div>
   </details>
@@ -849,6 +961,34 @@ button:hover{border-color:var(--blue)}
 <script>
 {
 const S=[
+[
+"Presidencia – Aporte de impuestos por cadena agroindustrial, con datos de DGI (12/12/2024)",
+"https://medios.presidencia.gub.uy/tav_portal/2024/noticias/AN_111/presentacion.pdf"
+],
+[
+"Fastmarkets – Costo en efectivo previsto para Paso de los Toros",
+"https://fastmarkets.com/insights/pulp-capacity-increase-upm-paso-de-los-toros-mill"
+],
+[
+"UPM – Metas para el negocio de fibras, día del inversor 2024",
+"https://www.upm.com/siteassets/investors/reports-and-presentations/2024/upmcmd2024_renewable_fibres_presentation_20240905.pdf.pdf"
+],
+[
+"Cubbage y otros – Rentabilidad de plantaciones forestales en el mundo",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC7399712/table/t0005"
+],
+[
+"Suzano – Resultados de 2025",
+"https://www.suzano.com.br/en/news-post/suzano-reports-record-sales-and-continued-improvements-in-operational-efficiency-in-2025"
+],
+[
+"Diario Financiero – Utilidades de Arauco en 2025",
+"https://www.df.cl/empresas/industria/utilidades-de-arauco-se-desploman-mas-de-un-90-en-2025-y-caen-ventas-en"
+],
+[
+"MGAP – Boletín estadístico del sector forestal 2026",
+"https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/politicas-y-gestion/boletines-estadisticos-del-sector-forestal"
+],
 [
 "Contrato entre la República Oriental del Uruguay y UPM (07/11/2017)",
 "https://medios.presidencia.gub.uy/tav_portal/2017/noticias/NO_Y823/contrato_final.pdf"

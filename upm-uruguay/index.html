@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UPM en Uruguay</title>
+<meta name="description" content="UPM en Uruguay: qué gana el país, qué paga y quién controla. Balance anual, tren, zona franca, ambiente, dueños, directivos y transparencia, con fuentes.">
+<meta property="og:title" content="UPM en Uruguay">
+<meta property="og:description" content="UPM en Uruguay: qué gana el país, qué paga y quién controla. Balance anual, tren, zona franca, ambiente, dueños, directivos y transparencia, con fuentes.">
+<meta property="og:url" content="https://informesciudadanos.netlify.app/upm-uruguay/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#101418,#e9edf2);--mut:light-dark(#4a5560,#a3adb8);--line:light-dark(#dde3ea,#2a313a);--blue:light-dark(#0a5cff,#5b93ff);--green:light-dark(#00a05a,#3cc985);--amber:light-dark(#b97f00,#ffc23d);--red:light-dark(#d0261f,#ff6a63);--panel:light-dark(#f4f7fb,#161b22);--wash:light-dark(#eaf1ff,#14213a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(24px,4vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.top{background:var(--wash);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.4rem)}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;letter-spacing:-.02em;font-weight:800;margin:0 0 12px}
+.lead{font-size:18px;max-width:62ch;margin:0}
+.date{color:var(--mut);font-size:14px;margin:0 0 10px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:24px}
+.kpi{background:var(--bg);padding:14px 16px}
+.kpi b{display:block;font-size:clamp(24px,3vw,32px);font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.kpi span{font-size:14px;color:var(--mut)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:28px}
+@media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.chart h3{font-size:17px;margin:0 0 12px}
+.row{display:grid;grid-template-columns:9.5em minmax(0,1fr) max-content;gap:10px;align-items:center;margin:8px 0;font-size:15px}
+.bar{height:26px;background:var(--line);position:relative}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--blue)}
+.bar i.g{background:var(--green)}
+.bar i.a{background:var(--amber)}
+.row em{font-style:normal;font-weight:600;white-space:nowrap}
+.note{font-size:13px;color:var(--mut);margin-top:8px}
+.status{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px;margin-top:28px}
+.st{border-left:4px solid var(--blue);padding:8px 12px;background:var(--panel)}
+.st.warn{border-color:var(--amber)}
+.st.no{border-color:var(--red)}
+.st.ok{border-color:var(--green)}
+.st b{display:block;font-size:15px}
+.st span{font-size:14px;color:var(--mut)}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:18px 0;display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+details{counter-increment:sec}
+details.nonum{counter-increment:none}
+summary h2::before{content:counter(sec) ". "}
+details.nonum summary h2::before{content:none}
+summary h2{font-size:clamp(20px,2.4vw,26px);margin:0;letter-spacing:-.01em;line-height:1.2}
+summary small{display:block;font-size:15px;color:var(--mut);font-weight:400;margin-top:4px}
+summary::after{content:"+";font-size:28px;font-weight:600;color:var(--blue);line-height:1}
+details[open] summary::after{content:"−"}
+.body{padding:0 0 24px;max-width:860px}
+.body p,.body li{font-size:16px}
+.body ul{padding-left:1.2em}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mut)}
+td.d{white-space:nowrap;font-weight:600}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+@media(max-width:700px){.cols{grid-template-columns:minmax(0,1fr)}}
+.box{background:var(--panel);padding:14px 16px}
+.box h4{margin:0 0 6px;font-size:16px}
+.src{font-size:14px}
+.src a{color:var(--blue);overflow-wrap:anywhere}
+.docs{margin-top:18px;padding:12px 16px;border:1px solid var(--line);border-left:4px solid var(--blue);background:var(--bg)}
+.docs h4{margin:0 0 6px;font-size:15px}
+.docs ul{margin:0;padding-left:1.1em}
+.docs li{font-size:15px;margin:4px 0}
+.docs a{color:var(--blue);overflow-wrap:anywhere}
+.docs small{color:var(--mut)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:32px;align-items:center}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.cover{order:-1;max-width:360px;margin:0 auto}}
+.cover{position:relative;margin:0}
+.cover img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 2px 0 var(--line)}
+.cartel{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%) rotate(-6deg);background:#ffb400;color:#101418;font:800 clamp(18px,2.4vw,24px)/1.1 Figtree,system-ui,sans-serif;letter-spacing:-.01em;padding:10px 18px;border:3px solid #101418;white-space:nowrap}
+.cover figcaption{font-size:13px;color:var(--mut);margin-top:8px}
+#intro{position:fixed;inset:0;z-index:50;background:#0f2a52;display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) 16px max(16px,env(safe-area-inset-bottom,0px));cursor:pointer;transition:opacity .5s ease,visibility .5s}
+#intro.out{opacity:0;visibility:hidden}
+#intro .in{position:relative;height:min(88svh,760px);max-width:92vw;aspect-ratio:720/1111}
+#intro img{width:100%;height:100%;object-fit:contain;display:block;border-radius:16px;animation:zoom 2.2s ease-out both}
+#intro .cartel{animation:sello .45s .35s cubic-bezier(.2,1.6,.4,1) both;font-size:clamp(20px,5vw,30px)}
+#intro small{position:absolute;bottom:-28px;left:0;right:0;text-align:center;color:#cfe0ff;font-size:13px}
+@keyframes zoom{from{transform:scale(1.04)}to{transform:scale(1)}}
+@keyframes sello{from{transform:translate(-50%,-50%) rotate(-6deg) scale(2.2);opacity:0}to{transform:translate(-50%,-50%) rotate(-6deg) scale(1);opacity:1}}
+@media(prefers-reduced-motion:reduce){#intro img,#intro .cartel{animation:none}}
+b.no{color:var(--red)}
+b.warn{color:var(--amber)}
+.body .kpis{margin:12px 0 14px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;background:var(--panel);border:1px solid var(--line);margin-right:4px}
+main{counter-reset:sec}
+h3{font-size:18px;margin:22px 0 8px;letter-spacing:-.01em}
+.ctrl{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 4px}
+button{font:600 15px Figtree,system-ui,sans-serif;padding:10px 14px;min-height:44px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--blue)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0}.stack td::before{content:attr(data-l);color:var(--mut);font-weight:600}.row{grid-template-columns:7em minmax(0,1fr) max-content}}
+
+.simple{margin:18px 0 6px;padding:14px 16px;background:light-dark(#e3f6ea,#11301f);border:1px solid light-dark(#9fd9b4,#2c6b45);border-left:6px solid var(--green)}
+.simple h4{margin:0 0 6px;font-size:16px;color:light-dark(#0b6b3c,#7be0a8)}
+.simple p,.simple li{font-size:16px;margin:6px 0}
+.simple ul{margin:0;padding-left:1.1em}
+.esq{margin:16px 0;padding:14px 14px 10px;border:1px solid var(--line);background:var(--bg)}
+.esq>b{display:block;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}
+.esq .note{margin:8px 0 0}
+.flow{display:grid;gap:6px}
+.step{display:grid;grid-template-columns:2em minmax(0,1fr);gap:10px;align-items:start;padding:9px 12px;background:var(--panel);border-left:5px solid var(--green)}
+.step i{font-style:normal;font-weight:800;font-size:18px;line-height:1.3}
+.step b{display:block;font-size:15px}
+.step span{font-size:14px;color:var(--mut)}
+.step.zf{border-color:#8a5cf6}
+.step.out{border-color:var(--mut)}
+.step.bl{border-color:var(--blue)}
+.step.am{border-color:var(--amber)}
+.step.rd{border-color:var(--red)}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mut);margin-top:10px}
+.leg i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;background:var(--green)}
+.leg i.zf{background:#8a5cf6}.leg i.out{background:var(--mut)}.leg i.bl{background:var(--blue)}.leg i.am{background:var(--amber)}.leg i.rd{background:var(--red)}
+.sbar{display:flex;height:34px;border:1px solid var(--line)}
+.sbar span{display:block;height:100%}
+.bar i.v{background:#8a5cf6}.bar i.m{background:var(--mut)}.bar i.r{background:var(--red)}
+.fam{display:block;width:100%;max-width:420px;margin:0 auto;height:auto}
+.fam text{font-family:Figtree,system-ui,sans-serif;fill:var(--ink)}
+.fam .t1{font-size:14px;font-weight:600}.fam .t2{font-size:12px;fill:var(--mut)}
+.fam .ks{fill:light-dark(#dff3ea,#10382c);stroke:light-dark(#0f6e56,#5dcaa5)}
+.fam .ka{fill:light-dark(#fbe9e2,#41200f);stroke:light-dark(#993c1d,#f0997b)}
+.fam .kp{fill:var(--panel);stroke:var(--ink)}
+.fam line,.fam path{stroke:var(--mut);fill:none}
+.ph{aspect-ratio:720/1111;width:100%;border-radius:14px;background:#0f3d2e;color:#eaf7ef;display:grid;align-content:space-between;padding:9% 8%;overflow:hidden;position:relative}
+.ph b{font:800 clamp(26px,7vw,40px)/1.02 Figtree,system-ui,sans-serif;letter-spacing:-.02em}
+.ph span{font-size:15px;color:#b7dcc6}
+.ph svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;opacity:.55}
+#intro{background:#0b2b20}
+#intro .ph{height:100%;animation:zoom 2.2s ease-out both}
+@media(prefers-reduced-motion:reduce){#intro .ph{animation:none}}
+.body h4{font-size:16px;margin:16px 0 6px}
+.subt{font-size:14px;color:var(--mut);columns:2;column-gap:28px;padding-left:1.1em;margin:6px 0 14px}
+@media(max-width:700px){.subt{columns:1}}
+.subt li{font-size:14px;break-inside:avoid;margin:2px 0}
+</style>
+</head>
+<body>
+
+<div id="intro" role="button" aria-label="Saltear introducción" tabindex="0"><div class="in"><div class="ph"><b>UPM en Uruguay</b><svg viewBox="0 0 720 420" aria-hidden="true"><g fill="#1f6b4c"><path d="M40 420V250l40-70 40 70v170zM150 420V220l45-80 45 80v200zM270 420V260l35-60 35 60v160z"/></g><g fill="#2a8a61"><path d="M400 420V300h60V180h36v120h50V230h30v70h84v120z"/><path d="M468 170c0-30 30-30 30-60 0 30 30 30 30 60z" opacity=".6"/></g></svg><span>Celulosa, tren, zona franca y control</span></div><span class="cartel">Informe de divulgación</span><small>Tocá para entrar</small></div></div>
+<header class="band top">
+ <div class="wrap">
+  <div class="hero">
+   <div>
+  <p class="date">Situación al 14 de diciembre de 2026</p>
+  <h1>UPM en Uruguay: qué gana el país, qué paga y quién controla</h1>
+  <p class="lead">UPM tiene dos plantas de celulosa en zona franca y no paga impuesto a la renta. El Estado le paga a un consorcio US$ 406.000 por día durante 15 años por el tren que usa la empresa, y a cambio recibe impuestos de la cadena, salarios y exportaciones. Este informe ordena las cifras públicas, muestra quiénes son los dueños y directivos, y explica qué herramientas existen para controlar.</p>
+   </div>
+   <figure class="cover">
+    <div class="ph"><b>UPM en Uruguay</b><svg viewBox="0 0 720 420" aria-hidden="true"><g fill="#1f6b4c"><path d="M40 420V250l40-70 40 70v170zM150 420V220l45-80 45 80v200zM270 420V260l35-60 35 60v160z"/></g><g fill="#2a8a61"><path d="M400 420V300h60V180h36v120h50V230h30v70h84v120z"/><path d="M468 170c0-30 30-30 30-60 0 30 30 30 30 60z" opacity=".6"/></g></svg><span>Celulosa, tren, zona franca y control</span></div>
+    <span class="cartel">Informe de divulgación</span>
+   </figure>
+  </div>
+  <div class="kpis">
+   <div class="kpi"><b>US$ 3.470 M</b><span>invirtió UPM en Paso de los Toros (dólares corrientes, 2023)</span></div>
+   <div class="kpi"><b>US$ 148 M</b><span>paga el Estado por año por el tren, hasta 2039</span></div>
+   <div class="kpi"><b>0%</b><span>de impuesto a la renta por estar en zona franca</span></div>
+   <div class="kpi"><b>7.000</b><span>empleos directos entre UPM y sus contratistas</span></div>
+  </div>
+  <div class="grid2">
+   <div class="chart">
+    <h3>Lo que el Estado gasta y recibe por año</h3>
+    <div class="row"><span>Gasta</span><div class="bar"><i class="a" style="width:49.3%"></i></div><em>US$ 193 M</em></div>
+    <div class="row"><span>Recibe</span><div class="bar"><i class="g" style="width:100%"></i></div><em>US$ 391 M</em></div>
+    <p class="note">Millones de dólares corrientes por año, sin ajustar por inflación. Lo que recibe incluye US$ 280 M de impuestos y aportes de toda la cadena de UPM 2, un dato que dio la propia empresa. Los pagos únicos se repartieron en 15 años.</p>
+   </div>
+   <div class="chart">
+    <h3>Dónde se genera el valor de una tonelada</h3>
+    <div class="row"><span>Monte</span><div class="bar"><i class="g" style="width:7%"></i></div><em>US$ 55</em></div>
+    <div class="row"><span>Cosecha y flete</span><div class="bar"><i class="g" style="width:21%"></i></div><em>US$ 165</em></div>
+    <div class="row"><span>Planta (zona franca)</span><div class="bar"><i class="v" style="width:35%"></i></div><em>US$ 280</em></div>
+    <div class="row"><span>Fuera del país</span><div class="bar"><i class="m" style="width:100%"></i></div><em>US$ 840</em></div>
+    <p class="note">Dólares corrientes por tonelada de celulosa, valores aproximados de 2025. “Fuera del país” es el barco, la venta y la fabricación de papel tisú en Europa.</p>
+   </div>
+  </div>
+  <div class="status">
+   <div class="st no"><b>Impuesto a la renta</b><span>No lo paga: las plantas están en zona franca</span></div>
+   <div class="st no"><b>Pago por el agua del río</b><span>No existe: el canon nunca se reglamentó</span></div>
+   <div class="st warn"><b>Tren</b><span>El Estado paga la obra; UPM paga un canon de US$ 5,4 M por año</span></div>
+   <div class="st ok"><b>Multas ambientales</b><span>Tres conocidas, pagadas: US$ 443.000 en total</span></div>
+  </div>
+ </div>
+</header>
+
+<main class="band">
+ <div class="wrap">
+  <div class="ctrl"><button id="openAll" type="button">Abrir todo</button><button id="closeAll" type="button">Cerrar todo</button></div>
+
+  <details>
+   <summary><div><h2>El negocio, paso a paso</h2><small>Ocho niveles, del vivero al papel, y quién manda en cada uno</small></div></summary>
+   <div class="body">
+
+    <p>La celulosa es la fibra de la madera, ya separada y blanqueada, que después se usa para fabricar papel, papel higiénico, servilletas y etiquetas. UPM produce en Uruguay celulosa de eucalipto en dos plantas: Fray Bentos (desde 2007, 1,3 millones de toneladas por año) y Paso de los Toros (desde 2023, 2,1 millones de toneladas por año).</p>
+<div class="esq"><b>Esquema</b><div class="flow"><div class="step "><i>1</i><div><b>Viveros y genética</b><span>UPM tiene sus propios viveros</span></div></div><div class="step "><i>2</i><div><b>Plantaciones</b><span>Campos propios y unos 900 productores asociados</span></div></div><div class="step "><i>3</i><div><b>Cosecha y camiones</b><span>Contratistas uruguayos</span></div></div><div class="step zf"><i>4</i><div><b>Planta de celulosa</b><span>Zona franca: 0% de impuesto a la renta</span></div></div><div class="step "><i>5</i><div><b>Tren y barcazas</b><span>El tren lo paga el Estado; UPM paga un canon</span></div></div><div class="step zf"><i>6</i><div><b>Terminal y puerto</b><span>Concesión de 50 años en Montevideo</span></div></div><div class="step out"><i>7</i><div><b>Venta</b><span>La firma vendedora del contrato es UPM Pulp Oy, de Finlandia</span></div></div><div class="step out"><i>8</i><div><b>Papel, tisú y etiquetas</b><span>China, Europa y Estados Unidos</span></div></div></div><div class="leg"><span><i></i>En Uruguay, paga impuestos</span><span><i class="zf"></i>En Uruguay, régimen especial</span><span><i class="out"></i>Fuera de Uruguay</span></div></div>
+    <p>Además hay tres actividades que cruzan toda la cadena: una planta química que abastece a las plantas, la electricidad que las plantas generan y le venden a UTE, y la sociedad holandesa (UPM BV) de la que dependen las empresas uruguayas.</p>
+    <p>UPM está presente en casi todos los niveles. Que una sola empresa controle toda la cadena se llama <b>integración vertical</b>, y le permite fijar los precios a los que sus propias empresas se venden entre sí. No está verificado que todas las ventas al exterior pasen por UPM Pulp Oy.</p>
+<div class="simple"><h4>Explicado en simple</h4><p>UPM planta los árboles, los corta, los convierte en celulosa y la vende. Los pasos que pagan impuestos comunes son los del campo y el transporte. La planta y el puerto, que son los que más valor agregan, tienen un régimen especial. Lo que más vale, que es fabricar papel, se hace afuera.</p></div><div class="docs"><h4>Documentos</h4><ul>
+<li><a href="https://medios.presidencia.gub.uy/tav_portal/2017/noticias/NO_Y823/contrato_final.pdf" target="_blank" rel="noopener">Contrato entre la República Oriental del Uruguay y UPM</a> <small>(07/11/2017, PDF)</small></li>
+<li><a href="https://www.upm.com/siteassets/investors/reports-and-presentations/2024/day-1_upm-uruguay-overview.pdf" target="_blank" rel="noopener">UPM: presentación de sus operaciones en Uruguay</a> <small>(2024, PDF en inglés)</small></li>
+<li><a href="https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/uruguay-inauguro-upm-paso-toros-planta-industrial-impactara-34-pbi-nacional" target="_blank" rel="noopener">MIEM: inauguración de UPM Paso de los Toros</a> <small>(2023)</small></li>
+</ul></div>
+   </div>
+  </details>
+  <details>
+   <summary><div><h2>El balance anual para el Estado</h2><small>Cuánto gasta, cuánto recibe y qué queda afuera de la cuenta</small></div></summary>
+   <div class="body">
+
+    <p>Todas las cifras están en <b>millones de dólares estadounidenses corrientes por año</b>, sin ajustar por inflación. Los pagos que se hacen una sola vez se repartieron en 15 años, que es el plazo del contrato del tren.</p>
+    <h3>Lo que gasta el Estado</h3>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Concepto</th>
+<th>US$ M por año</th>
+</tr></thead><tbody>
+<tr><td data-l="Concepto">Tren: pago al consorcio (US$ 406.000 por día, construcción y mantenimiento)</td><td data-l="US$ M por año">148,2</td></tr>
+<tr><td data-l="Concepto">Tren: acuerdo por atrasos en los pagos (144 en total)</td><td data-l="US$ M por año">9,6</td></tr>
+<tr><td data-l="Concepto">Tren: expropiaciones (54,6 en total)</td><td data-l="US$ M por año">3,6</td></tr>
+<tr><td data-l="Concepto">Puerto de Montevideo: obras atribuidas al proyecto (unos 250)</td><td data-l="US$ M por año">16,7</td></tr>
+<tr><td data-l="Concepto">Rutas para la carga forestal (200, menos 60 que aportó UPM)</td><td data-l="US$ M por año">9,3</td></tr>
+<tr><td data-l="Concepto">UTE: refuerzo de la red eléctrica (78 en total)</td><td data-l="US$ M por año">5,2</td></tr>
+<tr><td data-l="Concepto"><b>Total con datos</b></td><td data-l="US$ M por año"><b>192,6</b></td></tr>
+</tbody></table></div>
+    <h3>Lo que recibe el Estado</h3>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Concepto</th>
+<th>US$ M por año</th>
+</tr></thead><tbody>
+<tr><td data-l="Concepto">Impuestos y aportes a la seguridad social de UPM 2 y su cadena (dato de la empresa, 2023)</td><td data-l="US$ M por año">280,0</td></tr>
+<tr><td data-l="Concepto">Impuestos de la cadena de Fray Bentos (estudio pagado por UPM, 2015)</td><td data-l="US$ M por año">90,0</td></tr>
+<tr><td data-l="Concepto">Canon que paga UPM por usar el tren (US$ 450.000 por mes)</td><td data-l="US$ M por año">5,4</td></tr>
+<tr><td data-l="Concepto">IRAE que paga el consorcio del tren (105,7 en valor presente, repartido)</td><td data-l="US$ M por año">7,0</td></tr>
+<tr><td data-l="Concepto">Ahorro de UTE en compra de energía (acuerdo de 2019)</td><td data-l="US$ M por año">7,0</td></tr>
+<tr><td data-l="Concepto">Fondo de innovación (aporte de UPM durante 23 años)</td><td data-l="US$ M por año">1,5</td></tr>
+<tr><td data-l="Concepto"><b>Total</b></td><td data-l="US$ M por año"><b>390,9</b></td></tr>
+</tbody></table></div><div class="esq"><b>Esquema</b><div class="row"><span>Gasta</span><div class="bar"><i class="a" style="width:49.3%"></i></div><em>US$ 193 M</em></div><div class="row"><span>Recibe</span><div class="bar"><i class="g" style="width:100%"></i></div><em>US$ 391 M</em></div><div class="row"><span>Diferencia</span><div class="bar"><i class="" style="width:50.7%"></i></div><em>US$ 198 M</em></div><p class="note">Millones de dólares corrientes por año.</p></div>
+    <h3>Lo que hay que tener en cuenta</h3>
+    <ul>
+     <li><b>Los ingresos vienen casi todos de datos de la empresa.</b> Los US$ 280 M incluyen aportes a la seguridad social, que después se pagan como jubilaciones, e impuestos de contratistas y proveedores, no solo de UPM.</li>
+     <li><b>No hay un dato oficial de la DGI</b> sobre cuánto recauda de la cadena forestal que le vende a UPM. Los impuestos de todo el sector forestal promediaban US$ 280 M por año en 2017, pero esa cifra se superpone con la anterior.</li>
+     <li><b>El impuesto que no se cobra no aparece como gasto.</b> Con la ganancia operativa de 2025 (unos US$ 360 M al año), un IRAE de 25% serían unos US$ 90 M por año. Con el mínimo global de 15% serían unos US$ 54 M.</li>
+     <li><b>Tampoco se cuenta</b> el costo de los funcionarios que controlan, ni los daños ambientales, ni el desgaste de rutas.</li>
+     <li><b>Del otro lado,</b> los salarios netos de la cadena de UPM 2 suman unos US$ 290 M por año y las exportaciones de UPM unos US$ 1.900 M por año.</li>
+    </ul>
+<div class="simple"><h4>Explicado en simple</h4><p>En la cuenta de caja, el Estado recibe más de lo que gasta. Pero casi todo lo que recibe son impuestos de trabajadores, contratistas y proveedores, según números de la propia empresa. La planta en sí no paga impuesto a la renta. El gasto más grande es el tren.</p></div><div class="docs"><h4>Documentos</h4><ul>
+<li><a href="https://www.gub.uy/ministerio-economia-finanzas/comunicacion/noticias/autoridades-participaron-inauguracion-upm-paso-toros" target="_blank" rel="noopener">MEF: inauguración de UPM Paso de los Toros (inversión e impuestos anunciados)</a> <small>(2023)</small></li>
+<li><a href="https://www.upm.uy/siteassets/documents/cpa-ferrere-estudio-de-impacto-socioeconomico-de-upm-2015-resumen.pdf" target="_blank" rel="noopener">CPA Ferrere: impacto socioeconómico de UPM</a> <small>(2015, estudio encargado por UPM, PDF)</small></li>
+<li><a href="https://medios.presidencia.gub.uy/tav_portal/2019/noticias/AD_336/0.%20Escenarios%20UPM%20versi%C3%B3n%20MEF%20OPP%20(10-12).pdf" target="_blank" rel="noopener">MEF y OPP: escenarios del proyecto UPM</a> <small>(2019, PDF)</small></li>
+<li><a href="https://www.gub.uy/presidencia/comunicacion/noticias/nuevo-memorando-entendimiento-upm" target="_blank" rel="noopener">Presidencia: memorando de entendimiento con UPM</a> <small>(2019)</small></li>
+<li><a href="https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/inline-files/informe_valor_por_dinero_fc.pdf" target="_blank" rel="noopener">MEF: informe de valor por dinero del Ferrocarril Central</a> <small>(PDF)</small></li>
+</ul></div>
+   </div>
+  </details>
+  <details>
+   <summary><div><h2>El tren</h2><small>Lo paga el Estado, lo usa sobre todo UPM</small></div></summary>
+   <div class="body">
+
+    <p>El Ferrocarril Central une Paso de los Toros con el puerto de Montevideo. Se hizo por participación público-privada: un consorcio lo construyó y lo mantiene, y el Estado le paga <b>US$ 406.000 por día durante 15 años</b>.</p>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Dato</th>
+<th>Valor</th>
+</tr></thead><tbody>
+<tr><td data-l="Dato">Pago del Estado por año</td><td data-l="Valor">US$ 148 M (dólares corrientes)</td></tr>
+<tr><td data-l="Dato">Costo total para el Estado en 15 años</td><td data-l="Valor">Entre US$ 2.263 M y US$ 2.309 M, según la fuente</td></tr>
+<tr><td data-l="Dato">Costo de la obra al terminar</td><td data-l="Valor">US$ 1.250 M, un 30% más que los 959 previstos (dato del ministro de Transporte en el Parlamento, 2024)</td></tr>
+<tr><td data-l="Dato">Acuerdo por atrasos de pago al consorcio</td><td data-l="Valor">US$ 144 M (2025)</td></tr>
+<tr><td data-l="Dato">Expropiaciones</td><td data-l="Valor">US$ 54,6 M</td></tr>
+<tr><td data-l="Dato">Canon que paga UPM</td><td data-l="Valor">US$ 450.000 por mes: US$ 5,4 M por año</td></tr>
+<tr><td data-l="Dato">Carga transportada desde 2024</td><td data-l="Valor">8 millones de toneladas (7 de celulosa y 1 de insumos)</td></tr>
+<tr><td data-l="Dato">Otros usuarios</td><td data-l="Valor">Grupo RAS empezó a operar trenes propios en 2026</td></tr>
+</tbody></table></div>
+    <h3>La discusión por el canon</h3>
+    <p>En 2019 un abogado constitucionalista denunció que la versión en español del contrato decía 0,5 dólares por tonelada bruta-kilómetro y la versión en inglés una cifra diez veces menor. El peaje que hoy fija el decreto 128/2025 es de 0,005 dólares por tonelada bruta-kilómetro. La diferencia entre una cifra y otra es enorme:</p>
+<div class="esq"><b>Esquema</b><div class="row"><span>Paga hoy</span><div class="bar"><i class="g" style="width:2%"></i></div><em>US$ 5,4 M</em></div><div class="row"><span>A 0,005</span><div class="bar"><i class="g" style="width:2%"></i></div><em>US$ 5,1 M</em></div><div class="row"><span>A 0,05</span><div class="bar"><i class="a" style="width:10%"></i></div><em>US$ 51 M</em></div><div class="row"><span>A 0,5</span><div class="bar"><i class="r" style="width:100%"></i></div><em>US$ 512 M</em></div><p class="note">Millones de dólares por año. Estimación con 4 millones de toneladas por año y 256 km de vía. Usa toneladas netas; el peaje se cobra por tonelada bruta, así que los montos reales serían algo mayores.</p></div>
+    <p>La Fiscalía de Delitos Económicos archivó la denuncia penal por este tema en enero de 2021 (ver la sección de vínculos políticos).</p>
+<div class="simple"><h4>Explicado en simple</h4><p>El tren cuesta unos 148 millones de dólares por año y lo paga el Estado. UPM paga 5,4 millones por año por usarlo. El tren queda para el país y ya lo usa otra empresa, pero por ahora la carga es casi toda de UPM.</p></div><div class="docs"><h4>Documentos</h4><ul>
+<li><a href="https://www.gub.uy/ministerio-transporte-obras-publicas/comunicacion/noticias/segundo-aniversario-ferrocarril-central" target="_blank" rel="noopener">MTOP: segundo aniversario del Ferrocarril Central</a> <small>(2026)</small></li>
+<li><a href="https://www.impo.com.uy/bases/decretos/128-2025" target="_blank" rel="noopener">Decreto 128/2025: peaje del Ferrocarril Central</a> <small>(IMPO)</small></li>
+<li><a href="https://www.gub.uy/presidencia/comunicacion/noticias/gobierno-firmo-acuerdo-grupo-via-central-evita-arbitraje" target="_blank" rel="noopener">Presidencia: acuerdo con Grupo Vía Central que evita un arbitraje</a> <small>(2025)</small></li>
+<li><a href="https://www.subrayado.com.uy/ferrocarril-central-falero-aseguro-que-imprevisiones-del-gobierno-anterior-la-obra-costara-30-mas-n939162" target="_blank" rel="noopener">Subrayado: el ministro de Transporte informó el costo del tren en el Parlamento</a> <small>(2024)</small></li>
+<li><a href="https://www.180.com.uy/articulo/80461_el-negocio-del-ferrocarril-central-estado-pagara-406000-dolares-por-dia-durante-15-anos" target="_blank" rel="noopener">Portal 180: el Estado pagará US$ 406.000 por día durante 15 años</a> <small>(2019)</small></li>
+<li><a href="https://www.montevideo.com.uy/Noticias/Por-error-en-contrato-UPM-paga-diez-veces-menos-en-uso-de-via-ferrea--segun-abogado-uc718604" target="_blank" rel="noopener">Montevideo Portal: la denuncia por la diferencia entre las versiones del contrato</a> <small>(2019)</small></li>
+<li><a href="https://www.xn--lamaana-7za.uy/actualidad/el-ferrocarril-central-cumple-dos-anos-con-el-desafio-de-rentabilizar-la-obra-mas-cara-del-pais/" target="_blank" rel="noopener">La Mañana: el Ferrocarril Central cumple dos años</a> <small>(2026)</small></li>
+</ul></div>
+   </div>
+  </details>
+  <details>
+   <summary><div><h2>Zona franca e impuestos</h2><small>Qué pagaría la misma planta en otros países</small></div></summary>
+   <div class="body">
+
+    <p>Las dos plantas funcionan en zonas francas. Eso significa que <b>no pagan impuesto a la renta (IRAE) ni impuesto al patrimonio</b>. Sí pagan impuestos las empresas del grupo que están fuera de la zona franca, como UPM Forestal Oriental, y todos sus contratistas y trabajadores.</p>
+    <p>La tabla estima cuánto impuesto a la renta pagaría por año la operación uruguaya de UPM según el país. Se parte de la ganancia operativa del cuarto trimestre de 2025 multiplicada por cuatro: 312 millones de euros, unos <b>US$ 359 M</b> a 1,15 dólares por euro.</p>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>País o régimen</th>
+<th>Tasa</th>
+<th>Impuesto estimado (US$ M por año)</th>
+</tr></thead><tbody>
+<tr><td data-l="País o régimen">Uruguay, zona franca (hoy)</td><td data-l="Tasa">0%</td><td data-l="Impuesto estimado (US$ M por año)">0</td></tr>
+<tr><td data-l="País o régimen">Uruguay, régimen general (IRAE)</td><td data-l="Tasa">25%</td><td data-l="Impuesto estimado (US$ M por año)">90</td></tr>
+<tr><td data-l="País o régimen">Brasil</td><td data-l="Tasa">34%</td><td data-l="Impuesto estimado (US$ M por año)">122</td></tr>
+<tr><td data-l="País o régimen">Brasil con incentivo regional (SUDENE o SUDAM)</td><td data-l="Tasa">15,3%</td><td data-l="Impuesto estimado (US$ M por año)">55</td></tr>
+<tr><td data-l="País o régimen">Estados Unidos (tasa federal)</td><td data-l="Tasa">21%</td><td data-l="Impuesto estimado (US$ M por año)">75</td></tr>
+<tr><td data-l="País o régimen">Italia</td><td data-l="Tasa">27,9%</td><td data-l="Impuesto estimado (US$ M por año)">100</td></tr>
+<tr><td data-l="País o régimen">China</td><td data-l="Tasa">25%</td><td data-l="Impuesto estimado (US$ M por año)">90</td></tr>
+<tr><td data-l="País o régimen">Rusia</td><td data-l="Tasa">25%</td><td data-l="Impuesto estimado (US$ M por año)">90</td></tr>
+<tr><td data-l="País o régimen">Mínimo global de la OCDE</td><td data-l="Tasa">15%</td><td data-l="Impuesto estimado (US$ M por año)">54</td></tr>
+</tbody></table></div>
+    <p class="note">Estimación gruesa, en dólares corrientes. La ganancia operativa no es igual a la ganancia que paga impuestos, y cada país tiene deducciones e incentivos. Sirve para comparar el orden de magnitud.</p>
+    <h3>El impuesto mínimo global</h3>
+    <p>La OCDE acordó un impuesto mínimo de 15% para las multinacionales grandes. Si Uruguay no lo cobra, lo puede cobrar el país de la casa matriz. En ese caso la exoneración uruguaya deja de beneficiar a la empresa y pasa a beneficiar al fisco de Finlandia.</p>
+    <h3>Precios internos</h3>
+    <p>Como la planta no paga renta, a UPM le conviene que la ganancia quede en la planta. El punto a controlar es el precio al que UPM Forestal Oriental, que sí paga impuestos, le vende la madera a la planta. Si ese precio es bajo, la ganancia se corre de la empresa que paga a la que no paga. Controlar esos precios (precios de transferencia) le corresponde a la DGI.</p>
+<div class="simple"><h4>Explicado en simple</h4><p>La planta no paga impuesto a la renta. En el régimen común pagaría unos 90 millones de dólares por año. Hay una regla internacional nueva que dice que, si Uruguay no cobra al menos 15%, puede cobrarlo Finlandia.</p></div><div class="docs"><h4>Documentos</h4><ul>
+<li><a href="https://www.upm.com/siteassets/investors/reports-and-presentations/2025/upm-ceo-presentation-q4-2025-final.pdf" target="_blank" rel="noopener">UPM: presentación de resultados del 4.º trimestre de 2025</a> <small>(PDF en inglés)</small></li>
+<li><a href="https://assets.kpmg.com/content/dam/kpmg/uy/pdf/Monitor/MS_090925_1122.pdf" target="_blank" rel="noopener">KPMG Uruguay: impuesto mínimo global</a> <small>(2025, PDF)</small></li>
+<li><a href="https://www.gov.br/sudene/pt-br/assuntos/incentivos-fiscais/arquivos/incentivosmanual2023.pdf" target="_blank" rel="noopener">SUDENE: manual de incentivos fiscales (Brasil)</a> <small>(2023, PDF)</small></li>
+</ul></div>
+   </div>
+  </details>
+  <details>
+   <summary><div><h2>Cuánto vale cada etapa</h2><small>El valor de una tonelada, desde el árbol en pie hasta el papel</small></div></summary>
+   <div class="body">
+
+    <p>Valores en <b>dólares corrientes por tonelada de celulosa seca</b>. Para pasar de madera a celulosa se usó una relación de 3,7 m³ de madera por tonelada, que es la habitual del eucalipto; es un supuesto, no un dato oficial uruguayo.</p>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Etapa</th>
+<th>Precio (US$ por t de celulosa)</th>
+<th>Valor que agrega</th>
+<th>Dónde</th>
+</tr></thead><tbody>
+<tr><td data-l="Etapa">1. Madera en pie (lo que cobra el dueño del monte)</td><td data-l="Precio (US$ por t de celulosa)">≈ 55 (entre 20 y 85)</td><td data-l="Valor que agrega">55</td><td data-l="Dónde">Uruguay, paga impuestos</td></tr>
+<tr><td data-l="Etapa">2. Madera puesta en planta (cosecha y camión)</td><td data-l="Precio (US$ por t de celulosa)">≈ 220 (entre 185 y 300)</td><td data-l="Valor que agrega">≈ 165</td><td data-l="Dónde">Uruguay, paga impuestos</td></tr>
+<tr><td data-l="Etapa">3. Celulosa en puerto uruguayo (2025)</td><td data-l="Precio (US$ por t de celulosa)">≈ 500</td><td data-l="Valor que agrega">≈ 280</td><td data-l="Dónde">Uruguay, zona franca</td></tr>
+<tr><td data-l="Etapa">4. Celulosa puesta en China, precio neto</td><td data-l="Precio (US$ por t de celulosa)">≈ 550 (entre 490 y 600)</td><td data-l="Valor que agrega">≈ 50</td><td data-l="Dónde">Barco y venta</td></tr>
+<tr><td data-l="Etapa">5. Bobina de papel tisú en Europa</td><td data-l="Precio (US$ por t de celulosa)">≈ 1.340</td><td data-l="Valor que agrega">≈ 790</td><td data-l="Dónde">Fuera de Uruguay</td></tr>
+</tbody></table></div><div class="esq"><b>Esquema</b><div class="sbar"><span style="width:4%;background:var(--green)"></span><span style="width:12%;background:var(--green);opacity:.65"></span><span style="width:21%;background:#8a5cf6"></span><span style="width:63%;background:var(--mut)"></span></div><div class="leg"><span><i></i>Monte y cosecha: 16%</span><span><i class="zf"></i>Planta en zona franca: 21%</span><span><i class="out"></i>Fuera del país: 63%</span></div><p class="note">Reparto del valor de una bobina de tisú de US$ 1.340 por tonelada.</p></div>
+    <ul>
+     <li>De cada tonelada de tisú, un <b>37% del valor</b> se genera en Uruguay (los US$ 500 de la celulosa). El dueño del monte recibe cerca de un <b>4%</b>.</li>
+     <li>El precio de la madera es bastante estable y el de la celulosa se mueve mucho. Cuando la celulosa sube, como en 2026 (US$ 601 por tonelada en el segundo trimestre), casi toda la suba queda en la planta.</li>
+     <li>El dato más flojo es el de la madera en pie: las fuentes son de 2019 y 2024 y dan valores distintos.</li>
+     <li>En Europa el precio “de lista” de la celulosa ronda el doble del precio neto que realmente se cobra, por los descuentos.</li>
+    </ul>
+<div class="simple"><h4>Explicado en simple</h4><p>De cada 100 pesos que vale el papel, unos 16 quedan en el campo y el transporte, unos 21 en la planta, que no paga renta, y 63 se generan fuera del país.</p></div><div class="docs"><h4>Documentos</h4><ul>
+<li><a href="https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/datos-y-estadisticas/datos/precio-madera-puesta-industria" target="_blank" rel="noopener">MGAP: precio de madera puesta en industria</a> <small>(13/12/2023)</small></li>
+<li><a href="https://www.elobservador.com.uy/nota/con-la-celulosa-no-alcanza-por-que-se-malvende-la-madera-de-mayor-valor--2019412201514" target="_blank" rel="noopener">El Observador: por qué se malvende la madera</a> <small>(2019)</small></li>
+<li><a href="https://www.argentinaforestal.com/2025/12/09/sector-forestal-espera-cerrar-el-ano-como-lider-exportador/" target="_blank" rel="noopener">Argentina Forestal: la celulosa ronda los 500 dólares por tonelada</a> <small>(09/12/2025)</small></li>
+<li><a href="https://iciforestal.uy/economia-y-empresas/economia-y-mercados/la-celulosa-revierte-la-caida-de-2025-los-precios-se-recuperan-en-2026-y-mejoran-el-escenario-para-uruguay" target="_blank" rel="noopener">ICI Forestal: los precios se recuperan en 2026</a> <small>(2026)</small></li>
+<li><a href="https://www.fastmarkets.com/insights/european-tissue-jumbo-roll-prices-flat-in-october-pressure-on-prices-continues/" target="_blank" rel="noopener">Fastmarkets: precios de bobinas de tisú en Europa</a> <small>(octubre de 2025, en inglés)</small></li>
+<li><a href="https://www.fastmarkets.com/insights/pulp-capacity-curtailments-global-pulp-market-2026/" target="_blank" rel="noopener">Fastmarkets: mercado mundial de celulosa en 2026</a> <small>(en inglés)</small></li>
+</ul></div>
+   </div>
+  </details>
+  <details>
+   <summary><div><h2>Cuándo recupera UPM lo que invirtió</h2><small>Con los resultados que publica la empresa, hacia 2033</small></div></summary>
+   <div class="body">
+
+    <p>UPM publica los resultados de su operación en Uruguay (las dos plantas y las plantaciones). Están en euros; aquí se pasan a dólares a 1,15 dólares por euro. Son valores corrientes, sin ajustar por inflación.</p>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Indicador</th>
+<th>2025</th>
+<th>Enero a setiembre de 2026</th>
+</tr></thead><tbody>
+<tr><td data-l="Indicador">Ventas</td><td data-l="2025">US$ 1.777 M</td><td data-l="Enero a setiembre de 2026">US$ 1.417 M</td></tr>
+<tr><td data-l="Indicador">Ganancia antes de descontar el desgaste de la planta (EBITDA)</td><td data-l="2025">US$ 519 M</td><td data-l="Enero a setiembre de 2026">US$ 531 M</td></tr>
+<tr><td data-l="Indicador">Ganancia operativa (EBIT)</td><td data-l="2025">US$ 338 M</td><td data-l="Enero a setiembre de 2026">US$ 323 M</td></tr>
+<tr><td data-l="Indicador">Celulosa entregada</td><td data-l="2025">3,06 millones de t</td><td data-l="Enero a setiembre de 2026">2,33 millones de t</td></tr>
+<tr><td data-l="Indicador">Rentabilidad sobre el capital invertido (ROCE)</td><td data-l="2025">5,1%</td><td data-l="Enero a setiembre de 2026">6,8%</td></tr>
+</tbody></table></div>
+    <p>Si a UPM 2 le toca el 69% de esas ganancias (por su parte de la producción) y se le descuentan unos US$ 105 M por año de inversiones de mantenimiento, el flujo anual queda en unos US$ 251 M con los resultados de 2025 y unos US$ 381 M con los de 2026.</p>
+<div class="esq"><b>Esquema</b><div class="row"><span>2023</span><div class="bar"><i class="m" style="width:98%"></i></div><em>Falta 3.407</em></div><div class="row"><span>2025</span><div class="bar"><i class="m" style="width:85%"></i></div><em>Falta 2.955</em></div><div class="row"><span>2027</span><div class="bar"><i class="m" style="width:63%"></i></div><em>Falta 2.192</em></div><div class="row"><span>2029</span><div class="bar"><i class="m" style="width:41%"></i></div><em>Falta 1.429</em></div><div class="row"><span>2031</span><div class="bar"><i class="m" style="width:19%"></i></div><em>Falta 666</em></div><div class="row"><span>2033</span><div class="bar"><i class="g" style="width:100%"></i></div><em>Recuperada</em></div><p class="note">Millones de dólares corrientes que faltan recuperar de los US$ 3.470 M invertidos en UPM 2.</p></div>
+    <p class="note">Estimación. Los resultados de 2023 y 2024 no se publicaron separados por país, así que esos años son supuestos. No se descuenta impuesto a la renta porque en zona franca no se paga, y no se incluye lo invertido en plantaciones.</p>
+<div class="simple"><h4>Explicado en simple</h4><p>La planta de Paso de los Toros costó unos 3.470 millones de dólares. Con lo que gana hoy, UPM la recupera en unos diez años, hacia 2033. No son mil millones por año: son entre 250 y 380.</p></div><div class="docs"><h4>Documentos</h4><ul>
+<li><a href="https://www.upm.com/siteassets/investors/reports-and-presentations/2025/upm-ceo-presentation-q4-2025-final.pdf" target="_blank" rel="noopener">UPM: presentación de resultados del 4.º trimestre de 2025</a> <small>(PDF en inglés)</small></li>
+<li><a href="https://www.pulpapernews.com/en/node/17422" target="_blank" rel="noopener">Pulp &amp; Paper News: resultados de UPM en 2025</a> <small>(en inglés)</small></li>
+</ul></div>
+   </div>
+  </details>
+  <details>
+   <summary><div><h2>Ambiente</h2><small>Agua, efluentes, multas y cómo se castiga en otros países</small></div></summary>
+   <div class="body">
+
+    <h3>El agua</h3>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Dato</th>
+<th>Valor</th>
+</tr></thead><tbody>
+<tr><td data-l="Dato">Agua que toma UPM 2 del río Negro (dato de la empresa)</td><td data-l="Valor">1,5 m³ por segundo: 129.600 m³ por día</td></tr>
+<tr><td data-l="Dato">Equivale al consumo de</td><td data-l="Valor">Cerca de un millón de personas, a 130 litros por día cada una</td></tr>
+<tr><td data-l="Dato">Agua por tonelada de celulosa</td><td data-l="Valor">22,5 m³</td></tr>
+<tr><td data-l="Dato">Efluentes tratados que vuelven al río</td><td data-l="Valor">106.500 m³ por día</td></tr>
+<tr><td data-l="Dato">Caudal mínimo del río para poder verter</td><td data-l="Valor">80 m³ por segundo</td></tr>
+<tr><td data-l="Dato">Lo que paga por el agua que toma</td><td data-l="Valor">Nada</td></tr>
+</tbody></table></div>
+    <p>La mayor parte del agua vuelve al río como efluente tratado. La ley de Política Nacional de Aguas (18.610) prevé cobrar por el uso del agua, pero nunca se reglamentó: hoy ninguna industria paga canon por el agua cruda que toma de un río.</p>
+    <h3>Si hubiera canon</h3>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Escenario</th>
+<th>US$ por m³</th>
+<th>US$ por tonelada</th>
+<th>US$ M por año</th>
+</tr></thead><tbody>
+<tr><td data-l="Escenario">Lo que pagan en promedio las empresas en Brasil</td><td data-l="US$ por m³">0,0009</td><td data-l="US$ por tonelada">0,02</td><td data-l="US$ M por año">0,04</td></tr>
+<tr><td data-l="Escenario">Canon de 1 centavo de dólar por m³</td><td data-l="US$ por m³">0,01</td><td data-l="US$ por tonelada">0,23</td><td data-l="US$ M por año">0,47</td></tr>
+<tr><td data-l="Escenario">Canon de 10 centavos de dólar por m³</td><td data-l="US$ por m³">0,10</td><td data-l="US$ por tonelada">2,25</td><td data-l="US$ M por año">4,73</td></tr>
+<tr><td data-l="Escenario">Tarifa industrial de OSE 2025 (agua potable; sirve solo como techo)</td><td data-l="US$ por m³">3,64</td><td data-l="US$ por tonelada">81,90</td><td data-l="US$ M por año">172</td></tr>
+</tbody></table></div>
+    <p class="note">Dólares corrientes. La tarifa de OSE incluye potabilizar y distribuir; el agua cruda vale mucho menos.</p>
+    <h3>Multas conocidas</h3>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Año</th>
+<th>Planta</th>
+<th>Motivo</th>
+<th>US$ (de cada año)</th>
+</tr></thead><tbody>
+<tr><td data-l="Año">2022</td><td data-l="Planta">Vivero de Paysandú</td><td data-l="Motivo">Productos no habilitados y vertidos</td><td data-l="US$ (de cada año)">25.000</td></tr>
+<tr><td data-l="Año">2023</td><td data-l="Planta">Paso de los Toros</td><td data-l="Motivo">Derrame de un millón de litros con soda cáustica al arroyo Sauce</td><td data-l="US$ (de cada año)">188.000</td></tr>
+<tr><td data-l="Año">2025</td><td data-l="Planta">Fray Bentos</td><td data-l="Motivo">Derrame de ácido sulfúrico en el muelle</td><td data-l="US$ (de cada año)">230.000</td></tr>
+<tr><td data-l="Año"></td><td data-l="Planta"></td><td data-l="Motivo"><b>Total</b></td><td data-l="US$ (de cada año)"><b>443.000</b></td></tr>
+</tbody></table></div>
+    <p>El total equivale al <b>0,02%</b> de lo que UPM exporta en un año. El reglamento que subió la multa máxima a 100.000 UR (unos US$ 4,2 M) es de enero de 2025.</p>
+    <h3>Cómo se castiga en otros lugares</h3>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>País</th>
+<th>Multa máxima</th>
+<th>Castigo penal a la empresa</th>
+</tr></thead><tbody>
+<tr><td data-l="País">Uruguay</td><td data-l="Multa máxima">100.000 UR por infracción muy grave (unos US$ 4,2 M)</td><td data-l="Castigo penal a la empresa">No: solo sanciones administrativas</td></tr>
+<tr><td data-l="País">Brasil</td><td data-l="Multa máxima">50 millones de reales por infracción (unos US$ 9 M), más multa diaria</td><td data-l="Castigo penal a la empresa">Sí</td></tr>
+<tr><td data-l="País">Unión Europea</td><td data-l="Multa máxima">En delitos graves, al menos 5% de la facturación mundial o 40 millones de euros (US$ 46 M)</td><td data-l="Castigo penal a la empresa">Sí</td></tr>
+<tr><td data-l="País">Estados Unidos</td><td data-l="Multa máxima">US$ 68.445 por día y por cada violación; se acumula</td><td data-l="Castigo penal a la empresa">Sí</td></tr>
+<tr><td data-l="País">China</td><td data-l="Multa máxima">Multa diaria sin tope hasta que la empresa corrija</td><td data-l="Castigo penal a la empresa">Detención de responsables hasta 15 días</td></tr>
+</tbody></table></div><div class="esq"><b>Esquema</b><div class="row"><span>Pagó en Uruguay</span><div class="bar"><i class="g" style="width:1.5%"></i></div><em>US$ 0,44 M</em></div><div class="row"><span>Máximo en Uruguay</span><div class="bar"><i class="a" style="width:2.5%"></i></div><em>US$ 4,2 M</em></div><div class="row"><span>Regla europea</span><div class="bar"><i class="r" style="width:100%"></i></div><em>US$ 575 M</em></div><p class="note">Millones de dólares. La regla europea aplicada a UPM: 5% de unos 10.000 millones de euros de facturación mundial, o sea 500 millones de euros.</p></div>
+    <h3>Otros hechos</h3>
+    <ul>
+     <li>El río Negro tiene floraciones de cianobacterias. Según el Ministerio de Ambiente, el nitrato es el principal disparador y el fósforo las sostiene.</li>
+     <li>En la crisis hídrica de 2023 las plantas de celulosa no tuvieron cortes de agua.</li>
+     <li>UPM pidió aumentar la producción de Fray Bentos sin aumentar los vertidos. El Ministerio de Ambiente reinstaló la comisión de seguimiento, que empieza su etapa formal en 2026.</li>
+     <li>En 2010 la Corte de La Haya resolvió que Uruguay incumplió obligaciones de procedimiento con Argentina, pero que no se probó que la planta de Fray Bentos contaminara el río Uruguay.</li>
+    </ul>
+<div class="simple"><h4>Explicado en simple</h4><p>La planta usa tanta agua como un millón de personas y no paga nada por tomarla, porque el cobro nunca se reglamentó. Las multas que pagó son muy chicas al lado de lo que factura. En Europa, la misma falta grave podría costarle cientos de veces más.</p></div><div class="docs"><h4>Documentos</h4><ul>
+<li><a href="https://medios.presidencia.gub.uy/tav_portal/2023/noticias/AK_665/Linea_base_UPMII.pdf" target="_blank" rel="noopener">Ministerio de Ambiente: línea de base de UPM 2</a> <small>(2023, PDF)</small></li>
+<li><a href="https://medios.presidencia.gub.uy/legal/2025/decretos/01/cons_min_986.pdf" target="_blank" rel="noopener">Decreto 22/025: sanciones ambientales</a> <small>(enero de 2025, PDF)</small></li>
+<li><a href="https://faolex.fao.org/docs/pdf/uru90535.pdf" target="_blank" rel="noopener">Ley 18.610 de Política Nacional de Aguas</a> <small>(2009, PDF)</small></li>
+<li><a href="https://www.upm.com/news-and-stories/releases/2024/01/uruguays-ministry-of-environment-imposes-monetary-sanction-on-upm/" target="_blank" rel="noopener">UPM: sanción por el derrame de soda cáustica</a> <small>(2024, en inglés)</small></li>
+<li><a href="https://www.infobae.com/america/america-latina/2025/08/01/una-planta-de-celulosa-de-fray-bentos-fue-multada-por-el-derrame-de-acido-sulfurico-en-el-rio-uruguay/" target="_blank" rel="noopener">Infobae, citando a Búsqueda: multas por el derrame de ácido sulfúrico</a> <small>(2025)</small></li>
+<li><a href="https://www.elobservador.com.uy/nota/ministerio-de-ambiente-multo-a-upm-en-un-1-millon--20221018175123" target="_blank" rel="noopener">El Observador: multa por el vivero de Paysandú</a> <small>(2022)</small></li>
+<li><a href="https://www.gub.uy/presidencia/comunicacion/noticias/ambiente-reinstalo-comision-seguimiento-planta-upm-fray-bentos" target="_blank" rel="noopener">Presidencia: se reinstaló la comisión de seguimiento de Fray Bentos</a> <small>(2026)</small></li>
+<li><a href="https://environment.ec.europa.eu/law-and-governance/environmental-compliance-assurance/environmental-crime-directive_en" target="_blank" rel="noopener">Comisión Europea: directiva de delitos ambientales</a> <small>(en inglés)</small></li>
+<li><a href="https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6514compilado.htm" target="_blank" rel="noopener">Brasil: decreto 6.514 de infracciones ambientales</a> <small>(en portugués)</small></li>
+</ul></div>
+   </div>
+  </details>
+  <details>
+   <summary><div><h2>Empleo y sociedad</h2><small>Trabajo, vivienda, productores y seguridad laboral</small></div></summary>
+   <div class="body">
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Dato</th>
+<th>Valor</th>
+</tr></thead><tbody>
+<tr><td data-l="Dato">Empleos directos de UPM y sus contratistas</td><td data-l="Valor">Más de 7.000 (2025, dato de la empresa)</td></tr>
+<tr><td data-l="Dato">Empleos con toda la cadena de UPM 2</td><td data-l="Valor">Unos 10.000 (MIEM, 2023)</td></tr>
+<tr><td data-l="Dato">Salarios netos de la cadena de UPM 2</td><td data-l="Valor">US$ 290 M por año: unos US$ 2.400 por mes por puesto</td></tr>
+<tr><td data-l="Dato">Trabajadores que pasaron por la obra</td><td data-l="Valor">20.000</td></tr>
+<tr><td data-l="Dato">Viviendas y alojamientos que vuelven al Estado</td><td data-l="Valor">Solución para unas 3.000 personas en 10 predios</td></tr>
+<tr><td data-l="Dato">Productores en el Programa de Fomento Forestal</td><td data-l="Valor">Más de 900</td></tr>
+<tr><td data-l="Dato">Productores que pastorean ganado en campos de UPM</td><td data-l="Valor">620</td></tr>
+<tr><td data-l="Dato">Peso de UPM en el PIB (dato de la empresa)</td><td data-l="Valor">3,4%</td></tr>
+</tbody></table></div>
+    <h3>Seguridad laboral</h3>
+    <ul>
+     <li>El 25 de julio de 2022 murieron en la obra de UPM 2 un obrero y un inspector de trabajo.</li>
+     <li>En noviembre de 2022 murió un trabajador contratista.</li>
+     <li>La prensa informó además la muerte de un joven de 22 años con un montacargas en la obra.</li>
+     <li>En 2024 hubo dos accidentes laborales en Fray Bentos, uno con un trabajador grave.</li>
+    </ul>
+    <h3>Efecto en la zona</h3>
+    <p>Pueblo Centenario, al lado de la planta, tenía menos de 2.000 habitantes. Antes de la obra, en Paso de los Toros ya se registraban suba de alquileres y preocupación por la seguridad. Por cada 100 trabajadores que pasaron por la construcción quedan unos 35 empleos permanentes directos.</p>
+<div class="simple"><h4>Explicado en simple</h4><p>El mayor aporte de UPM al país son los puestos de trabajo y los sueldos, sobre todo en el interior. La obra dio mucho empleo por poco tiempo, y también dejó muertes y accidentes.</p></div><div class="docs"><h4>Documentos</h4><ul>
+<li><a href="https://www.upm.uy/siteassets/documents/forestal/upmforestaloriental_reportepublico2025.pdf" target="_blank" rel="noopener">UPM Forestal Oriental: informe público 2025</a> <small>(PDF)</small></li>
+<li><a href="https://www.gub.uy/ministerio-vivienda-ordenamiento-territorial/comunicacion/noticias/comenzaron-obras-mayor-inversion-historia-del-pais" target="_blank" rel="noopener">MVOT: obras de vivienda vinculadas a UPM 2</a> <small>(2019)</small></li>
+<li><a href="https://www.gub.uy/presidencia/comunicacion/noticias/upm-2-construira-tres-anos-viviendas-infraestructura-para-3000-personas-segun" target="_blank" rel="noopener">Presidencia: viviendas e infraestructura para 3.000 personas</a> <small>(2020)</small></li>
+<li><a href="https://www.bloomberglinea.com/2022/07/25/mueren-dos-personas-en-obra-de-megaplanta-de-celulosa-de-upm-en-uruguay/" target="_blank" rel="noopener">Bloomberg Línea: dos muertes en la obra de UPM</a> <small>(25/07/2022)</small></li>
+<li><a href="https://www.upm.uy/en/novedades/todas-las-noticias/paso-de-los-toros/2022/11/upm-regrets-to-inform-the-death-of-a-contractor-worker-in-its-construction-site-in-uruguay-paso-de-los-toros" target="_blank" rel="noopener">UPM: muerte de un trabajador contratista</a> <small>(noviembre de 2022)</small></li>
+<li><a href="https://www.elobservador.com.uy/nota/upm-la-oportunidad-para-salir-del-pozo-20171117500/amp" target="_blank" rel="noopener">El Observador: Paso de los Toros antes de la obra</a> <small>(2017)</small></li>
+</ul></div>
+   </div>
+  </details>
+  <details>
+   <summary><div><h2>Comercio y relaciones internacionales</h2><small>Cuánto pesa la celulosa en lo que Uruguay le vende al mundo</small></div></summary>
+   <div class="body">
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Dato (2025)</th>
+<th>Valor</th>
+</tr></thead><tbody>
+<tr><td data-l="Dato (2025)">Exportaciones de bienes de Uruguay</td><td data-l="Valor">US$ 13.493 M</td></tr>
+<tr><td data-l="Dato (2025)">Celulosa de las tres plantas del país</td><td data-l="Valor">US$ 2.317 M: 17% del total</td></tr>
+<tr><td data-l="Dato (2025)">De eso, UPM</td><td data-l="Valor">Unos US$ 1.900 M: 14% del total</td></tr>
+<tr><td data-l="Dato (2025)">Todo el sector forestal</td><td data-l="Valor">US$ 2.754 M: 20,4% del total</td></tr>
+<tr><td data-l="Dato (2025)">China, principal comprador del país</td><td data-l="Valor">26% de las exportaciones</td></tr>
+<tr><td data-l="Dato (2025)">Madera extraída en Uruguay</td><td data-l="Valor">23,5 millones de m³; el 75% va a celulosa</td></tr>
+<tr><td data-l="Dato (2025)">Baja del precio promedio de la celulosa de UPM</td><td data-l="Valor">15% frente a 2024</td></tr>
+</tbody></table></div><div class="esq"><b>Esquema</b><div class="row"><span>Celulosa</span><div class="bar"><i class="v" style="width:17%"></i></div><em>17%</em></div><div class="row"><span>Sector forestal</span><div class="bar"><i class="g" style="width:20.4%"></i></div><em>20,4%</em></div><div class="row"><span>Resto</span><div class="bar"><i class="m" style="width:79.6%"></i></div><em>79,6%</em></div><p class="note">Parte de las exportaciones de bienes de Uruguay en 2025. La celulosa está incluida dentro del sector forestal.</p></div>
+    <ul>
+     <li>La celulosa va sobre todo a China y a la Unión Europea, que juntas compran más del 80% del volumen.</li>
+     <li>Para Finlandia, UPM 2 fue la mayor inversión de la historia de su industria forestal.</li>
+     <li>El Estado finlandés no es accionista de UPM. Sí lo es de Stora Enso, socia de Montes del Plata, con un 10,7% a través de Solidium.</li>
+     <li>El contrato con UPM prevé que las diferencias se resuelvan por arbitraje internacional.</li>
+    </ul>
+<div class="simple"><h4>Explicado en simple</h4><p>Uno de cada seis dólares que Uruguay exporta es celulosa. Eso le da peso al sector, y también hace que el país dependa de un producto cuyo precio sube y baja mucho.</p></div><div class="docs"><h4>Documentos</h4><ul>
+<li><a href="https://www.gub.uy/presidencia/comunicacion/noticias/exportaciones-bienes-alcanzaron-su-mayor-nivel-decada" target="_blank" rel="noopener">Presidencia, con datos de Uruguay XXI: exportaciones de 2025</a> <small>(2026)</small></li>
+<li><a href="https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/politicas-y-gestion/boletines-estadisticos-del-sector-forestal" target="_blank" rel="noopener">MGAP: boletines estadísticos del sector forestal</a> <small>(2026)</small></li>
+<li><a href="https://www.storaenso.com/en/investors/shares-and-shareholders/shareholders-and-ownership-changes" target="_blank" rel="noopener">Stora Enso: accionistas</a> <small>(setiembre de 2026, en inglés)</small></li>
+<li><a href="https://medios.presidencia.gub.uy/tav_portal/2019/noticias/AD_576/InformeAcuerdo.pdf" target="_blank" rel="noopener">Presidencia: informe sobre el acuerdo con UPM</a> <small>(2019, PDF)</small></li>
+</ul></div>
+   </div>
+  </details>
+  <details>
+   <summary><div><h2>Quiénes son los dueños</h2><small>Fondos de inversión y cajas de jubilaciones; nadie tiene la mayoría</small></div></summary>
+   <div class="body">
+
+    <p>UPM-Kymmene cotiza en la bolsa de Helsinki. <b>Ningún accionista la controla</b>: los 25 más grandes suman cerca del 38% y el resto está repartido entre miles de fondos y ahorristas.</p>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Accionista</th>
+<th>Qué es</th>
+<th>% de UPM</th>
+<th>Valor (US$ corrientes, 2026)</th>
+</tr></thead><tbody>
+<tr><td data-l="Accionista">BlackRock</td><td data-l="Qué es">Fondo de inversión de Estados Unidos</td><td data-l="% de UPM">4,5%</td><td data-l="Valor (US$ corrientes, 2026)">≈ 716 M</td></tr>
+<tr><td data-l="Accionista">Vanguard</td><td data-l="Qué es">Fondo de inversión de Estados Unidos</td><td data-l="% de UPM">4,4%</td><td data-l="Valor (US$ corrientes, 2026)">≈ 707 M</td></tr>
+<tr><td data-l="Accionista">Fidelity International</td><td data-l="Qué es">Fondo de inversión</td><td data-l="% de UPM">3,4%</td><td data-l="Valor (US$ corrientes, 2026)">≈ 546 M</td></tr>
+<tr><td data-l="Accionista">Ilmarinen</td><td data-l="Qué es">Caja de jubilaciones de Finlandia</td><td data-l="% de UPM">3,0%</td><td data-l="Valor (US$ corrientes, 2026)">≈ 477 M</td></tr>
+<tr><td data-l="Accionista">Varma</td><td data-l="Qué es">Caja de jubilaciones de Finlandia</td><td data-l="% de UPM">2,9%</td><td data-l="Valor (US$ corrientes, 2026)">≈ 464 M</td></tr>
+<tr><td data-l="Accionista">Elo</td><td data-l="Qué es">Caja de jubilaciones de Finlandia</td><td data-l="% de UPM">1,2%</td><td data-l="Valor (US$ corrientes, 2026)">—</td></tr>
+</tbody></table></div><div class="esq"><b>Esquema</b><div class="sbar"><span style="width:38%;background:var(--blue)"></span><span style="width:62%;background:var(--mut)"></span></div><div class="leg"><span><i class="bl"></i>25 mayores accionistas: 38%</span><span><i class="out"></i>Miles de fondos y ahorristas: 62%</span></div></div>
+    <h3>Por qué muchos no aparecen</h3>
+    <p>En Finlandia un accionista extranjero puede anotar sus acciones a nombre de un banco custodio. Cuando lo hace, deja de figurar en el registro público. Por eso un listado muestra a un banco sueco con casi la mitad de UPM: no es el dueño, guarda acciones de miles de inversores.</p>
+    <ul>
+     <li><b>Quién sí sabe quiénes son:</b> el banco custodio, la propia UPM (una norma europea le da derecho a identificar a sus accionistas), el depósito central de valores y el fisco finlandés. Ninguno lo publica.</li>
+     <li><b>Lo que sí es público:</b> quien supera o baja del 5% debe avisar, y UPM tiene que publicarlo. También se publican cada mes los 100 mayores accionistas registrados y las compras de acciones de directores y gerentes.</li>
+     <li><b>Avisos del 5% publicados:</b> el fondo soberano de Noruega en 2011 (5,61%), JPMorgan en 2013 (5,02%) y BlackRock varias veces, hasta 6,2%.</li>
+    </ul>
+    <p>Detrás del porcentaje “desconocido” no hay un dueño escondido: si alguien juntara más de 5% tendría que avisar. Los mismos fondos y cajas de jubilaciones son accionistas de Stora Enso, socia de Montes del Plata.</p>
+<div class="simple"><h4>Explicado en simple</h4><p>UPM no tiene un dueño con nombre y apellido. Es de fondos que manejan ahorros y jubilaciones de millones de personas. Los que más pesan son grandes fondos de Estados Unidos y las cajas de jubilaciones de Finlandia, que influyen eligiendo al directorio.</p></div><div class="docs"><h4>Documentos</h4><ul>
+<li><a href="https://upm.com/investors/share-information/top-50-registered-shareholders2" target="_blank" rel="noopener">UPM: los 100 mayores accionistas registrados (se actualiza cada mes)</a> <small>(en inglés)</small></li>
+<li><a href="https://www.upm.com/investors/share-information/flaggings/" target="_blank" rel="noopener">UPM: avisos de participación significativa</a> <small>(en inglés)</small></li>
+<li><a href="https://simplywall.st/stocks/us/materials/otc-upmk.f/upm-kymmene-oyj/ownership" target="_blank" rel="noopener">Simply Wall St: accionistas de UPM</a> <small>(2026, en inglés)</small></li>
+<li><a href="https://www.marketscreener.com/quote/stock/UPM-KYMMENE-OYJ-1412565/company-shareholders/" target="_blank" rel="noopener">MarketScreener: accionistas de UPM</a> <small>(en inglés)</small></li>
+<li><a href="https://valtioneuvosto.fi/sv/-/10623/offentligheten-for-forvaltarregistrerade-aktieinnehav-forblir-oforandrad" target="_blank" rel="noopener">Gobierno de Finlandia: la publicidad del registro de custodios no cambia</a> <small>(en sueco)</small></li>
+<li><a href="https://eur-lex.europa.eu/EN/legal-content/summary/shareholder-rights-directive.html" target="_blank" rel="noopener">Unión Europea: resumen de la directiva de derechos de los accionistas</a> <small>(en inglés)</small></li>
+</ul></div>
+   </div>
+  </details>
+  <details>
+   <summary><div><h2>Quiénes la dirigen</h2><small>El directorio en Finlandia y los gerentes en Uruguay</small></div></summary>
+   <div class="body">
+
+    <h3>Directorio y gerencia global</h3>
+    <ul>
+     <li><b>Presidente del directorio: Henrik Ehrnrooth.</b> Integra el directorio desde 2015 y lo preside desde 2023. Dirigió la fábrica de ascensores KONE entre 2014 y 2023 y desde 2025 es socio industrial de CVC, un fondo de capital privado. Viene de una familia finlandesa con larga presencia en los negocios, ligada históricamente a una de las empresas que dieron origen a UPM.</li>
+     <li><b>Vicepresidente: Martin à Porta</b>, elegido en abril de 2026.</li>
+     <li><b>Gerente general: Massimo Reynaudo,</b> italiano. Entró a UPM en 2017 y antes trabajó 22 años en Kimberly-Clark, fabricante de papel higiénico y pañales.</li>
+     <li><b>Gerente financiero: Tapio Korpeinen.</b> Se retira a fines de 2026 después de 22 años en la empresa.</li>
+    </ul>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Cargo en el directorio</th>
+<th>Pago anual aprobado en 2026</th>
+<th>En dólares (a 1,15 por euro)</th>
+</tr></thead><tbody>
+<tr><td data-l="Cargo en el directorio">Presidente</td><td data-l="Pago anual aprobado en 2026">240.000 euros</td><td data-l="En dólares (a 1,15 por euro)">≈ US$ 276.000</td></tr>
+<tr><td data-l="Cargo en el directorio">Vicepresidente</td><td data-l="Pago anual aprobado en 2026">150.000 euros</td><td data-l="En dólares (a 1,15 por euro)">≈ US$ 173.000</td></tr>
+<tr><td data-l="Cargo en el directorio">Cada director</td><td data-l="Pago anual aprobado en 2026">120.000 euros</td><td data-l="En dólares (a 1,15 por euro)">≈ US$ 138.000</td></tr>
+</tbody></table></div>
+    <h3>En Uruguay</h3>
+    <ul>
+     <li><b>Marcos Battegazzore,</b> vicepresidente de operaciones de fibras en Uruguay. Ingeniero químico de la Udelar con posgrado en Finlandia. Entró a Botnia en 2004 y fue el primer uruguayo en el máximo cargo local.</li>
+     <li><b>Álvaro Fitipaldo,</b> vicepresidente de operaciones forestales (UPM Forestal Oriental).</li>
+     <li><b>Matías Martínez Andrade,</b> director de marketing, sostenibilidad y comunicaciones desde 2026. Periodista; entró a Botnia en 2008.</li>
+    </ul>
+    <p>No se encontraron antecedentes judiciales ni cargos políticos de estos tres gerentes.</p>
+<div class="docs"><h4>Documentos</h4><ul>
+<li><a href="https://www.upm.com/siteassets/investors/governance/agm-documents/agm2026/director-nominees-2026.pdf" target="_blank" rel="noopener">UPM: candidatos al directorio 2026</a> <small>(PDF en inglés)</small></li>
+<li><a href="https://www.bolsamania.com/nota-de-prensa/mercados/decisions-of-upm-kymmene-corporations-annual-general-meeting--22265188.html" target="_blank" rel="noopener">UPM: resoluciones de la asamblea de accionistas de 2026</a> <small>(09/04/2026, en inglés)</small></li>
+<li><a href="https://upm.com/investors/governance/executive-management/president-and-ceo" target="_blank" rel="noopener">UPM: presidente y gerente general</a> <small>(en inglés)</small></li>
+<li><a href="https://www.upm.com/news-and-stories/releases/2026/03/changes-in-upms-group-executive-team/" target="_blank" rel="noopener">UPM: cambios en el equipo ejecutivo</a> <small>(16/03/2026, en inglés)</small></li>
+<li><a href="https://www.elobservador.com.uy/nota/la-carrera-del-uruguayo-que-llego-al-maximo-cargo-de-upm-en-uruguay-20181113151051" target="_blank" rel="noopener">El Observador: el uruguayo que llegó al máximo cargo de UPM en Uruguay</a> <small>(2018)</small></li>
+<li><a href="https://elacontecer.com.uy/empresarial/matias-martinez-andrade-upm-director-comunicaciones-durazno-entrevista/" target="_blank" rel="noopener">El Acontecer: nuevo director de comunicaciones de UPM</a> <small>(2026)</small></li>
+</ul></div>
+   </div>
+  </details>
+  <details>
+   <summary><div><h2>Antecedentes: los carteles</h2><small>Una multa firme en Europa, una confesión con inmunidad y una investigación cerrada</small></div></summary>
+   <div class="body">
+
+    <h3>Qué es un cartel</h3>
+    <p>Un cartel es un acuerdo secreto entre empresas que deberían competir. En vez de competir, se ponen de acuerdo para cobrar el mismo precio, repartirse los clientes o arreglar licitaciones. Quien lo paga es el cliente, con precios más altos. En Europa y Estados Unidos es de las faltas económicas más graves.</p>
+    <h3>Cómo se descubren</h3>
+<div class="esq"><b>Esquema</b><div class="flow"><div class="step bl"><i>1</i><div><b>Sospecha o delación</b><span>Un cliente denuncia o una empresa del cartel confiesa</span></div></div><div class="step bl"><i>2</i><div><b>Allanamiento sorpresa</b><span>Los inspectores entran sin aviso y se llevan correos y documentos</span></div></div><div class="step am"><i>3</i><div><b>Clemencia</b><span>La primera que confiesa y aporta pruebas no paga multa; las siguientes pagan menos</span></div></div><div class="step rd"><i>4</i><div><b>Multa</b><span>Hasta 10% de la facturación mundial de cada empresa</span></div></div></div></div>
+    <h3>Los cuatro casos de UPM</h3>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Caso</th>
+<th>Años</th>
+<th>Qué pasó</th>
+<th>Multa a UPM</th>
+</tr></thead><tbody>
+<tr><td data-l="Caso">Bolsas plásticas industriales (Unión Europea)</td><td data-l="Años">1982–1999, resuelto en 2005</td><td data-l="Qué pasó">Cartel probado de 16 empresas, que fijaron precios y se repartieron el mercado. Lo delató una de ellas.</td><td data-l="Multa a UPM">50,7 millones de euros (≈ US$ 58 M; euros de 2005 a 1,15 dólares, sin ajustar por inflación)</td></tr>
+<tr><td data-l="Caso">Etiquetas autoadhesivas (EE. UU., Unión Europea, Canadá)</td><td data-l="Años">2003–2006</td><td data-l="Qué pasó">Después de una investigación penal en Estados Unidos, UPM se presentó por su cuenta ante las autoridades y obtuvo inmunidad condicional.</td><td data-l="Multa a UPM">Ninguna</td></tr>
+<tr><td data-l="Caso">Celulosa (Unión Europea)</td><td data-l="Años">2021–2023</td><td data-l="Qué pasó">Allanamiento a UPM, Stora Enso, Metsä, Södra y Mercer. Se cerró por falta de pruebas suficientes.</td><td data-l="Multa a UPM">Ninguna</td></tr>
+<tr><td data-l="Caso">Empresa conjunta con Sappi (Unión Europea)</td><td data-l="Años">2025–2026</td><td data-l="Qué pasó">No es un cartel: es el control de una fusión en papel gráfico. En octubre de 2026 la Comisión mantenía serias preocupaciones.</td><td data-l="Multa a UPM">No corresponde</td></tr>
+</tbody></table></div>
+    <ul>
+     <li>El caso de las bolsas no tiene que ver con la celulosa. La multa inicial era de 56,5 millones de euros y la justicia la bajó porque UPM no podía responder por los años anteriores a octubre de 1995.</li>
+     <li>En el caso de las etiquetas, la inmunidad no significa que no hubiera nada: significa que la empresa colaboró a cambio de no ser sancionada. Estados Unidos aceptó no procesarla en 2006.</li>
+     <li>En el caso de la celulosa no hubo sanción. La Comisión Europea suele aclarar que cerrar una investigación no equivale a declarar que la conducta fue legal.</li>
+    </ul>
+    <h3>Qué tiene que ver con Uruguay</h3>
+    <p>Ningún caso sancionado involucra la celulosa que sale de Fray Bentos o Paso de los Toros. Lo que muestran es que el grupo tuvo, en otros negocios, conductas contrarias a las normas de competencia. Para Uruguay el riesgo concreto es otro: los precios internos entre empresas del mismo grupo.</p>
+<div class="simple"><h4>Explicado en simple</h4><p>Un cartel es cuando empresas que deberían competir se ponen de acuerdo para cobrar más caro. A UPM la multaron una vez en Europa, por bolsas de plástico. En otro caso confesó primero y se salvó de la multa. Por la celulosa la investigaron y no le encontraron pruebas.</p></div><div class="docs"><h4>Documentos</h4><ul>
+<li><a href="https://ec.europa.eu/competition/antitrust/cases/dec_docs/38354/38354_527_4.pdf" target="_blank" rel="noopener">Comisión Europea: decisión del caso de bolsas industriales</a> <small>(30/11/2005, PDF en inglés)</small></li>
+<li><a href="https://www.europarl.europa.eu/doceo/document/P-6-2006-1766_EN.pdf" target="_blank" rel="noopener">Parlamento Europeo: pregunta sobre las multas del cartel de bolsas</a> <small>(2006, PDF en inglés)</small></li>
+<li><a href="https://www.pymnts.com/?p=1580184" target="_blank" rel="noopener">PYMNTS: la justicia europea rebajó la multa de UPM</a> <small>(en inglés)</small></li>
+<li><a href="https://www.justice.gov/atr/cases/f200900/200942.htm" target="_blank" rel="noopener">Departamento de Justicia de Estados Unidos: demanda contra la compra de MACtac</a> <small>(2003, en inglés)</small></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/0000008818/000095012906005382/a20456e10vq.htm" target="_blank" rel="noopener">Avery Dennison: informe a la SEC que resume las investigaciones de etiquetas</a> <small>(2006, en inglés)</small></li>
+<li><a href="https://www.lesprom.com/en/news/European_Commission_closed_its_investigation_related_to_alleged_cartel_26987/" target="_blank" rel="noopener">Lesprom: la Comisión Europea cerró las investigaciones de papel y etiquetas</a> <small>(17/11/2006, en inglés)</small></li>
+<li><a href="https://www.upm.com/news-and-stories/releases/2023/06/inside-information-european-commissioncloses-its-antitrust-investigation-in-the-wood-pulp-sector/" target="_blank" rel="noopener">UPM: la Comisión Europea cerró la investigación de celulosa</a> <small>(15/06/2023, en inglés)</small></li>
+<li><a href="https://www.euwid-paper.com/news/markets/ec-scraps-antritust-investigation-into-the-wood-pulp-sector-150623/" target="_blank" rel="noopener">EUWID: empresas allanadas en la investigación de celulosa</a> <small>(2023, en inglés)</small></li>
+<li><a href="https://app.1848.nl/document/item/582322" target="_blank" rel="noopener">Comisión Europea: objeciones a la empresa conjunta de UPM y Sappi</a> <small>(2026, en inglés)</small></li>
+</ul></div>
+   </div>
+  </details>
+  <details>
+   <summary><div><h2>Vínculos políticos y críticas al contrato</h2><small>Personas que pasaron del sector a cargos públicos, denuncias y continuidad entre gobiernos</small></div></summary>
+   <div class="body">
+
+    <p>Que una persona haya tenido un vínculo con la empresa no significa que haya hecho algo irregular. Lo que sigue son hechos documentados.</p>
+    <h3>Del sector privado al Estado</h3>
+    <ul>
+     <li><b>Fernando Mattos,</b> ministro de Ganadería entre 2021 y 2025: integró desde 2016 el consejo de administración de la Fundación UPM. Durante su gestión, el ministerio habilitó nueve agroquímicos que UPM venía usando en sus viveros sin autorización; el ministro reconoció que, de no habilitarlos, correspondía multar a la empresa.</li>
+     <li><b>Carlos Faroppa,</b> director general Forestal del MGAP en el mismo período: su estudio asesoró a Botnia en el proyecto de la planta de Fray Bentos y él fue asesor senior del proyecto entre 2002 y 2008. Antes presidió la Sociedad de Productores Forestales.</li>
+    </ul>
+    <h3>Críticas en el Parlamento y en la prensa</h3>
+<div class="scroll"><table class=""><thead><tr>
+<th>Fecha</th>
+<th>Hecho</th>
+</tr></thead><tbody>
+<tr><td data-l="Fecha">2019</td><td data-l="Hecho">Un abogado constitucionalista denuncia que la versión en español del contrato fija un canon ferroviario diez veces mayor que la versión en inglés.</td></tr>
+<tr><td data-l="Fecha">Mayo de 2020</td><td data-l="Hecho">Cabildo Abierto anuncia que citará al Parlamento a los ministros de Transporte, Economía, Vivienda e Industria por el contrato, que según el partido se firmó “entre cuatro paredes”.</td></tr>
+<tr><td data-l="Fecha">Julio de 2020</td><td data-l="Hecho">Un diputado de ese partido presenta una denuncia penal contra el expresidente Vázquez y su gabinete por el contrato.</td></tr>
+<tr><td data-l="Fecha">2020</td><td data-l="Hecho">La Fiscalía cita a declarar al exsecretario de Presidencia, al exprosecretario y al exdirector de la OPP.</td></tr>
+<tr><td data-l="Fecha">4 de enero de 2021</td><td data-l="Hecho">La Fiscalía de Delitos Económicos archiva la denuncia.</td></tr>
+<tr><td data-l="Fecha">Junio de 2021</td><td data-l="Hecho">La diaria publica la acusación de que los partidos Nacional, Colorado e Independiente están vinculados a la empresa. Es una opinión política; lo comprobable son los dos casos de arriba.</td></tr>
+</tbody></table></div>
+    <h3>Continuidad entre gobiernos</h3>
+    <ul>
+     <li>El contrato se negoció y firmó en el gobierno del Frente Amplio (2017–2019).</li>
+     <li>La planta y la terminal se inauguraron en el gobierno de la coalición (2022–2023).</li>
+     <li>En 2026 el gobierno actual lanzó con UPM el programa de proveedores nacionales.</li>
+    </ul>
+    <p>No se encontraron donaciones de UPM a partidos uruguayos en las fuentes revisadas. Que no aparezcan no prueba que no existan.</p>
+<div class="docs"><h4>Documentos</h4><ul>
+<li><a href="https://www.montevideo.com.uy/Noticias/Ganaderia-asumio-Mattos-y-Federacion-Rural-expreso-preocupacion-por-salida-de-Uriarte-uc790755" target="_blank" rel="noopener">Montevideo Portal: asunción del ministro de Ganadería y sus antecedentes</a> <small>(29/06/2021)</small></li>
+<li><a href="https://www.montevideo.com.uy/Archivo/Ganaderia-reconocio-que-de-no-permitir-agroquimicos-en-viveros-debian-multar-a-UPM-uc837184" target="_blank" rel="noopener">Montevideo Portal: Ganadería y los agroquímicos de los viveros de UPM</a> <small>(2022)</small></li>
+<li><a href="https://www.uruguayxxi.gub.uy/en/service-directory/estudio-forestal-faroppa/" target="_blank" rel="noopener">Uruguay XXI: ficha del Estudio Forestal Faroppa</a> <small>(en inglés)</small></li>
+<li><a href="https://ladiaria.com.uy/politica/articulo/2021/6/segun-lust-los-partidos-nacional-colorado-e-independiente-trabajan-para-upm/" target="_blank" rel="noopener">la diaria: acusación de vínculos entre partidos y UPM</a> <small>(junio de 2021)</small></li>
+<li><a href="https://www.montevideo.com.uy/Noticias/Diputado-Lust-presento-denuncia-penal-en-Fiscalia-contra-Tabare-Vazquez-por-UPM-II-uc758508" target="_blank" rel="noopener">Montevideo Portal: denuncia penal por el contrato de UPM 2</a> <small>(14/07/2020)</small></li>
+<li><a href="https://www.montevideo.com.uy/Noticias/Cabildo-Abierto-llamara-a-sala-a-cuatro-ministros-por-el-contrato-de-UPM-II-uc752801" target="_blank" rel="noopener">Montevideo Portal: citación a cuatro ministros por el contrato</a> <small>(14/05/2020)</small></li>
+<li><a href="https://www.subrayado.com.uy/toma-roballo-y-alvaro-garcia-citados-fiscalia-el-contrato-upm-n676447" target="_blank" rel="noopener">Subrayado: exjerarcas citados por la Fiscalía</a> <small>(2020)</small></li>
+<li><a href="https://www.xn--lamaana-7za.uy/?p=16466" target="_blank" rel="noopener">La Mañana: archivo de la denuncia</a> <small>(enero de 2021)</small></li>
+<li><a href="https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/gobierno-upm-lanzan-programa-desarrollo-proveedores-nacionales-foco" target="_blank" rel="noopener">MIEM: programa de proveedores nacionales de UPM 2026</a> <small>(2026)</small></li>
+<li><a href="https://banktrack.org/download/la_entrega_el_proyecto_uruguay_upm" target="_blank" rel="noopener">BankTrack: libro crítico “La entrega”</a> <small>(2019, PDF)</small></li>
+</ul></div>
+   </div>
+  </details>
+  <details>
+   <summary><div><h2>Transparencia y ética</h2><small>Las normas de Uruguay y de Finlandia que permiten controlar la corrupción y dan transparencia a los negocios de UPM</small></div></summary>
+   <div class="body">
+
+    <ul class="subt">
+     <li>Uruguay: Constitución, artículos 124 y 125</li>
+     <li>Ley 17.060 (“Ley Cristal”) y decretos 354/999 y 30/003</li>
+     <li>Ley 19.797 (declaraciones juradas)</li>
+     <li>Ley 19.823 (Código de Ética en la Función Pública)</li>
+     <li>Ley 19.340 (JUTEP)</li>
+     <li>Código Penal, título IV</li>
+     <li>Ley 19.293 (Código del Proceso Penal)</li>
+     <li>Ley 18.381 (acceso a la información pública)</li>
+     <li>Leyes 18.930 y 19.484 (beneficiarios finales)</li>
+     <li>Ley 19.574 (lavado de activos; alcanza a las zonas francas)</li>
+     <li>Leyes 18.485 y 20.292 (financiamiento de los partidos)</li>
+     <li>Contrato ROU–UPM de 2017</li>
+     <li>Finlandia: Ley de Sociedades Anónimas (624/2006)</li>
+     <li>Ley del Mercado de Valores (746/2012)</li>
+     <li>Código Penal finlandés</li>
+     <li>Ley de Procedimiento Administrativo (434/2003)</li>
+     <li>Ley del Registro de Transparencia (430/2023)</li>
+     <li>Ley de Publicidad de la Actividad Pública (621/1999)</li>
+     <li>Ley de Protección de Denunciantes (1171/2022)</li>
+     <li>Unión Europea: directiva de derechos de los accionistas</li>
+     <li>Directrices de la OCDE para empresas multinacionales</li>
+     <li>UPM: Código de Conducta, Código para Proveedores y canal de denuncias</li>
+    </ul>
+    <p>Primero se explica cómo funciona cada norma y a quién alcanza. Después, hasta dónde llegan las restricciones sobre la familia de los políticos, qué conductas son delito y cómo es el proceso penal. Al final están las herramientas que tiene cada actor para pedir información y prevenir la corrupción.</p>
+
+    <h3>1. Cómo funcionan las normas</h3>
+    <h4>En Uruguay</h4>
+    <ul>
+     <li><b>Declaraciones juradas.</b> Ministros, legisladores, directores de entes y otros cargos altos declaran sus bienes e ingresos al asumir y cada dos años. Incluye los del cónyuge o concubino y los de los hijos menores. Las de los cargos más altos se publican; el resto queda en sobre cerrado en la JUTEP, que puede abrir hasta un 5% por año.</li>
+     <li><b>Normas de conducta.</b> El funcionario tiene que separar sus intereses personales del interés público y apartarse cuando algo afecta su imparcialidad. Si ya tenía un vínculo al asumir, debe presentar una “declaración de implicancias”.</li>
+     <li><b>JUTEP.</b> Recibe las declaraciones, controla las normas de conducta y asesora a la justicia y a la Fiscalía.</li>
+     <li><b>Acceso a la información.</b> Cualquier persona puede pedir documentos a un organismo público sin explicar para qué. No alcanza a UPM, que es privada, pero sí a todos los organismos que la controlan.</li>
+     <li><b>Beneficiarios finales.</b> Las sociedades declaran al Banco Central quiénes son sus dueños reales. Es información secreta: solo acceden algunos organismos del Estado.</li>
+     <li><b>Lavado de activos.</b> Las empresas de zona franca están obligadas a tener controles y a reportar operaciones sospechosas. Las supervisa la Senaclaft.</li>
+     <li><b>Financiamiento de partidos.</b> Las empresas con concesiones o contratos de obra pública no pueden donar. Los partidos rinden cuentas ante la Corte Electoral.</li>
+     <li><b>Legisladores.</b> No pueden dirigir ni administrar empresas que contraten obras o suministros con el Estado. Si lo hacen, pierden el cargo.</li>
+    </ul>
+    <h4>En Finlandia y la Unión Europea</h4>
+    <ul>
+     <li><b>Bolsa.</b> UPM debe publicar cuentas auditadas, informar cualquier hecho relevante, anunciar quién supera el 5% y las compras de acciones de sus directivos.</li>
+     <li><b>Registro de Transparencia.</b> Desde 2024, quien hace lobby ante el Parlamento o los ministerios finlandeses debe registrarse y declarar sus actividades cada seis meses. Es público y gratuito. Uruguay no tiene una ley equivalente.</li>
+     <li><b>Impedimentos.</b> Un funcionario finlandés no puede intervenir si él o un pariente cercano es parte o puede beneficiarse.</li>
+     <li><b>Acceso a documentos.</b> Cualquier persona, de cualquier país, puede pedir documentos a organismos finlandeses, por ejemplo a Finnvera, la agencia estatal de créditos a la exportación.</li>
+    </ul>
+    <h4>Dentro de UPM</h4>
+    <ul>
+     <li><b>Código de Conducta:</b> prohíbe sobornos, regalos indebidos y conflictos de interés.</li>
+     <li><b>Código para proveedores:</b> extiende las reglas a contratistas, agentes y asesores, y permite auditarlos.</li>
+     <li><b>Canal de denuncias (SpeakUp):</b> abierto a cualquier persona, anónimo, en más de 40 idiomas. El comité de auditoría del directorio recibe un informe cada trimestre.</li>
+    </ul>
+    <p>La zona franca cambia los impuestos, no las responsabilidades: el Código Penal y las leyes de lavado y de beneficiarios finales rigen igual.</p>
+<div class="esq"><b>Esquema</b><div class="flow"><div class="step "><i>A</i><div><b>Público</b><span>Cuentas de UPM, avisos del 5%, declaraciones juradas de cargos altos, registro de lobby finlandés, lo que se pide por la Ley 18.381</span></div></div><div class="step am"><i>B</i><div><b>Solo lo ve el Estado</b><span>Dueños reales de las sociedades, declaraciones juradas reservadas, reportes de operaciones sospechosas</span></div></div><div class="step rd"><i>C</i><div><b>No existe en Uruguay</b><span>Registro de lobby, plazo de espera después del cargo, canon por el agua</span></div></div></div><p class="note">Quién puede ver qué.</p></div><div class="simple"><h4>Explicado en simple</h4><p>Los políticos uruguayos tienen que declarar lo que tienen, no pueden decidir en asuntos donde tengan un interés propio y cualquiera puede pedirle papeles al Estado. UPM, por estar en la bolsa de Finlandia, tiene que publicar sus números y avisar cualquier cosa importante. Además tiene sus propias reglas contra los sobornos y un canal donde cualquiera puede denunciar. La zona franca le ahorra impuestos, pero no la deja fuera de la ley.</p></div>
+
+    <h3>2. Hasta dónde llega la familia</h3>
+<div class="esq"><b>Esquema</b><svg class="fam" viewBox="0 0 380 425" role="img" aria-label="Árbol familiar con los grados de parentesco contados desde el político"><line x1="189.5" y1="52" x2="189.5" y2="72" stroke-width="1"/><path d="M242 29 L307.5 29 L307.5 72" stroke-width="1"/><line x1="189.5" y1="118" x2="189.5" y2="138" stroke-width="1"/><path d="M137 95 L72.5 95 L72.5 138" stroke-width="1"/><line x1="307.5" y1="118" x2="307.5" y2="138" stroke-width="1"/><line x1="72.5" y1="184" x2="72.5" y2="204" stroke-width="1"/><line x1="189.5" y1="184" x2="189.5" y2="204" stroke-width="1"/><line x1="189.5" y1="250" x2="189.5" y2="270" stroke-width="1"/>
+<g><rect class="ks" x="137" y="6" width="105" height="46" rx="6"/><text class="t1" x="189.5" y="26" text-anchor="middle">Abuelos</text><text class="t2" x="189.5" y="43" text-anchor="middle">2.º grado</text></g>
+<g><rect class="ks" x="137" y="72" width="105" height="46" rx="6"/><text class="t1" x="189.5" y="92" text-anchor="middle">Padres</text><text class="t2" x="189.5" y="109" text-anchor="middle">1.er grado</text></g>
+<g><rect class="ks" x="255" y="72" width="105" height="46" rx="6"/><text class="t1" x="307.5" y="92" text-anchor="middle">Tíos</text><text class="t2" x="307.5" y="109" text-anchor="middle">3.er grado</text></g>
+<g><rect class="ks" x="20" y="138" width="105" height="46" rx="6"/><text class="t1" x="72.5" y="158" text-anchor="middle">Hermanos</text><text class="t2" x="72.5" y="175" text-anchor="middle">2.º grado</text></g>
+<g><rect class="kp" x="137" y="138" width="105" height="46" rx="6" stroke-width="2"/><text class="t1" x="189.5" y="158" text-anchor="middle">Político</text><text class="t2" x="189.5" y="175" text-anchor="middle">Punto de partida</text></g>
+<g><rect class="ks" x="255" y="138" width="105" height="46" rx="6"/><text class="t1" x="307.5" y="158" text-anchor="middle">Primos</text><text class="t2" x="307.5" y="175" text-anchor="middle">4.º grado</text></g>
+<g><rect class="ks" x="20" y="204" width="105" height="46" rx="6"/><text class="t1" x="72.5" y="224" text-anchor="middle">Sobrinos</text><text class="t2" x="72.5" y="241" text-anchor="middle">3.er grado</text></g>
+<g><rect class="ks" x="137" y="204" width="105" height="46" rx="6"/><text class="t1" x="189.5" y="224" text-anchor="middle">Hijos</text><text class="t2" x="189.5" y="241" text-anchor="middle">1.er grado</text></g>
+<g><rect class="ks" x="137" y="270" width="105" height="46" rx="6"/><text class="t1" x="189.5" y="290" text-anchor="middle">Nietos</text><text class="t2" x="189.5" y="307" text-anchor="middle">2.º grado</text></g>
+<line x1="20" y1="338" x2="360" y2="338" stroke-width="1" stroke-dasharray="4 4"/><line x1="125" y1="377" x2="137" y2="377" stroke-width="1"/><line x1="242" y1="377" x2="255" y2="377" stroke-width="1"/>
+<g><rect class="ka" x="20" y="354" width="105" height="46" rx="6"/><text class="t1" x="72.5" y="374" text-anchor="middle">Suegros</text><text class="t2" x="72.5" y="391" text-anchor="middle">1.er grado</text></g>
+<g><rect class="ka" x="137" y="354" width="105" height="46" rx="6"/><text class="t1" x="189.5" y="374" text-anchor="middle">Cónyuge</text><text class="t2" x="189.5" y="391" text-anchor="middle">Sin grado</text></g>
+<g><rect class="ka" x="255" y="354" width="105" height="46" rx="6"/><text class="t1" x="307.5" y="374" text-anchor="middle">Cuñados</text><text class="t2" x="307.5" y="391" text-anchor="middle">2.º grado</text></g>
+</svg><div class="leg"><span><i style="background:light-dark(#0f6e56,#5dcaa5)"></i>Parientes de sangre (consanguinidad)</span><span><i style="background:light-dark(#993c1d,#f0997b)"></i>Parientes por el cónyuge (afinidad)</span></div></div>
+    <p><b>Cómo se cuentan los grados.</b> Se cuenta un grado por cada paso entre generaciones. Con un hermano se sube un paso hasta los padres y se baja uno: son dos grados. Con un primo hermano se sube dos pasos hasta los abuelos y se baja dos: son cuatro. Con la familia del cónyuge se cuenta igual, como si fuera la propia.</p>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Situación</th>
+<th>Familiares alcanzados</th>
+<th>Norma</th>
+</tr></thead><tbody>
+<tr><td data-l="Situación">Declaración jurada de bienes</td><td data-l="Familiares alcanzados">Cónyuge o concubino e hijos menores o bajo tutela. Hermanos, hijos mayores y padres no declaran.</td><td data-l="Norma">Ley 17.060, art. 12</td></tr>
+<tr><td data-l="Situación">Compras y contratos del Estado</td><td data-l="Familiares alcanzados">Quien autoriza gastos no puede intervenir si tiene vínculo con el contratista hasta el 4.º grado de sangre, el 3.º por el cónyuge o por matrimonio. Es la regla más amplia.</td><td data-l="Norma">Decreto 30/003, art. 26</td></tr>
+<tr><td data-l="Situación">Trabajar en la misma oficina</td><td data-l="Familiares alcanzados">Hasta el 2.º grado de sangre y por el cónyuge, más el cónyuge o concubino</td><td data-l="Norma">Decreto 30/003, art. 35, y Ley 19.823</td></tr>
+<tr><td data-l="Situación">Imparcialidad en general</td><td data-l="Familiares alcanzados">Sin grado fijo: cualquier vínculo que afecte la imparcialidad</td><td data-l="Norma">Decreto 30/003, art. 16</td></tr>
+<tr><td data-l="Situación">Delito de conjunción de intereses</td><td data-l="Familiares alcanzados">No importa el parentesco: hay delito aunque el funcionario actúe a través de otra persona</td><td data-l="Norma">Código Penal, art. 161</td></tr>
+<tr><td data-l="Situación">Finlandia</td><td data-l="Familiares alcanzados">El funcionario y sus parientes cercanos: cónyuge o pareja, hijos, nietos, hermanos, padres y otros</td><td data-l="Norma">Ley 434/2003, sección 28</td></tr>
+</tbody></table></div>
+    <p><b>Testaferro no es automático.</b> Que un sobrino tenga acciones de un proveedor no lo convierte en testaferro: puede ser un negocio propio y legítimo. Para que haya delito, la Fiscalía tiene que probar que el negocio en realidad es del político; por ejemplo, que la plata salió de él, que él decide o que las ganancias terminan en sus manos. Lo que rige siempre es el deber de apartarse.</p>
+    <p><b>Lo que no está cubierto.</b> Los hijos mayores o los hermanos pueden ser dueños de una empresa proveedora sin que aparezca en la declaración del político. Y en las normas revisadas no hay una prohibición de ir a trabajar, al dejar el cargo, a la empresa que el funcionario controlaba.</p>
+<div class="simple"><h4>Explicado en simple</h4><ul><li><b>Esposa e hijos menores:</b> sus bienes entran en la declaración jurada del político.</li><li><b>Primos, tíos, hermanos o hijos mayores:</b> no declaran nada. Pero si el político firma algo que los beneficia, tenía que apartarse. Si no se aparta, comete una falta.</li><li><b>Familiar como pantalla:</b> si pone una empresa a nombre de un pariente para sacar provecho, puede ser delito igual.</li></ul><p>Todo eso se puede investigar: la Fiscalía puede ver quién es dueño de cada empresa y, con orden de un juez, revisar cuentas. El problema es otro: desde afuera no se ve, así que alguien tiene que sospechar y denunciar para que la investigación arranque.</p></div>
+
+    <h3>3. Delitos y proceso penal</h3>
+    <p>En Uruguay son delito, entre otros: el <b>cohecho</b> (el funcionario recibe dinero o ventajas por un acto de su cargo), el <b>soborno</b> (el particular que ofrece el pago), el <b>fraude</b> contra el Estado, la <b>conjunción del interés personal y del público</b>, el <b>tráfico de influencias</b> y el uso de <b>información privilegiada</b>.</p>
+<div class="esq"><b>Esquema</b><div class="flow"><div class="step bl"><i>1</i><div><b>Denuncia</b><span>Cualquier persona, ante la Fiscalía o la policía</span></div></div><div class="step bl"><i>2</i><div><b>Investigación</b><span>La dirige el fiscal; la víctima puede ver las actuaciones y proponer pruebas</span></div></div><div class="step am"><i>3</i><div><b>Archivo o formalización</b><span>Si archiva, debe fundamentarlo. El denunciante puede pedir que otro fiscal lo revise en 20 días. Se puede reabrir con pruebas nuevas.</span></div></div><div class="step bl"><i>4</i><div><b>Formalización ante el juez</b><span>La persona queda sometida al proceso y puede recibir medidas cautelares</span></div></div><div class="step "><i>5</i><div><b>Cierre</b><span>Juicio oral y público, proceso abreviado si acepta los hechos, o acuerdo reparatorio</span></div></div><div class="step "><i>6</i><div><b>Recursos</b><span>Apelación y, en algunos casos, casación ante la Suprema Corte</span></div></div></div><p class="note">El proceso penal uruguayo, paso a paso.</p></div>
+    <p>En Finlandia el Código Penal castiga el soborno de funcionarios, el soborno entre empresas privadas y los delitos en el ejercicio del cargo. Investiga la policía, acusa la Fiscalía y las empresas también pueden recibir sanciones penales. A los ministros los juzga un tribunal especial.</p>
+<div class="simple"><h4>Explicado en simple</h4><p>Coimear a un funcionario es delito, y también lo es ofrecer la coima. Cualquier persona puede denunciar en la Fiscalía. El fiscal investiga y después decide: o lleva el caso ante un juez, o lo archiva. Si lo archiva, quien denunció puede pedir que otro fiscal lo revise. Si se llega a juicio, es oral y público.</p></div>
+
+    <h3>4. Herramientas de cada actor</h3>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Actor</th>
+<th>Para pedir información</th>
+<th>Para prevenir o denunciar</th>
+</tr></thead><tbody>
+<tr><td data-l="Actor">Ciudadanos</td><td data-l="Para pedir información">Ley 18.381; ley de publicidad finlandesa; declaraciones juradas públicas; avisos del 5% y registro de lobby de Finlandia; Registro de la Propiedad</td><td data-l="Para prevenir o denunciar">Denuncia ante la Fiscalía o la JUTEP; canal de denuncias de UPM; reclamo ante el punto de contacto de la OCDE en Finlandia; reexamen si archivan</td></tr>
+<tr><td data-l="Actor">Legisladores y partidos</td><td data-l="Para pedir información">Pedidos de informes; comisiones investigadoras; llamado a ministros</td><td data-l="Para prevenir o denunciar">Proyectos de ley; denuncias penales</td></tr>
+<tr><td data-l="Actor">Inversores y privados (accionistas, proveedores, productores)</td><td data-l="Para pedir información">Preguntar en la asamblea de accionistas; con 5% del capital, proponer temas; información de la bolsa</td><td data-l="Para prevenir o denunciar">Canal de denuncias; denuncia penal; cláusulas anticorrupción en los contratos</td></tr>
+<tr><td data-l="Actor">Organismos del Estado (DGI, Senaclaft, Fiscalía, BCU)</td><td data-l="Para pedir información">Registro secreto de dueños de sociedades; reportes de operaciones sospechosas</td><td data-l="Para prevenir o denunciar">Inspecciones, sanciones y acción penal</td></tr>
+<tr><td data-l="Actor">Prensa y organizaciones</td><td data-l="Para pedir información">Todas las vías de los ciudadanos; seguimiento de nombramientos y donaciones</td><td data-l="Para prevenir o denunciar">Publicar investigaciones; reclamos internacionales</td></tr>
+</tbody></table></div>
+    <p>Hay un antecedente de reclamo internacional: en 2006 una organización argentina denunció a Botnia ante el punto de contacto de la OCDE en Finlandia por transparencia, ambiente y soborno. El organismo concluyó que no había incumplimiento.</p>
+<div class="simple"><h4>Explicado en simple</h4><ul><li><b>Cualquier persona:</b> puede pedir documentos al Estado, denunciar en la Fiscalía o la JUTEP, y usar el canal de denuncias de UPM.</li><li><b>Los legisladores:</b> pueden obligar a los ministros a dar explicaciones y proponer leyes nuevas.</li><li><b>Quien tenga una acción de UPM:</b> puede hacer preguntas en la asamblea de accionistas.</li></ul><p>Lo que falta es que el público pueda ver quién está detrás de cada empresa. Hoy eso solo lo ve el Estado.</p></div><div class="docs"><h4>Normas y documentos</h4><ul>
+<li><a href="https://www.impo.com.uy/bases/leyes/17060-1998" target="_blank" rel="noopener">Ley 17.060: uso indebido del poder público</a> <small>(IMPO)</small></li>
+<li><a href="https://impo.com.uy/bases/leyes-originales/19797-2019" target="_blank" rel="noopener">Ley 19.797: régimen de declaraciones juradas</a> <small>(IMPO)</small></li>
+<li><a href="https://impo.com.uy/bases/decretos/30-2003" target="_blank" rel="noopener">Decreto 30/003: normas de conducta en la función pública</a> <small>(IMPO)</small></li>
+<li><a href="https://impo.com.uy/bases/leyes/19823-2019" target="_blank" rel="noopener">Ley 19.823: Código de Ética en la Función Pública</a> <small>(IMPO)</small></li>
+<li><a href="https://www.gub.uy/junta-transparencia-etica-publica/declaraciones-juradas-de-bienes-e-ingresos-0" target="_blank" rel="noopener">JUTEP: declaraciones juradas de bienes e ingresos</a></li>
+<li><a href="https://impo.com.uy/bases/codigo-penal/9155-1933/161" target="_blank" rel="noopener">Código Penal, artículo 161: conjunción del interés personal y del público</a> <small>(IMPO)</small></li>
+<li><a href="https://www.impo.com.uy/bases/codigo-proceso-penal-2017/19293-2014" target="_blank" rel="noopener">Código del Proceso Penal (Ley 19.293)</a> <small>(IMPO)</small></li>
+<li><a href="https://www.gub.uy/fiscalia-general-nacion/politicas-y-gestion/investigacion-persecucion-penal" target="_blank" rel="noopener">Fiscalía: investigación y persecución penal</a></li>
+<li><a href="https://www.impo.com.uy/bases/leyes/18381-2008" target="_blank" rel="noopener">Ley 18.381: acceso a la información pública</a> <small>(IMPO)</small></li>
+<li><a href="https://impo.com.uy/bases/leyes/19484-2017/39" target="_blank" rel="noopener">Ley 19.484, artículo 39: secreto del registro de beneficiarios finales</a> <small>(IMPO)</small></li>
+<li><a href="https://www.ferrere.com/noticias/zona-franca-guia-de-obligaciones-plaft/" target="_blank" rel="noopener">Ferrere: obligaciones de las zonas francas en prevención de lavado</a></li>
+<li><a href="https://www.impo.com.uy/bases/leyes/18485-2009" target="_blank" rel="noopener">Ley 18.485 de partidos políticos (con la reforma de 2024)</a> <small>(IMPO)</small></li>
+<li><a href="https://www.elobservador.com.uy/nacional/tickets-us-1000-y-empresas-vinculadas-al-estado-los-cabos-sueltos-del-financiamiento-partidos-la-campana-n5969364" target="_blank" rel="noopener">El Observador: los cabos sueltos del financiamiento de los partidos</a> <small>(10/11/2024)</small></li>
+<li><a href="https://www.avoimuusrekisteri.fi/en" target="_blank" rel="noopener">Finlandia: Registro de Transparencia</a> <small>(en inglés)</small></li>
+<li><a href="https://finlex.fi/api/media/statute-foreign-language-translation/206774/mainPdf/main.pdf" target="_blank" rel="noopener">Finlandia: Ley de Procedimiento Administrativo</a> <small>(PDF en inglés)</small></li>
+<li><a href="https://upm.com/about-us/compliance-and-ethics/code-of-conduct" target="_blank" rel="noopener">UPM: Código de Conducta</a> <small>(en inglés)</small></li>
+<li><a href="https://upm.com/reportmisconduct" target="_blank" rel="noopener">UPM: canal de denuncias</a> <small>(en inglés)</small></li>
+<li><a href="https://www.upm.com/siteassets/documents/for-suppliers/upm-supplier-and-third-party-code.pdf" target="_blank" rel="noopener">UPM: Código para Proveedores y Terceros</a> <small>(2025, PDF en inglés)</small></li>
+<li><a href="https://www.oecd.org/en/networks/national-contact-points-for-responsible-business-conduct/database/fi0002.html" target="_blank" rel="noopener">OCDE: reclamo de 2006 contra Botnia</a> <small>(en inglés)</small></li>
+</ul></div>
+   </div>
+  </details>
+  <details>
+   <summary><div><h2>Qué falta saber y qué se puede pedir</h2><small>Preguntas abiertas y pedidos posibles por la Ley 18.381</small></div></summary>
+   <div class="body">
+
+    <h3>Lo que no está en los datos públicos</h3>
+    <ul>
+     <li>Cuánto recauda la DGI, por año, de las empresas forestales y contratistas que le venden a UPM.</li>
+     <li>A qué precio le vende la madera UPM Forestal Oriental a las plantas, y si la DGI lo revisó.</li>
+     <li>Si el contrato entre el Estado y UPM tiene una cláusula anticorrupción.</li>
+     <li>Qué declaraciones juradas de la época de la negociación (2016–2019) conserva la JUTEP. En 2025 la Junta empezó a destruir 19.800 declaraciones viejas.</li>
+     <li>Si todas las ventas al exterior pasan por la firma finlandesa del grupo.</li>
+    </ul>
+    <div class="docs"><h4>Qué se puede pedir por la Ley 18.381</h4><ul>
+     <li>A la DGI y al MEF: recaudación anual de la cadena forestal vinculada a UPM y controles de precios de transferencia.</li>
+     <li>Al MGAP: declaraciones de conflicto de interés y abstenciones de sus jerarcas en resoluciones sobre UPM, incluida la habilitación de agroquímicos.</li>
+     <li>Al MTOP: pagos al consorcio del tren, canon cobrado a UPM y toneladas transportadas, por año.</li>
+     <li>Al Ministerio de Ambiente: expedientes de las multas, informes de monitoreo del río Negro y actas de la comisión de seguimiento.</li>
+     <li>A la JUTEP: qué declaraciones juradas de 2016 a 2019 se conservan y cuáles son públicas.</li>
+     <li>A la Fiscalía: la resolución completa del archivo de enero de 2021.</li>
+     <li>A la Corte Electoral: rendiciones de cuentas de los partidos, con la lista de donantes.</li>
+     <li>El texto de la ley: <a href="https://www.impo.com.uy/bases/leyes/18381-2008" target="_blank" rel="noopener">Ley 18.381</a>.</li>
+    </ul></div>
+<div class="simple"><h4>Explicado en simple</h4><p>Mucho de lo que falta saber lo tiene el Estado y no lo publica. Cualquier persona puede pedirlo por escrito, gratis y sin explicar por qué. El organismo tiene 20 días hábiles para contestar.</p></div>
+   </div>
+  </details>
+  <details class="nonum">
+   <summary><div><h2>Fuentes</h2><small>Chequeadas al 14/12/2026</small></div></summary>
+   <div class="body src"><ul id="srcs"></ul></div>
+  </details>
+ </div>
+</main>
+
+<script>
+{
+const S=[
+[
+"Contrato entre la República Oriental del Uruguay y UPM (07/11/2017)",
+"https://medios.presidencia.gub.uy/tav_portal/2017/noticias/NO_Y823/contrato_final.pdf"
+],
+[
+"Presidencia – Informe sobre el acuerdo con UPM (2019)",
+"https://medios.presidencia.gub.uy/tav_portal/2019/noticias/AD_576/InformeAcuerdo.pdf"
+],
+[
+"MEF – Inauguración de UPM Paso de los Toros",
+"https://www.gub.uy/ministerio-economia-finanzas/comunicacion/noticias/autoridades-participaron-inauguracion-upm-paso-toros"
+],
+[
+"MIEM – UPM Paso de los Toros impactará 3,4% en el PIB",
+"https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/uruguay-inauguro-upm-paso-toros-planta-industrial-impactara-34-pbi-nacional"
+],
+[
+"MEF y OPP – Escenarios del proyecto UPM (2019)",
+"https://medios.presidencia.gub.uy/tav_portal/2019/noticias/AD_336/0.%20Escenarios%20UPM%20versi%C3%B3n%20MEF%20OPP%20(10-12).pdf"
+],
+[
+"Instituto Cuesta Duarte – Informe sobre la cadena forestal",
+"https://medios.presidencia.gub.uy/tav_portal/2019/noticias/AD_336/10.%20Informe%20SASK%20-%20Versi%C3%B3n%20final.pdf"
+],
+[
+"Presidencia – Memorando de entendimiento con UPM",
+"https://www.gub.uy/presidencia/comunicacion/noticias/nuevo-memorando-entendimiento-upm"
+],
+[
+"Presidencia – Inversión público-privada de los próximos 36 meses",
+"https://www.gub.uy/presidencia/comunicacion/noticias/inversion-publico-privada-superara-5000-millones-dolares-proximos-36-meses"
+],
+[
+"Presidencia – UPM 2: PIB, empleos y exportaciones",
+"https://www.gub.uy/presidencia/comunicacion/noticias/upm-2-2-del-pbi-ano-8000-empleos-1000-millones-dolares-exportaciones-10"
+],
+[
+"Presidencia – La industria forestal emplea 25.000 personas",
+"https://www.gub.uy/presidencia/comunicacion/noticias/industria-forestal-emplea-25000-personas-aporta-36-producto-interno-bruto"
+],
+[
+"MIEM – Obras de interconexión eléctrica de UPM 2",
+"https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/obras-interconexion-electrica-inauguradas-upm-2-dotaran-centro-del-pais-red"
+],
+[
+"MEF – Informe de valor por dinero del Ferrocarril Central",
+"https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/inline-files/informe_valor_por_dinero_fc.pdf"
+],
+[
+"CPA Ferrere – Impacto socioeconómico de UPM (2015)",
+"https://www.upm.uy/siteassets/documents/cpa-ferrere-estudio-de-impacto-socioeconomico-de-upm-2015-resumen.pdf"
+],
+[
+"Prensa Mercosur – UPM y su huella económica (2026)",
+"https://prensamercosur.org/2026/03/29/upm-y-su-huella-economica-empleo-exportaciones-y-desarrollo-productivo-en-uruguay-id190139/"
+],
+[
+"MTOP – Segundo aniversario del Ferrocarril Central",
+"https://www.gub.uy/ministerio-transporte-obras-publicas/comunicacion/noticias/segundo-aniversario-ferrocarril-central"
+],
+[
+"IMPO – Decreto 128/2025, peaje del Ferrocarril Central",
+"https://www.impo.com.uy/bases/decretos/128-2025"
+],
+[
+"Presidencia – Acuerdo con Grupo Vía Central",
+"https://www.gub.uy/presidencia/comunicacion/noticias/gobierno-firmo-acuerdo-grupo-via-central-evita-arbitraje"
+],
+[
+"Subrayado – Costo del Ferrocarril Central informado en el Parlamento",
+"https://www.subrayado.com.uy/ferrocarril-central-falero-aseguro-que-imprevisiones-del-gobierno-anterior-la-obra-costara-30-mas-n939162"
+],
+[
+"La Mañana – Ferrocarril Central: costos estimados y reales",
+"https://www.xn--lamaana-7za.uy/actualidad/ferrocarril-central-los-costos-estimados-y-los-reales"
+],
+[
+"La Mañana – El Ferrocarril Central cumple dos años",
+"https://www.xn--lamaana-7za.uy/actualidad/el-ferrocarril-central-cumple-dos-anos-con-el-desafio-de-rentabilizar-la-obra-mas-cara-del-pais/"
+],
+[
+"Bloomberg Línea – El tren resurge en Uruguay",
+"https://www.bloomberglinea.com/2022/08/04/el-tren-resurge-en-uruguay-que-implica-para-la-economia-y-nuevas-obras-ante-impacto-urbano/"
+],
+[
+"El Observador – Expropiaciones para el tren",
+"https://www.elobservador.com.uy/nota/cuantos-terrenos-faltan-expropiar-para-el-tren-de-upm-y-cuanto-cuesta-todo-el-plan-2022751750/amp"
+],
+[
+"ICE – Canon ferroviario de UPM",
+"https://www.ice.it/it/news/notizie-dal-mondo/298529"
+],
+[
+"Portal 180 – El Estado pagará US$ 406.000 por día",
+"https://www.180.com.uy/articulo/80461_el-negocio-del-ferrocarril-central-estado-pagara-406000-dolares-por-dia-durante-15-anos"
+],
+[
+"Portal 180 – Denuncia por la coma del contrato",
+"https://www.180.com.uy/articulo/83536_lust-denuncia-cambio-en-un-coma-que-habria-causado-perdida-millonaria-en-contrato-de-upm-2&ref=delsol"
+],
+[
+"Montevideo Portal – Diferencia entre las versiones del contrato",
+"https://www.montevideo.com.uy/Noticias/Por-error-en-contrato-UPM-paga-diez-veces-menos-en-uso-de-via-ferrea--segun-abogado-uc718604"
+],
+[
+"Click Petróleo e Gás – Grupo RAS opera en el Ferrocarril Central",
+"https://en.clickpetroleoegas.com.br/uruguay-launches-102-million-freight-rail-service-on-a-265-km-line-aiming-to-bring-southern-brazil-cargo-to-the-port-of-montevideo-via-a-mhbb01/"
+],
+[
+"El Observador – Inauguración de la terminal de UPM en el puerto",
+"https://www.elobservador.com.uy/nota/lacalle-pou-inaugura-terminal-de-upm-en-el-puerto-con-exjerarcas-del-fa-y-cosse--2022105122816/amp"
+],
+[
+"UPM – Presentación de resultados del 4.º trimestre de 2025",
+"https://www.upm.com/siteassets/investors/reports-and-presentations/2025/upm-ceo-presentation-q4-2025-final.pdf"
+],
+[
+"Pulp & Paper News – Resultados de UPM en 2025",
+"https://www.pulpapernews.com/en/node/17422"
+],
+[
+"KPMG – Impuesto mínimo global",
+"https://assets.kpmg.com/content/dam/kpmg/uy/pdf/Monitor/MS_090925_1122.pdf"
+],
+[
+"Bloomberg Tax – Rusia sube el impuesto a las empresas",
+"https://news.bloombergtax.com/daily-tax-report-international/russia-to-raise-corporate-tax-next-year-as-war-strains-finances"
+],
+[
+"MGAP – Precio de madera puesta en industria",
+"https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/datos-y-estadisticas/datos/precio-madera-puesta-industria"
+],
+[
+"El Observador – Por qué se malvende la madera",
+"https://www.elobservador.com.uy/nota/con-la-celulosa-no-alcanza-por-que-se-malvende-la-madera-de-mayor-valor--2019412201514"
+],
+[
+"Maderera Frouxeira – Precio del eucalipto en pie por país",
+"https://madererafrouxeira.com/invertir-en-eucalipto-rentabilidad-y-precio-comparado/"
+],
+[
+"Argentina Forestal – El sector forestal uruguayo en 2025",
+"https://www.argentinaforestal.com/2025/12/09/sector-forestal-espera-cerrar-el-ano-como-lider-exportador/"
+],
+[
+"ICI Forestal – Los precios de la celulosa en 2026",
+"https://iciforestal.uy/economia-y-empresas/economia-y-mercados/la-celulosa-revierte-la-caida-de-2025-los-precios-se-recuperan-en-2026-y-mejoran-el-escenario-para-uruguay"
+],
+[
+"Fastmarkets – Bobinas de tisú en Europa",
+"https://www.fastmarkets.com/insights/european-tissue-jumbo-roll-prices-flat-in-october-pressure-on-prices-continues/"
+],
+[
+"Fastmarkets – Mercado mundial de celulosa 2026",
+"https://www.fastmarkets.com/insights/pulp-capacity-curtailments-global-pulp-market-2026/"
+],
+[
+"Prensa Mercosur – El uso de agua en UPM Paso de los Toros",
+"https://prensamercosur.org/2026/03/22/upm-paso-de-los-toros-que-hay-detras-del-uso-hidrico-en-la-planta-id189267/"
+],
+[
+"La Mañana – Ambientalistas y el río Negro",
+"https://www.xn--lamaana-7za.uy/actualidad/ambientalistas-alertan-sobre-situacion-del-rio-negro-a-pocas-semanas-de-la-puesta-en-marcha-de-upm2"
+],
+[
+"Ministerio de Ambiente – Línea de base de UPM 2",
+"https://medios.presidencia.gub.uy/tav_portal/2023/noticias/AK_665/Linea_base_UPMII.pdf"
+],
+[
+"MercoPress – Sanción por el derrame de soda cáustica",
+"https://en.mercopress.com/2023/10/05/uruguay-sanctions-finnish-paper-company-upm-for-caustic-soda-spill-into-watercourse"
+],
+[
+"UPM – Sanción del Ministerio de Ambiente (2024)",
+"https://www.upm.com/news-and-stories/releases/2024/01/uruguays-ministry-of-environment-imposes-monetary-sanction-on-upm/"
+],
+[
+"La Nación (AFP) – UPM paga la multa por el derrame",
+"https://www.lanacion.com.ar/agencias/finlandesa-upm-paga-multa-por-derrame-de-soda-caustica-en-uruguay-nid24012024"
+],
+[
+"Prensa Mercosur – Derrame de ácido sulfúrico en Fray Bentos",
+"https://prensamercosur.org/2025/03/12/la-primera-planta-de-celulosa-de-uruguay-derramo-acido-sulfurico-y-se-analizara-el-goteo-puntual-en-fray-bentos/"
+],
+[
+"Infobae, citando a Búsqueda – Multas de 2025 a UPM Fray Bentos",
+"https://www.infobae.com/america/america-latina/2025/08/01/una-planta-de-celulosa-de-fray-bentos-fue-multada-por-el-derrame-de-acido-sulfurico-en-el-rio-uruguay/"
+],
+[
+"El Observador – Multa por el vivero de Paysandú",
+"https://www.elobservador.com.uy/nota/ministerio-de-ambiente-multo-a-upm-en-un-1-millon--20221018175123"
+],
+[
+"Ministerio de Ambiente – Minuta sobre cianobacterias en el río Negro",
+"https://www.gub.uy/ministerio-ambiente/sites/ministerio-ambiente/files/2026-01/Minuta%20encuentro%202-12-2025.pdf"
+],
+[
+"Ámbito – El costo ambiental de UPM",
+"https://www.ambito.com/uruguay/el-costo-ambiental-upm-hidrofobia-uso-excesivo-del-agua-y-contaminacion-n5989920/amp"
+],
+[
+"Presidencia – Comisión de seguimiento de UPM Fray Bentos",
+"https://www.gub.uy/presidencia/comunicacion/noticias/ambiente-reinstalo-comision-seguimiento-planta-upm-fray-bentos"
+],
+[
+"Decreto 22/025 – Sanciones ambientales",
+"https://medios.presidencia.gub.uy/legal/2025/decretos/01/cons_min_986.pdf"
+],
+[
+"Ley 18.610 – Política Nacional de Aguas",
+"https://faolex.fao.org/docs/pdf/uru90535.pdf"
+],
+[
+"Instrumentos económicos para proteger el ambiente (canon de agua)",
+"https://chm.cbd.int/api/v2013/documents/3E390C33-7648-A678-5F84-1AB3ABDD1BE2/attachments/205704/Instrumentos-econ%C3%B3micos-orientados-a-proteger-el-ambiente-aportes-para-el-di%C3%A1logo.pdf"
+],
+[
+"IMPO – Decreto 371/2024, tarifas de OSE",
+"https://www.impo.com.uy/bases/decretos-originales/371-2024"
+],
+[
+"JB, con Agência Pública – Lo que pagan las empresas por el agua en Brasil",
+"https://www.jb.com.br/brasil/meio-ambiente/2024/04/amp/1049617-empresas-donas-da-agua-no-brasil-pagaram-5-centavos-para-cada-10-mil-litros-captados.html"
+],
+[
+"Brasil – Decreto 6.514",
+"https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6514compilado.htm"
+],
+[
+"Comisión Europea – Directiva de delitos ambientales",
+"https://environment.ec.europa.eu/law-and-governance/environmental-compliance-assurance/environmental-crime-directive_en"
+],
+[
+"Mondaq – Multas de la ley de agua limpia de Estados Unidos",
+"https://www.mondaq.com/unitedstates/clean-air-pollution/1576364/"
+],
+[
+"Jones Day – Ley ambiental de China",
+"https://www.jonesday.com/china-begins-enforcing-newly-amended-environmental-protection-law-01-21-2016/"
+],
+[
+"Dialnet – El fallo de La Haya de 2010",
+"https://dialnet.unirioja.es/descarga/articulo/6302479.pdf"
+],
+[
+"UPM Forestal Oriental – Informe público 2025",
+"https://www.upm.uy/siteassets/documents/forestal/upmforestaloriental_reportepublico2025.pdf"
+],
+[
+"Montevideo Portal – La obra de UPM 2 en números",
+"https://www.montevideo.com.uy/Noticias/UPM-2-se-utilizo-el-equivalente-en-hormigon-a-20-Estadios-Centenarios-para-la-obra-uc851740"
+],
+[
+"MVOT – Obras de vivienda vinculadas a UPM 2",
+"https://www.gub.uy/ministerio-vivienda-ordenamiento-territorial/comunicacion/noticias/comenzaron-obras-mayor-inversion-historia-del-pais"
+],
+[
+"Presidencia – Viviendas e infraestructura para 3.000 personas",
+"https://www.gub.uy/presidencia/comunicacion/noticias/upm-2-construira-tres-anos-viviendas-infraestructura-para-3000-personas-segun"
+],
+[
+"Bloomberg Línea – Dos muertes en la obra de UPM",
+"https://www.bloomberglinea.com/2022/07/25/mueren-dos-personas-en-obra-de-megaplanta-de-celulosa-de-upm-en-uruguay/"
+],
+[
+"UPM – Muerte de un trabajador contratista (2022)",
+"https://www.upm.uy/en/novedades/todas-las-noticias/paso-de-los-toros/2022/11/upm-regrets-to-inform-the-death-of-a-contractor-worker-in-its-construction-site-in-uruguay-paso-de-los-toros"
+],
+[
+"Montevideo Portal – Accidente con un montacargas en la obra",
+"https://www.montevideo.com.uy/Noticias/Investigan-el-accidente-en-obra-de-UPM2-con-un-montacargas-donde-murio-joven-de-22-anos-uc816389"
+],
+[
+"El Observador – Pueblo Centenario",
+"https://www.elobservador.com.uy/nota/habra-upm-2-asi-se-vivio-la-noticia-en-pueblo-centenario-donde-se-instalara-la-pastera--2019723114216/amp"
+],
+[
+"El Observador – Paso de los Toros antes de la obra",
+"https://www.elobservador.com.uy/nota/upm-la-oportunidad-para-salir-del-pozo-20171117500/amp"
+],
+[
+"Presidencia, con Uruguay XXI – Exportaciones de 2025",
+"https://www.gub.uy/presidencia/comunicacion/noticias/exportaciones-bienes-alcanzaron-su-mayor-nivel-decada"
+],
+[
+"Todo El Campo – Exportaciones de celulosa",
+"https://todoelcampo.com.uy/archives/49240"
+],
+[
+"MGAP – Boletines estadísticos del sector forestal",
+"https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/politicas-y-gestion/boletines-estadisticos-del-sector-forestal"
+],
+[
+"MTV Uutiset – La mayor inversión de la industria forestal finlandesa",
+"https://www.mtvuutiset.fi/artikkeli/upm-n-kahden-miljardin-euron-sellutehdasinvestointi-uruguayhin-tulee-olemaan-maailman-suurin-yksilinjainen-sellutehdas/7490020"
+],
+[
+"Stora Enso – Accionistas",
+"https://www.storaenso.com/en/investors/shares-and-shareholders/shareholders-and-ownership-changes"
+],
+[
+"UPM – Mayores accionistas registrados",
+"https://upm.com/investors/share-information/top-50-registered-shareholders2"
+],
+[
+"UPM – Avisos de participación significativa",
+"https://www.upm.com/investors/share-information/flaggings/"
+],
+[
+"Simply Wall St – Accionistas de UPM",
+"https://simplywall.st/stocks/us/materials/otc-upmk.f/upm-kymmene-oyj/ownership"
+],
+[
+"MarketScreener – Accionistas de UPM",
+"https://www.marketscreener.com/quote/stock/UPM-KYMMENE-OYJ-1412565/company-shareholders/"
+],
+[
+"Inderes – Propiedad de UPM",
+"https://www.inderes.fi/en/companies/UPM-Kymmene/ownership"
+],
+[
+"Gobierno de Finlandia – Registro de custodios",
+"https://valtioneuvosto.fi/sv/-/10623/offentligheten-for-forvaltarregistrerade-aktieinnehav-forblir-oforandrad"
+],
+[
+"Clearstream – Reglas de información en Finlandia",
+"https://clearstream.com/clearstream-en/res-library/market-coverage/disclosure-requirements-finland-1279376"
+],
+[
+"Euroclear Finlandia – Identificación de accionistas extranjeros",
+"https://www.euroclear.com/finland/en/services/InvestorInsight.html"
+],
+[
+"Unión Europea – Directiva de derechos de los accionistas",
+"https://eur-lex.europa.eu/EN/legal-content/summary/shareholder-rights-directive.html"
+],
+[
+"UPM – Candidatos al directorio 2026",
+"https://www.upm.com/siteassets/investors/governance/agm-documents/agm2026/director-nominees-2026.pdf"
+],
+[
+"UPM – Asamblea de accionistas 2026",
+"https://www.bolsamania.com/nota-de-prensa/mercados/decisions-of-upm-kymmene-corporations-annual-general-meeting--22265188.html"
+],
+[
+"UPM – Presidente del directorio (abril de 2026)",
+"https://www.upm.com/news-and-stories/releases/2026/04/henrik-ehrnrooth-to-continue-as-the-chair-of-the-board-of-directors-of-upm-kymmene-corporation/"
+],
+[
+"UPM – Gerente general",
+"https://upm.com/investors/governance/executive-management/president-and-ceo"
+],
+[
+"UPM – Cambios en el equipo ejecutivo (2026)",
+"https://www.upm.com/news-and-stories/releases/2026/03/changes-in-upms-group-executive-team/"
+],
+[
+"Wikipedia – Familia Ehrnrooth",
+"https://en.wikipedia.org/wiki/Ehrnrooth_family"
+],
+[
+"El Observador – Máximo cargo de UPM en Uruguay",
+"https://www.elobservador.com.uy/nota/la-carrera-del-uruguayo-que-llego-al-maximo-cargo-de-upm-en-uruguay-20181113151051"
+],
+[
+"UPM – Presentación de las operaciones en Uruguay (2024)",
+"https://www.upm.com/siteassets/investors/reports-and-presentations/2024/day-1_upm-uruguay-overview.pdf"
+],
+[
+"El Acontecer – Director de comunicaciones de UPM Uruguay",
+"https://elacontecer.com.uy/empresarial/matias-martinez-andrade-upm-director-comunicaciones-durazno-entrevista/"
+],
+[
+"Comisión Europea – Decisión del cartel de bolsas industriales",
+"https://ec.europa.eu/competition/antitrust/cases/dec_docs/38354/38354_527_4.pdf"
+],
+[
+"Irwin Mitchell – El cartel de bolsas industriales",
+"https://www.irwinmitchell.com/newsandmedia/2005/november/industrial-bags-cartel-JQ-984349"
+],
+[
+"Parlamento Europeo – Pregunta sobre el cartel de bolsas",
+"https://www.europarl.europa.eu/doceo/document/P-6-2006-1766_EN.pdf"
+],
+[
+"PYMNTS – Rebaja de la multa a UPM",
+"https://www.pymnts.com/?p=1580184"
+],
+[
+"Departamento de Justicia de EE. UU. – Demanda por la compra de MACtac",
+"https://www.justice.gov/atr/cases/f200900/200942.htm"
+],
+[
+"Avery Dennison – Informe a la SEC (2006)",
+"https://www.sec.gov/Archives/edgar/data/0000008818/000095012906005382/a20456e10vq.htm"
+],
+[
+"Lesprom – Cierre de las investigaciones de papel y etiquetas",
+"https://www.lesprom.com/en/news/European_Commission_closed_its_investigation_related_to_alleged_cartel_26987/"
+],
+[
+"UPM – Cierre de la investigación de celulosa (2023)",
+"https://www.upm.com/news-and-stories/releases/2023/06/inside-information-european-commissioncloses-its-antitrust-investigation-in-the-wood-pulp-sector/"
+],
+[
+"EUWID – Investigación de celulosa cerrada",
+"https://www.euwid-paper.com/news/markets/ec-scraps-antritust-investigation-into-the-wood-pulp-sector-150623/"
+],
+[
+"Printweek – Investigación de celulosa cerrada",
+"https://www.printweek.com/articles/pulp-sector-antitrust-investigation-closed/"
+],
+[
+"Comisión Europea – Objeciones a UPM y Sappi",
+"https://app.1848.nl/document/item/582322"
+],
+[
+"Inderes – La Comisión reitera sus preocupaciones por UPM y Sappi",
+"https://www.inderes.dk/releases/inside-information-european-commission-has-restated-its-serious-concerns-about-planned-graphic-paper-joint-venture-upm-and-sappi-continue-to-address-these-concerns"
+],
+[
+"Montevideo Portal – Asunción del ministro de Ganadería (2021)",
+"https://www.montevideo.com.uy/Noticias/Ganaderia-asumio-Mattos-y-Federacion-Rural-expreso-preocupacion-por-salida-de-Uriarte-uc790755"
+],
+[
+"Montevideo Portal – Agroquímicos en viveros de UPM",
+"https://www.montevideo.com.uy/Archivo/Ganaderia-reconocio-que-de-no-permitir-agroquimicos-en-viveros-debian-multar-a-UPM-uc837184"
+],
+[
+"Uruguay XXI – Estudio Forestal Faroppa",
+"https://www.uruguayxxi.gub.uy/en/service-directory/estudio-forestal-faroppa/"
+],
+[
+"la diaria – Acusación de vínculos entre partidos y UPM (2021)",
+"https://ladiaria.com.uy/politica/articulo/2021/6/segun-lust-los-partidos-nacional-colorado-e-independiente-trabajan-para-upm/"
+],
+[
+"Montevideo Portal – Denuncia penal por el contrato (2020)",
+"https://www.montevideo.com.uy/Noticias/Diputado-Lust-presento-denuncia-penal-en-Fiscalia-contra-Tabare-Vazquez-por-UPM-II-uc758508"
+],
+[
+"Montevideo Portal – Citación a cuatro ministros (2020)",
+"https://www.montevideo.com.uy/Noticias/Cabildo-Abierto-llamara-a-sala-a-cuatro-ministros-por-el-contrato-de-UPM-II-uc752801"
+],
+[
+"Subrayado – Exjerarcas citados por la Fiscalía",
+"https://www.subrayado.com.uy/toma-roballo-y-alvaro-garcia-citados-fiscalia-el-contrato-upm-n676447"
+],
+[
+"La Mañana – Archivo de la denuncia (2021)",
+"https://www.xn--lamaana-7za.uy/?p=16466"
+],
+[
+"Montevideo Portal – Terminal portuaria de UPM",
+"https://www.montevideo.com.uy/Noticias/Nueva-terminal-portuaria-de-UPM-una-inversion-de-US-280-millones-atada-a-una-ley-de-1987-uc834547"
+],
+[
+"MIEM – Programa de proveedores nacionales de UPM 2026",
+"https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/gobierno-upm-lanzan-programa-desarrollo-proveedores-nacionales-foco"
+],
+[
+"BankTrack – Libro “La entrega”",
+"https://banktrack.org/download/la_entrega_el_proyecto_uruguay_upm"
+],
+[
+"IMPO – Ley 17.060",
+"https://www.impo.com.uy/bases/leyes/17060-1998"
+],
+[
+"IMPO – Ley 19.797",
+"https://impo.com.uy/bases/leyes-originales/19797-2019"
+],
+[
+"IMPO – Decreto 30/003",
+"https://impo.com.uy/bases/decretos/30-2003"
+],
+[
+"IMPO – Ley 19.823",
+"https://impo.com.uy/bases/leyes/19823-2019"
+],
+[
+"JUTEP – Declaraciones juradas",
+"https://www.gub.uy/junta-transparencia-etica-publica/declaraciones-juradas-de-bienes-e-ingresos-0"
+],
+[
+"JUTEP – Preguntas frecuentes sobre declaraciones juradas",
+"https://www.gub.uy/junta-transparencia-etica-publica/comunicacion/publicaciones/preguntas-frecuentes-sobre-declaraciones-juradas-bienes-ingresos"
+],
+[
+"IMPO – Código Penal, artículo 161",
+"https://impo.com.uy/bases/codigo-penal/9155-1933/161"
+],
+[
+"IMPO – Código del Proceso Penal",
+"https://www.impo.com.uy/bases/codigo-proceso-penal-2017/19293-2014"
+],
+[
+"Fiscalía – Investigación y persecución penal",
+"https://www.gub.uy/fiscalia-general-nacion/politicas-y-gestion/investigacion-persecucion-penal"
+],
+[
+"IMPO – Ley 18.381",
+"https://www.impo.com.uy/bases/leyes/18381-2008"
+],
+[
+"IMPO – Ley 19.484, artículo 39",
+"https://impo.com.uy/bases/leyes/19484-2017/39"
+],
+[
+"BCU – Registro de titulares y beneficiarios finales",
+"https://www.bcu.gub.uy/Servicios-Financieros-SSF/Paginas/Registro-de-titulares-de-participaciones-patrimoniales.aspx"
+],
+[
+"Ferrere – Zonas francas y prevención de lavado",
+"https://www.ferrere.com/noticias/zona-franca-guia-de-obligaciones-plaft/"
+],
+[
+"IMPO – Ley 18.485 de partidos políticos",
+"https://www.impo.com.uy/bases/leyes/18485-2009"
+],
+[
+"Ferrere – Nueva regulación del financiamiento de partidos",
+"https://www.ferrere.com/noticias/financiamiento-a-partidos-politicos-nueva-regulacion/"
+],
+[
+"El Observador – Financiamiento de los partidos en la campaña",
+"https://www.elobservador.com.uy/nacional/tickets-us-1000-y-empresas-vinculadas-al-estado-los-cabos-sueltos-del-financiamiento-partidos-la-campana-n5969364"
+],
+[
+"Finlandia – Registro de Transparencia",
+"https://www.avoimuusrekisteri.fi/en"
+],
+[
+"Finlandia – Ley de Procedimiento Administrativo",
+"https://finlex.fi/api/media/statute-foreign-language-translation/206774/mainPdf/main.pdf"
+],
+[
+"Verkkouutiset – El Canciller de Justicia y el primer ministro",
+"https://www.verkkouutiset.fi/a/en/prime-minister-cleared-of-conflict-of-interest-in-two-funding-decisions/"
+],
+[
+"UPM – Código de Conducta",
+"https://upm.com/about-us/compliance-and-ethics/code-of-conduct"
+],
+[
+"UPM – Canal de denuncias",
+"https://upm.com/reportmisconduct"
+],
+[
+"UPM – Código para Proveedores y Terceros",
+"https://www.upm.com/siteassets/documents/for-suppliers/upm-supplier-and-third-party-code.pdf"
+],
+[
+"OCDE – Reclamo de 2006 contra Botnia",
+"https://www.oecd.org/en/networks/national-contact-points-for-responsible-business-conduct/database/fi0002.html"
+],
+[
+"OECD Watch – CEDHA contra Botnia",
+"https://www.oecdwatch.org/complaint/cedha-vs-botnia-s-a/"
+]
+];
+const ul=document.getElementById('srcs');
+S.forEach(([t,u])=>{const li=document.createElement('li');const a=document.createElement('a');a.href=u;a.textContent=t;a.target='_blank';a.rel='noopener';li.appendChild(a);ul.appendChild(li)});
+const intro=document.getElementById('intro');
+let gone=false;const hide=()=>{if(gone)return;gone=true;intro.classList.add('out');setTimeout(()=>intro.remove(),600)};
+setTimeout(hide,2000);intro.addEventListener('click',hide);intro.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '||e.key==='Escape')hide()});
+const all=()=>document.querySelectorAll('details');
+document.getElementById('openAll').onclick=()=>all().forEach(d=>d.open=true);
+document.getElementById('closeAll').onclick=()=>all().forEach(d=>d.open=false);
+}
+</script>
+</body>
+</html>

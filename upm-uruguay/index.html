@@ -151,6 +151,9 @@ button:hover{border-color:var(--blue)}
 .caja.gasto{background:light-dark(#fbeaf0,#3a1524);border:1px solid light-dark(#f0b9cc,#7a3350)}
 .caja.venta{background:light-dark(#e3f6ea,#11301f);border:1px solid light-dark(#9fd9b4,#2c6b45)}
 .caja .bar{background:light-dark(#f3d3de,#55233a)}
+.caja.actor{background:light-dark(#f1f4f9,#1a212b);border:1px solid light-dark(#d5dbe5,#2b3340)}
+.caja.actor .bar{background:light-dark(#dfe5ee,#2b3340)}
+.caja.actor h4{font-size:18px}
 .caja .tot{font-size:16px;margin:10px 0 0}
 .caja .tot small{color:var(--mut);font-weight:400}
 .caja.gasto .tot{font-weight:700}
@@ -411,15 +414,32 @@ button:hover{border-color:var(--blue)}
     <p>Las cifras de esta sección están en <b>millones de dólares corrientes por año</b> y corresponden a la cadena de UPM en 2025: 3,06 millones de toneladas de celulosa y unos 11,3 millones de metros cúbicos de madera.</p>
     <p>Hay tres tipos de número. Las ventas, la ganancia y el desgaste de la planta salen de los resultados que publica UPM. La venta de madera se calculó con el precio puesto en planta. El desglose de gastos por rubro es una <b>estimación</b>: no hay balances públicos de los contratistas ni de la planta por rubro, así que vale como orden de magnitud.</p>
 
-    <h3>1. Monte y transporte</h3>
-    <p>Unos US$ 60 por metro cúbico de troncos puestos en la planta.</p>
-<div class="caja gasto"><h4>Siembra, mantenimiento, cosecha y transporte</h4><div class="row"><span>Máquinas y camiones</span><div class="bar"><i class="a" style="width:31.4%"></i></div><em>135</em></div><div class="row"><span>Sueldos</span><div class="bar"><i class="a" style="width:26.7%"></i></div><em>115</em></div><div class="row"><span>Combustible</span><div class="bar"><i class="a" style="width:25.6%"></i></div><em>110</em></div><div class="row"><span>Siembra y cuidado</span><div class="bar"><i class="a" style="width:10.5%"></i></div><em>45</em></div><div class="row"><span>Caminos y carga</span><div class="bar"><i class="a" style="width:5.8%"></i></div><em>25</em></div><p class="tot">Total de gastos: US$ 430 M <small>(estimado)</small></p></div><div class="caja venta"><h4>Venta de la madera: US$ 673 M</h4><div class="sbar rep"><span class="am" style="flex:430"></span><span class="bl" style="flex:118"></span><span class="zf" style="flex:125"></span></div><p class="tot">A los privados les quedan <b>US$ 118 M</b> (18%). En impuestos y aportes, el Estado recibe <b>US$ 125 M</b> (19%).</p><p class="note">De los US$ 118 M, unos 65 son renta de la tierra y unos 53 ganancia de forestales y contratistas. UPM tiene campos propios y arrendados, así que una parte de esa ganancia es suya; no hay dato público para separarla.</p></div>
-    <h3>2. Planta de celulosa</h3>
-    <p>Unos US$ 581 por tonelada de celulosa vendida. La planta está en zona franca.</p>
-<div class="caja gasto"><h4>Troncos, químicos, mantenimiento y demás gastos</h4><div class="row"><span>Troncos (etapa 1)</span><div class="bar"><i class="a" style="width:100%"></i></div><em>673</em></div><div class="row"><span>Desgaste de la planta</span><div class="bar"><i class="a" style="width:26.9%"></i></div><em>181</em></div><div class="row"><span>Mantenimiento y otros</span><div class="bar"><i class="a" style="width:26.2%"></i></div><em>176</em></div><div class="row"><span>Flete y puerto</span><div class="bar"><i class="a" style="width:23%"></i></div><em>155</em></div><div class="row"><span>Químicos e insumos</span><div class="bar"><i class="a" style="width:22.3%"></i></div><em>150</em></div><div class="row"><span>Sueldos</span><div class="bar"><i class="a" style="width:10.4%"></i></div><em>70</em></div><p class="tot">Total de gastos: US$ 1.405 M</p></div><div class="caja venta"><h4>Venta de la celulosa: US$ 1.777 M</h4><div class="sbar rep"><span class="am" style="flex:1405"></span><span class="bl" style="flex:338"></span><span class="zf" style="flex:34"></span></div><p class="tot">A UPM le quedan <b>US$ 338 M</b> (19%). En impuestos y aportes, el Estado recibe <b>US$ 34 M</b> (2%).</p></div><div class="leg"><span><i class="am"></i>Gastos</span><span><i class="bl"></i>Ganancia privada</span><span><i class="zf"></i>Estado</span></div>
-    <p>El total de gastos de la planta sale de restar a las ventas la ganancia operativa y lo que recibe el Estado. Es un dato firme; lo estimado es cómo se reparte entre rubros.</p>
+    <h3>Cuánto gasta y cuánto ingresa cada uno</h3>
+    <p>Totales por año. Las barras de los tres cuadros usan la misma escala, así que se pueden comparar entre sí.</p>
+<div class="caja actor"><h4>UPM</h4><div class="row"><span>Gasta</span><div class="bar"><i class="a" style="width:81%"></i></div><em>US$ 1.439 M</em></div><div class="row"><span>Ingresa</span><div class="bar"><i class="g" style="width:100%"></i></div><em>US$ 1.777 M</em></div><p class="tot">Le quedan US$ 338 M</p><p class="note">Ingresa por la venta de celulosa. Gasta en madera, químicos, energía, sueldos, flete, mantenimiento, desgaste de la planta y aportes. El total sale de sus resultados publicados.</p></div><div class="caja actor"><h4>Empresas privadas uruguayas</h4><div class="row"><span>Gastan</span><div class="bar"><i class="a" style="width:31.2%"></i></div><em>US$ 555 M</em></div><div class="row"><span>Ingresan</span><div class="bar"><i class="g" style="width:37.9%"></i></div><em>US$ 673 M</em></div><p class="tot">Les quedan US$ 118 M</p><p class="note">Son forestales, contratistas de cosecha y transporte, y dueños de campos. Ingresan por la madera puesta en la planta. De lo que gastan, unos US$ 430 M son máquinas, sueldos, combustible, siembra y caminos, y unos US$ 125 M son impuestos y aportes. El gasto es estimado. UPM tiene campos propios y arrendados, así que una parte de esa ganancia es suya.</p></div><div class="caja actor"><h4>Estado uruguayo</h4><div class="row"><span>Gasta</span><div class="bar"><i class="a" style="width:10.9%"></i></div><em>US$ 193 M</em></div><div class="row"><span>Ingresa</span><div class="bar"><i class="g" style="width:8.9%"></i></div><em>US$ 159 M</em></div><div class="row"><span>Ingresa, según la empresa</span><div class="bar"><i class="m" style="width:22%"></i></div><em>US$ 391 M</em></div><p class="tot">Saldo: US$ 34 M en contra, o US$ 198 M a favor con las cifras de la empresa</p><p class="note">Gasta sobre todo en el tren y las obras. Ingresa por impuestos, aportes y canon. Los US$ 159 M salen del dato con base en la DGI; los US$ 391 M son la suma que usa la sección del balance, con cifras de UPM. La diferencia se explica más abajo.</p></div><div class="leg"><span><i class="am"></i>Gasto</span><span><i></i>Ingreso</span></div>
+    <h4>En qué se va el gasto</h4>
+    <p>Desglose por rubro, en millones de dólares por año. La madera que compra UPM es el ingreso de las empresas uruguayas, así que aparece en los dos lados.</p>
+<div class="scroll"><table class="stack"><thead><tr>
+<th>Rubro</th>
+<th>UPM</th>
+<th>Empresas uruguayas</th>
+</tr></thead><tbody>
+<tr><td data-l="Rubro">Madera puesta en planta</td><td data-l="UPM">673</td><td data-l="Empresas uruguayas">—</td></tr>
+<tr><td data-l="Rubro">Máquinas y camiones</td><td data-l="UPM">—</td><td data-l="Empresas uruguayas">135</td></tr>
+<tr><td data-l="Rubro">Sueldos</td><td data-l="UPM">70</td><td data-l="Empresas uruguayas">115</td></tr>
+<tr><td data-l="Rubro">Combustible</td><td data-l="UPM">—</td><td data-l="Empresas uruguayas">110</td></tr>
+<tr><td data-l="Rubro">Siembra y cuidado del monte</td><td data-l="UPM">—</td><td data-l="Empresas uruguayas">45</td></tr>
+<tr><td data-l="Rubro">Caminos y carga</td><td data-l="UPM">—</td><td data-l="Empresas uruguayas">25</td></tr>
+<tr><td data-l="Rubro">Químicos e insumos</td><td data-l="UPM">150</td><td data-l="Empresas uruguayas">—</td></tr>
+<tr><td data-l="Rubro">Flete y puerto</td><td data-l="UPM">155</td><td data-l="Empresas uruguayas">—</td></tr>
+<tr><td data-l="Rubro">Mantenimiento y otros</td><td data-l="UPM">176</td><td data-l="Empresas uruguayas">—</td></tr>
+<tr><td data-l="Rubro">Desgaste de la planta</td><td data-l="UPM">181</td><td data-l="Empresas uruguayas">—</td></tr>
+<tr><td data-l="Rubro">Impuestos y aportes</td><td data-l="UPM">34</td><td data-l="Empresas uruguayas">125</td></tr>
+<tr><td data-l="Rubro"><b>Total</b></td><td data-l="UPM"><b>1.439</b></td><td data-l="Empresas uruguayas"><b>555</b></td></tr>
+</tbody></table></div>
+    <p>El total de UPM es firme: son sus ventas menos su ganancia operativa. Lo estimado es cómo se reparte entre rubros, y todo el gasto de las empresas uruguayas.</p>
 
-    <h3>3. Toda la cadena, hasta el papel</h3>
+    <h3>Toda la cadena, hasta el papel</h3>
     <p>En Uruguay se produce la materia prima. La celulosa se convierte en papel en fábricas de los compradores, sobre todo en China y Europa.</p>
 <div class="esq"><b>Esquema</b><div class="cols">
       <div><em>673</em><i class="zf" style="height:7px"></i><i class="bl" style="height:29px"></i><span>Madera en planta</span></div>
